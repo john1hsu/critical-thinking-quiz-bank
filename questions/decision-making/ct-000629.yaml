@@ -1,0 +1,20 @@
+id: ct-000629
+area: decision-making
+kind: origin
+topic: Decision analysis
+topic_type: Method
+true_statement: Ronald Howard gave decision analysis its name, presenting it at a 1965 conference and preferring it to "decision engineering", while Howard Raiffa wrote the first book on the subject in 1968.
+false_statement: Howard Raiffa gave decision analysis its name, presenting it at a 1965 conference and preferring it to "decision engineering", while Ronald Howard wrote the first book on the subject in 1968.
+explanation: Howard of Stanford named the field after applying decision theory to real problems at General Electric. Raiffa, coming from statistical decision theory, wrote the 1968 book Decision Analysis.
+source:
+  repo: john1hsu/critical-thinking-graph
+  path: articles/decision-making/decision-analysis.md
+  commit: 0ef74bf92ec34b4dd91eab4516eb162379e82444
+  blob: fdb6fde772380ac4591c3cd1cda11de529020b80
+concepts:
+- ct:decision-analysis
+- ct:ronald-howard
+- ct:howard-raiffa
+difficulty: 2
+created: '2026-11-23'
+status: active

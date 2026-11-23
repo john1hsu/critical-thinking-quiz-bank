@@ -1,0 +1,19 @@
+id: ct-000608
+area: argumentation
+kind: evidence
+topic: Dialectic
+topic_type: Method
+true_statement: Karl Popper attacked Hegelian dialectic on the ground that tolerating contradictions would mean the breakdown of science, while defenders such as Priest reply that some contradictions can be handled coherently.
+false_statement: Karl Popper defended Hegelian dialectic on the ground that tolerating contradictions drives science forward, while critics such as Priest reply that no contradiction can be handled coherently.
+explanation: 'Popper is a challenger of Hegelian dialectic: for him, accepting contradictions would end the critical testing science depends on. Priest is on the other side, arguing that some contradictions need not collapse a system.'
+source:
+  repo: john1hsu/critical-thinking-graph
+  path: articles/argumentation/dialectic.md
+  commit: 0ef74bf92ec34b4dd91eab4516eb162379e82444
+  blob: 937f2c051a85c481a411c9be5d2e7912f1e4d34e
+concepts:
+- ct:dialectic
+- ct:karl-popper
+difficulty: 3
+created: '2026-11-23'
+status: active

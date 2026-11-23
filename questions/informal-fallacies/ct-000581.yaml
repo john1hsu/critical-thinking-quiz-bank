@@ -1,0 +1,20 @@
+id: ct-000581
+area: informal-fallacies
+kind: origin
+topic: No true Scotsman
+topic_type: InformalFallacy
+true_statement: Antony Flew named the no true Scotsman move in his 1975 book Thinking About Thinking, with the story of a patriotic Scot who insists that no true Scotsman would commit a reported crime.
+false_statement: Alan Musgrave named the no true Scotsman move in his 1975 book Thinking About Thinking, with the story of a patriotic Scot who insists that no true Scotsman would commit a reported crime.
+explanation: The name and the Scotsman story are Flew's, from Thinking About Thinking (1975), and he returned to them in later books. Musgrave is cited for calling the move a "ploy", not for naming it.
+source:
+  repo: john1hsu/critical-thinking-graph
+  path: articles/informal-fallacies/no-true-scotsman.md
+  commit: 0ef74bf92ec34b4dd91eab4516eb162379e82444
+  blob: e662aa258a9630b89ab7bb2210eeabce619c936b
+concepts:
+- ct:no-true-scotsman
+- ct:antony-flew
+- ct:thinking-about-thinking
+difficulty: 2
+created: '2026-11-23'
+status: active

@@ -1,0 +1,19 @@
+id: ct-000546
+area: evidence-and-information-literacy
+kind: scenario
+topic: Source evaluation
+topic_type: Technique
+true_statement: A manager happily repeats a blog's statistic in a hallway chat but refuses to put it in a board report until she finds an independent source for it. That is sound source evaluation, since the authority a claim needs depends on what it will be used for.
+false_statement: A manager happily repeats a blog's statistic in a hallway chat but refuses to put it in a board report until she finds an independent source for it. That is inconsistent source evaluation, since a source is reliable or not whatever it is used for.
+explanation: 'Source evaluation starts by fixing the purpose: a casual conversation, a business decision and a published report call for different levels of authority. Holding the board report to a higher bar is the context-sensitivity the practice asks for, not a double standard.'
+source:
+  repo: john1hsu/critical-thinking-graph
+  path: articles/evidence-and-information-literacy/source-evaluation.md
+  commit: 0ef74bf92ec34b4dd91eab4516eb162379e82444
+  blob: fff056cea08a5fa2d406e59727f04ac45eb95d22
+concepts:
+- ct:source-evaluation
+- ct:information-literacy
+difficulty: 2
+created: '2026-11-23'
+status: active

@@ -1,0 +1,19 @@
+id: ct-000601
+area: formal-logic
+kind: counter
+topic: Categorical proposition
+topic_type: Concept
+true_statement: To refute a claim that every invoice over the limit got a second approval, one verified invoice over the limit without it is enough, because the A claim and its O contradictory cannot both be true.
+false_statement: To refute a claim that every invoice over the limit got a second approval, you must show that no invoice over the limit got one, because only that E claim can contradict an A claim.
+explanation: '"Some invoices over the limit lack a second approval" is the O contradictory of the A claim, so a single counterexample settles it. The E claim is the A claim''s contrary: far stronger than needed, and both could even be false.'
+source:
+  repo: john1hsu/critical-thinking-graph
+  path: articles/formal-logic/categorical-proposition.md
+  commit: 0ef74bf92ec34b4dd91eab4516eb162379e82444
+  blob: 8e53f9a8dc8d99b92393597f1389d53569f22065
+concepts:
+- ct:categorical-proposition
+- ct:square-of-opposition
+difficulty: 2
+created: '2026-11-23'
+status: active

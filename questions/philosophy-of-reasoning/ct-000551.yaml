@@ -1,0 +1,19 @@
+id: ct-000551
+area: philosophy-of-reasoning
+kind: definition
+topic: Suspension of judgment
+topic_type: Principle
+true_statement: On Jane Friedman's account, having never considered a question is not suspending judgment on it, because suspension is an attitude you take toward a question you have considered and hold open.
+false_statement: On Jane Friedman's account, having never considered a question already counts as suspending judgment on it, because suspension is simply the absence of belief either way.
+explanation: 'Friedman argues suspension is a genuine attitude, not mere lack of belief: you have no view on countless questions you''ve never thought of, yet you aren''t agnostic about them. The tell is whether the question has been considered and kept live.'
+source:
+  repo: john1hsu/critical-thinking-graph
+  path: articles/philosophy-of-reasoning/suspension-of-judgment.md
+  commit: 0ef74bf92ec34b4dd91eab4516eb162379e82444
+  blob: 7dab165bb2e3f3c05192c1b9ee8eac2916370d0f
+concepts:
+- ct:suspension-of-judgment
+- ct:epistemology
+difficulty: 2
+created: '2026-11-23'
+status: active

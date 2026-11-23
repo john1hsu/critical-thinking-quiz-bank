@@ -1,0 +1,20 @@
+id: ct-000644
+area: formal-logic
+kind: figure
+topic: Categorical syllogism
+topic_type: ReasoningForm
+true_statement: In Johnson-Laird and Bara's 1984 experiment, premises arranged A-B, B-C led people to draw A-C conclusions in 78% of their answers, an instance of the figural effect.
+false_statement: In Johnson-Laird and Bara's 1984 experiment, premises arranged A-B, B-C led people to draw C-A conclusions in 78% of their answers, an instance of the figural effect.
+explanation: 'The figural effect is that term order in the premises steers the direction of the conclusion: A-B, B-C invites chaining from A through to C. A later replication found the same pattern, with 66% A-C conclusions.'
+as_of: '1984'
+source:
+  repo: john1hsu/critical-thinking-graph
+  path: articles/formal-logic/categorical-syllogism.md
+  commit: 0ef74bf92ec34b4dd91eab4516eb162379e82444
+  blob: df10d2cf4f71287dc8d02169c6b013592b003c58
+concepts:
+- ct:categorical-syllogism
+- ct:cognitive-psychology
+difficulty: 3
+created: '2026-11-23'
+status: active

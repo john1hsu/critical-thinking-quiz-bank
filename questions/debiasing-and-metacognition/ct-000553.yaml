@@ -1,0 +1,19 @@
+id: ct-000553
+area: debiasing-and-metacognition
+kind: counter
+topic: Need for cognition
+topic_type: Disposition
+true_statement: To get careful scrutiny of a proposal from colleagues who usually go along with a trusted endorser, ask each of them to explain and own the judgment, since higher personal stakes can make low scorers think as hard as high scorers.
+false_statement: To get careful scrutiny of a proposal from colleagues who usually go along with a trusted endorser, add a still more prestigious endorser, since a credible source makes low scorers think as hard as high scorers.
+explanation: Low need-for-cognition people lean on cues like source expertise; a bigger name only feeds that shortcut. Making them accountable for the judgment raises the stakes of effort, which is when low scorers process as carefully as high scorers.
+source:
+  repo: john1hsu/critical-thinking-graph
+  path: articles/debiasing-and-metacognition/need-for-cognition.md
+  commit: 0ef74bf92ec34b4dd91eab4516eb162379e82444
+  blob: 110283a7d59d19457406f79bb55e64d81d3c13a0
+concepts:
+- ct:need-for-cognition
+- ct:elaboration-likelihood-model
+difficulty: 2
+created: '2026-11-23'
+status: active

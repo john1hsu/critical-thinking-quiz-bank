@@ -1,0 +1,19 @@
+id: ct-000613
+area: formal-fallacies
+kind: counter
+topic: Affirmative conclusion from a negative premise
+topic_type: FormalFallacy
+true_statement: When "some of them do" is backed only by premises about what things are not, ask which premise places the conclusion's subject inside its predicate class; if none does, the conclusion is unsupported.
+false_statement: When "some of them do" is backed only by premises about what things are not, ask whether those negative premises are true; if they are, the conclusion is supported.
+explanation: True negative premises still only shut classes out from each other, so they can't establish an inclusion. The useful question is where the inclusion comes from; if it's missing, a counterexample with true premises and a false conclusion is easy to build.
+source:
+  repo: john1hsu/critical-thinking-graph
+  path: articles/formal-fallacies/affirmative-conclusion-from-a-negative-premise.md
+  commit: 0ef74bf92ec34b4dd91eab4516eb162379e82444
+  blob: 4b75cf2a5d4a42f9fcd93690a02a6541f27c462b
+concepts:
+- ct:affirmative-conclusion-from-a-negative-premise
+- ct:method-of-counterexample
+difficulty: 2
+created: '2026-11-23'
+status: active

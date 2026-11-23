@@ -1,0 +1,19 @@
+id: ct-000547
+area: evidence-and-information-literacy
+kind: counter
+topic: Source evaluation
+topic_type: Technique
+true_statement: If a striking productivity figure turns out to come from a vendor's sponsored content, give it no weight in the decision until an independent source supports it, without concluding that the figure is false.
+false_statement: If a striking productivity figure turns out to come from a vendor's sponsored content, conclude that the figure is false and look for evidence pointing the other way.
+explanation: 'A source with a stake in your belief is a reason to withhold weight, not proof of falsehood: the vendor''s number may still be right. The fix is corroboration from someone independent, not reversing the claim.'
+source:
+  repo: john1hsu/critical-thinking-graph
+  path: articles/evidence-and-information-literacy/source-evaluation.md
+  commit: 0ef74bf92ec34b4dd91eab4516eb162379e82444
+  blob: fff056cea08a5fa2d406e59727f04ac45eb95d22
+concepts:
+- ct:source-evaluation
+- ct:conflict-of-interest
+difficulty: 2
+created: '2026-11-23'
+status: active

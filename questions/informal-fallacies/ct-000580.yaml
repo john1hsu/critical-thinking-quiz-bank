@@ -1,0 +1,20 @@
+id: ct-000580
+area: informal-fallacies
+kind: counter
+topic: No true Scotsman
+topic_type: InformalFallacy
+true_statement: Saying a case isn't a "true" member of a group is legitimate when it rests on a genuine defining criterion argued in the open, as when a team agrees that "fully remote" roles exclude those with weekly office days.
+false_statement: Saying a case isn't a "true" member of a group is a no true Scotsman even when it rests on a genuine defining criterion argued in the open, as when a team agrees that "fully remote" roles exclude those with weekly office days.
+explanation: The fallacy invents a membership requirement on the spot to dodge a counterexample. An open debate about what a category should mean, settled by a stated criterion, is definitional work, so check whether the criterion existed independently of the disputed claim.
+source:
+  repo: john1hsu/critical-thinking-graph
+  path: articles/informal-fallacies/no-true-scotsman.md
+  commit: 0ef74bf92ec34b4dd91eab4516eb162379e82444
+  blob: e662aa258a9630b89ab7bb2210eeabce619c936b
+concepts:
+- ct:no-true-scotsman
+- ct:stipulative-definition
+- ct:precising-definition
+difficulty: 3
+created: '2026-11-23'
+status: active

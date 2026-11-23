@@ -1,0 +1,19 @@
+id: ct-000558
+area: formal-logic
+kind: scenario
+topic: Stoic logic
+topic_type: Field
+true_statement: A rule says a contractor can't both bill hourly and charge a fixed fee on the same job. She bills this job hourly, so the planner concludes she isn't charging a fixed fee. The step follows the Stoics' third indemonstrable.
+false_statement: A rule says a contractor can't both bill hourly and charge a fixed fee on the same job. She bills this job hourly, so the planner concludes she isn't charging a fixed fee. The step follows the Stoics' fourth indemonstrable.
+explanation: 'The premise is a denied conjunction, "not both the first and the second", plus the first, giving "not the second": that is the third indemonstrable. The fourth reaches the same kind of conclusion but starts from an exclusive "either... or", which the rule never states.'
+source:
+  repo: john1hsu/critical-thinking-graph
+  path: articles/formal-logic/stoic-logic.md
+  commit: 0ef74bf92ec34b4dd91eab4516eb162379e82444
+  blob: 80e05c96d58b2719d9d828ff27b26d82c232e58c
+concepts:
+- ct:stoic-logic
+- ct:chrysippus
+difficulty: 3
+created: '2026-11-23'
+status: active

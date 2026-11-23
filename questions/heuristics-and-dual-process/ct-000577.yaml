@@ -1,0 +1,20 @@
+id: ct-000577
+area: heuristics-and-dual-process
+kind: counter
+topic: Heuristic
+topic_type: Concept
+true_statement: When a forecast must be made from thin data about an uncertain future, a simple, transparent rule of thumb may serve better than an analysis that weighs every available cue.
+false_statement: When a forecast must be made from thin data about an uncertain future, an analysis that weighs every available cue will reliably serve better than a simple, transparent rule of thumb.
+explanation: Ignoring information pays off most when predictability is low and samples are small, because flexible models fit noise. Save the fuller analysis for high-stakes questions with good data, and treat a heuristic's value in any setting as something to check.
+source:
+  repo: john1hsu/critical-thinking-graph
+  path: articles/heuristics-and-dual-process/heuristic.md
+  commit: 0ef74bf92ec34b4dd91eab4516eb162379e82444
+  blob: d60a9bfadb28014411c0f5b75073c9fd1ae924b1
+concepts:
+- ct:heuristic
+- ct:ecological-rationality
+- ct:fast-and-frugal-heuristics
+difficulty: 2
+created: '2026-11-23'
+status: active

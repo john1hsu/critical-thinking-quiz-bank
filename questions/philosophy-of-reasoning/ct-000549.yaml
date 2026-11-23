@@ -1,0 +1,19 @@
+id: ct-000549
+area: philosophy-of-reasoning
+kind: scenario
+topic: Suspension of judgment
+topic_type: Principle
+true_statement: After a supplier changes its packaging, returns tick up slightly. The team lead says the data can't yet show whether packaging is the cause, logs the question as open and schedules a side-by-side test. That is suspension of judgment.
+false_statement: After a supplier changes its packaging, returns tick up slightly. The team lead says the data can't yet show whether packaging is the cause, logs the question as open and schedules a side-by-side test. That is an argument from ignorance.
+explanation: She neither accepts nor rejects the causal claim and keeps the question live with a plan to settle it, the mark of suspending judgment. An argument from ignorance would jump from the lack of proof to a verdict, ignoring exactly the undecided position she takes.
+source:
+  repo: john1hsu/critical-thinking-graph
+  path: articles/philosophy-of-reasoning/suspension-of-judgment.md
+  commit: 0ef74bf92ec34b4dd91eab4516eb162379e82444
+  blob: 7dab165bb2e3f3c05192c1b9ee8eac2916370d0f
+concepts:
+- ct:suspension-of-judgment
+- ct:argument-from-ignorance
+difficulty: 2
+created: '2026-11-23'
+status: active

@@ -1,0 +1,19 @@
+id: ct-000591
+area: philosophy-of-reasoning
+kind: scenario
+topic: Liar paradox
+topic_type: Concept
+true_statement: 'On a team wiki, page A says "Every statement on page B is false" and page B''s only statement is "Something on page A is true." Each is an ordinary remark, yet with nothing else on the pages no consistent truth assignment exists: a Liar created by unlucky facts.'
+false_statement: On a team wiki, page A says "Every statement on page B is false" and page B's only statement is "Something on page A is true." No consistent truth assignment exists, but the pair is paradoxical by its wording alone, so a style check could have screened it out.
+explanation: Kripke's point is that whether talk about truth is paradoxical can hinge on empirical facts, such as what else happens to be on the pages. Add one true statement to page A and the trouble disappears, so no test of grammar or meaning can catch every Liar in advance.
+source:
+  repo: john1hsu/critical-thinking-graph
+  path: articles/philosophy-of-reasoning/liar-paradox.md
+  commit: 0ef74bf92ec34b4dd91eab4516eb162379e82444
+  blob: 4c8f0817d3f21cf79fc6b76ae91666422f52c947
+concepts:
+- ct:liar-paradox
+- ct:saul-kripke
+difficulty: 3
+created: '2026-11-23'
+status: active

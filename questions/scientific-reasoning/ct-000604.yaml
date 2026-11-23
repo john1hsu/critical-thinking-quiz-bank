@@ -1,0 +1,18 @@
+id: ct-000604
+area: scientific-reasoning
+kind: counter
+topic: Selection bias
+topic_type: Phenomenon
+true_statement: When a dataset tells a suspiciously clean story, ask how each case got into it and what would have kept a case out; if inclusion depended on the outcome, the exposure or something both affect, the comparison is suspect.
+false_statement: When a dataset tells a suspiciously clean story, ask whether each case was measured accurately; if the measurements are sound, the comparison is safe from bias however the cases got into the data.
+explanation: 'Selection bias needs no bad measurement or falsified data: the filter on who enters does the work. Accurate records of an unrepresentative group still mislead, so the route into the data is the thing to question.'
+source:
+  repo: john1hsu/critical-thinking-graph
+  path: articles/scientific-reasoning/selection-bias.md
+  commit: 0ef74bf92ec34b4dd91eab4516eb162379e82444
+  blob: 228d4c220d80cb93344189c4cd2bf3462c0925d3
+concepts:
+- ct:selection-bias
+difficulty: 2
+created: '2026-11-23'
+status: active

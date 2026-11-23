@@ -1,0 +1,19 @@
+id: ct-000565
+area: scientific-reasoning
+kind: counter
+topic: Null-hypothesis significance testing
+topic_type: Method
+true_statement: When an A/B test on millions of users reports p < 0.001 for a new layout, ask for the size of the lift and its interval, since with a big enough sample a commercially trivial lift can still give a tiny p-value.
+false_statement: When an A/B test on millions of users reports p < 0.001 for a new layout, there is no need to ask for the size of the lift, since a p-value that small shows the lift must be commercially large.
+explanation: A p-value measures how poorly the data fit the null model, not how big or important an effect is, and huge samples make tiny differences significant. Pair it with an effect size and interval and judge practical importance separately.
+source:
+  repo: john1hsu/critical-thinking-graph
+  path: articles/scientific-reasoning/null-hypothesis-significance-testing.md
+  commit: 0ef74bf92ec34b4dd91eab4516eb162379e82444
+  blob: 57df41bd954b444ad8c9dc8bdd343084ce7786f4
+concepts:
+- ct:null-hypothesis-significance-testing
+- ct:statistics
+difficulty: 2
+created: '2026-11-23'
+status: active

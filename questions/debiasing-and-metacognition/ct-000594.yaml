@@ -1,0 +1,18 @@
+id: ct-000594
+area: debiasing-and-metacognition
+kind: scenario
+topic: Self-affirmation
+topic_type: Technique
+true_statement: Before hearing that her chosen supplier caused a delay, a manager spends five minutes writing about why her skill at picking suppliers matters to her. That departs from the standard self-affirmation exercise, which affirms an unrelated value.
+false_statement: Before hearing that her chosen supplier caused a delay, a manager spends five minutes writing about why her skill at picking suppliers matters to her. That follows the standard self-affirmation exercise, which affirms the identity under threat.
+explanation: The theory says shoring up self-worth from a different direction lowers the need to reject threatening evidence. Dwelling on the very competence the news will challenge is a different manipulation; she'd write about something like mentoring instead.
+source:
+  repo: john1hsu/critical-thinking-graph
+  path: articles/debiasing-and-metacognition/self-affirmation.md
+  commit: 0ef74bf92ec34b4dd91eab4516eb162379e82444
+  blob: 318439513d0378fe41282d88aafc45ef7f57641b
+concepts:
+- ct:self-affirmation
+difficulty: 2
+created: '2026-11-23'
+status: active

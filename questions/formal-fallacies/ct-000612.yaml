@@ -1,0 +1,19 @@
+id: ct-000612
+area: formal-fallacies
+kind: scenario
+topic: Affirmative conclusion from a negative premise
+topic_type: FormalFallacy
+true_statement: '"No interns can approve refunds. No interns are team leads. So some team leads can approve refunds." This syllogism commits both exclusive premises and an affirmative conclusion from a negative premise.'
+false_statement: '"No interns can approve refunds. No interns are team leads. So some team leads can approve refunds." This syllogism commits exclusive premises only, since the other fallacy requires exactly one negative premise.'
+explanation: Exclusive premises is about having two negative premises, whatever the conclusion; the quality rule is broken whenever any premise is negative and the conclusion affirmative. Here both conditions hold, so the argument commits both at once.
+source:
+  repo: john1hsu/critical-thinking-graph
+  path: articles/formal-fallacies/affirmative-conclusion-from-a-negative-premise.md
+  commit: 0ef74bf92ec34b4dd91eab4516eb162379e82444
+  blob: 4b75cf2a5d4a42f9fcd93690a02a6541f27c462b
+concepts:
+- ct:affirmative-conclusion-from-a-negative-premise
+- ct:exclusive-premises
+difficulty: 3
+created: '2026-11-23'
+status: active

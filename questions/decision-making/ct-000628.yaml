@@ -1,0 +1,19 @@
+id: ct-000628
+area: decision-making
+kind: counter
+topic: Decision analysis
+topic_type: Method
+true_statement: Don't judge a structured decision process by how satisfied and confident the team feels afterwards, since satisfaction can be an "analysis placebo"; ask whether it led to better outcomes.
+false_statement: Judge a structured decision process mainly by how satisfied and confident the team feels afterwards, since satisfaction reliably shows that the process led to better outcomes.
+explanation: Hubbard and Samuelson cite users of one multi-criteria method who felt more satisfied without choosing better. Clemen calls satisfaction weak effectiveness; the test that matters is strong effectiveness, meaning better results.
+source:
+  repo: john1hsu/critical-thinking-graph
+  path: articles/decision-making/decision-analysis.md
+  commit: 0ef74bf92ec34b4dd91eab4516eb162379e82444
+  blob: fdb6fde772380ac4591c3cd1cda11de529020b80
+concepts:
+- ct:decision-analysis
+- ct:hubbard-samuelson-2009-analysis-placebos
+difficulty: 2
+created: '2026-11-23'
+status: active

@@ -1,0 +1,18 @@
+id: ct-000642
+area: formal-logic
+kind: scenario
+topic: Categorical syllogism
+topic_type: ReasoningForm
+true_statement: '"No full-time staff are contractors. All full-time staff are badge holders. So no badge holders are contractors." This EAE-3 syllogism is invalid, even though its mood, EAE, is valid in the first and second figures.'
+false_statement: '"No full-time staff are contractors. All full-time staff are badge holders. So no badge holders are contractors." This EAE-3 syllogism is valid, since its mood, EAE, is the valid mood the mnemonics call Celarent.'
+explanation: Mood alone doesn't settle validity; the figure matters too. With the middle term as subject of both premises, the premises say nothing about badge holders who aren't full-time staff, and some of those could be contractors.
+source:
+  repo: john1hsu/critical-thinking-graph
+  path: articles/formal-logic/categorical-syllogism.md
+  commit: 0ef74bf92ec34b4dd91eab4516eb162379e82444
+  blob: df10d2cf4f71287dc8d02169c6b013592b003c58
+concepts:
+- ct:categorical-syllogism
+difficulty: 3
+created: '2026-11-23'
+status: active

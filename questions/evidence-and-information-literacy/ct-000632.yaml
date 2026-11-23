@@ -1,0 +1,19 @@
+id: ct-000632
+area: evidence-and-information-literacy
+kind: origin
+topic: Information literacy
+topic_type: Concept
+true_statement: Paul Zurkowski, head of a US information-industry trade body, is credited with coining "information literacy" in a 1974 report, framing it mainly as a skill for economic competitiveness.
+false_statement: The American Library Association is credited with coining "information literacy" in a 1974 report, framing it mainly as a skill for economic competitiveness.
+explanation: The term came from Zurkowski's 1974 report to a national libraries commission, which said little about teaching. Librarians took it up afterwards; the ALA's influential committee report came in 1989 and stressed learning and critical thinking.
+source:
+  repo: john1hsu/critical-thinking-graph
+  path: articles/evidence-and-information-literacy/information-literacy.md
+  commit: 0ef74bf92ec34b4dd91eab4516eb162379e82444
+  blob: 63145393e05e4ca7e79acd60e879b4909ce50068
+concepts:
+- ct:information-literacy
+- ct:paul-zurkowski
+difficulty: 2
+created: '2026-11-23'
+status: active

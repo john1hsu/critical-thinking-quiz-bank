@@ -1,0 +1,19 @@
+id: ct-000645
+area: argumentation
+kind: scenario
+topic: Presumption
+topic_type: Concept
+true_statement: Office policy presumes that anyone whose badge registered at the door is on site. A colleague argues that badge records are a poor guide to presence because staff often swipe each other in. She is challenging the presumption's rule itself.
+false_statement: Office policy presumes that anyone whose badge registered at the door is on site. A colleague argues that badge records are a poor guide to presence because staff often swipe each other in. She is denying the presumption's triggering fact.
+explanation: She accepts that badges registered; what she disputes is the general link from a badge record to being on site, which is the rule. Denying the triggering fact would mean showing a particular badge never registered at all.
+source:
+  repo: john1hsu/critical-thinking-graph
+  path: articles/argumentation/presumption.md
+  commit: 0ef74bf92ec34b4dd91eab4516eb162379e82444
+  blob: 199bbbc8670af900d2c45008507fe48247c32468
+concepts:
+- ct:presumption
+- ct:defeasible-reasoning
+difficulty: 3
+created: '2026-11-23'
+status: active

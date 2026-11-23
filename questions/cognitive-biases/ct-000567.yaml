@@ -1,0 +1,19 @@
+id: ct-000567
+area: cognitive-biases
+kind: scenario
+topic: Motivated reasoning
+topic_type: CognitiveBias
+true_statement: A finance lead who chose a new expense tool dismisses a staff survey criticising it as "too small to mean anything", though she cited an equally small survey praising it last month. That is motivated reasoning.
+false_statement: A finance lead who chose a new expense tool dismisses a staff survey criticising it as "too small to mean anything", though she cited an equally small survey praising it last month. That is belief bias.
+explanation: Her objection is fair in itself; the tell is that only the unwelcome result gets it, and she has a stake in the tool. Belief bias is about judging an argument's logical validity by whether its conclusion is believable, which isn't what is happening here.
+source:
+  repo: john1hsu/critical-thinking-graph
+  path: articles/cognitive-biases/motivated-reasoning.md
+  commit: 0ef74bf92ec34b4dd91eab4516eb162379e82444
+  blob: 41c873e3672cb6b90f08d551cdfd1efa417f7189
+concepts:
+- ct:motivated-reasoning
+- ct:belief-bias
+difficulty: 2
+created: '2026-11-23'
+status: active

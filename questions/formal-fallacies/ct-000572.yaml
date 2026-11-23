@@ -1,0 +1,19 @@
+id: ct-000572
+area: formal-fallacies
+kind: figure
+topic: Denying a conjunct
+topic_type: FormalFallacy
+true_statement: In a small 2012 study by Khemlani, Orenes and Johnson-Laird, only 18% of answers about which cases a denied conjunction allows were correct, against 89% for denied disjunctions.
+false_statement: In a small 2012 study by Khemlani, Orenes and Johnson-Laird, only 18% of answers about which cases a denied disjunction allows were correct, against 89% for denied conjunctions.
+explanation: '"Not both" leaves three possibilities open, and people tended to represent just one, so they did far worse with denied conjunctions than with denied disjunctions. With about 22 participants, the finding is suggestive about negation rather than direct evidence on the fallacy.'
+as_of: '2012'
+source:
+  repo: john1hsu/critical-thinking-graph
+  path: articles/formal-fallacies/denying-a-conjunct.md
+  commit: 0ef74bf92ec34b4dd91eab4516eb162379e82444
+  blob: c7df530714c6e9ec4e771f0990a9bad7ea9c452a
+concepts:
+- ct:denying-a-conjunct
+difficulty: 3
+created: '2026-11-23'
+status: active

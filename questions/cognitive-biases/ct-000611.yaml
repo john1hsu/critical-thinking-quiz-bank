@@ -1,0 +1,21 @@
+id: ct-000611
+area: cognitive-biases
+kind: figure
+topic: Social psychology
+topic_type: Field
+true_statement: In the Open Science Collaboration's 2015 project, 14 of 55 social-psychology effects (25%) replicated at p < .05, against 21 of 42 cognitive-psychology effects (50%).
+false_statement: In the Open Science Collaboration's 2015 project, 21 of 42 social-psychology effects (50%) replicated at p < .05, against 14 of 55 cognitive-psychology effects (25%).
+explanation: Social psychology fared worse, replicating at half the cognitive rate, although the shrinkage in effect sizes was similar in both fields. Across all 100 studies, only 36% of replications reached significance.
+as_of: '2015'
+source:
+  repo: john1hsu/critical-thinking-graph
+  path: articles/cognitive-biases/social-psychology.md
+  commit: 0ef74bf92ec34b4dd91eab4516eb162379e82444
+  blob: e2a40132c832630aefe6f431def0d9fa2b82122a
+concepts:
+- ct:social-psychology
+- ct:replication-crisis
+- ct:cognitive-psychology
+difficulty: 3
+created: '2026-11-23'
+status: active

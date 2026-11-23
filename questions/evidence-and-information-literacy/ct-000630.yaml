@@ -1,0 +1,19 @@
+id: ct-000630
+area: evidence-and-information-literacy
+kind: scenario
+topic: Information literacy
+topic_type: Concept
+true_statement: Asked to recommend a new expense policy, an analyst first lists what she doesn't yet know, such as how peer firms handle receipts and how common false claims are, before she starts searching. That opening step is recognising an information need.
+false_statement: Asked to recommend a new expense policy, an analyst first lists what she doesn't yet know, such as how peer firms handle receipts and how common false claims are, before she starts searching. That opening step is source evaluation.
+explanation: Information literacy starts with knowing when information is needed and what exactly is unknown; only then come locating, evaluating and using it. Source evaluation judges where a claim came from, which can't happen before any sources are in hand.
+source:
+  repo: john1hsu/critical-thinking-graph
+  path: articles/evidence-and-information-literacy/information-literacy.md
+  commit: 0ef74bf92ec34b4dd91eab4516eb162379e82444
+  blob: 63145393e05e4ca7e79acd60e879b4909ce50068
+concepts:
+- ct:information-literacy
+- ct:source-evaluation
+difficulty: 1
+created: '2026-11-23'
+status: active

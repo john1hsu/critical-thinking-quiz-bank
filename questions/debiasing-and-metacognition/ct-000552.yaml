@@ -1,0 +1,20 @@
+id: ct-000552
+area: debiasing-and-metacognition
+kind: scenario
+topic: Need for cognition
+topic_type: Disposition
+true_statement: 'An engineer who loves hard puzzles still prefers a rollout plan described as "90% of sites unaffected" over the identical plan described as "10% of sites affected". That fits the research: high need for cognition does not shield people from a single frame.'
+false_statement: 'An engineer who loves hard puzzles still prefers a rollout plan described as "90% of sites unaffected" over the identical plan described as "10% of sites affected". That runs against the research: high need for cognition shields people from a single frame.'
+explanation: In LeBoeuf and Shafir's studies framing effects appeared regardless of need for cognition; high scorers were only more consistent once they saw both frames. Enjoying effortful thought is a motivation, not protection, so build in a check such as showing both descriptions.
+source:
+  repo: john1hsu/critical-thinking-graph
+  path: articles/debiasing-and-metacognition/need-for-cognition.md
+  commit: 0ef74bf92ec34b4dd91eab4516eb162379e82444
+  blob: 110283a7d59d19457406f79bb55e64d81d3c13a0
+concepts:
+- ct:need-for-cognition
+- ct:framing-effect
+- ct:leboeuf-shafir-2003-framing-study
+difficulty: 3
+created: '2026-11-23'
+status: active

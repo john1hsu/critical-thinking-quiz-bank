@@ -1,0 +1,21 @@
+id: ct-000620
+area: heuristics-and-dual-process
+kind: figure
+topic: Take-the-best
+topic_type: Heuristic
+true_statement: In Gigerenzer and Goldstein's 1996 test on German city sizes, take-the-best scored about 69% correct, essentially level with multiple regression, while looking up on average 5.9 cue values.
+false_statement: In Gigerenzer and Goldstein's 1996 test on German city sizes, take-the-best scored about 69% correct, essentially level with multiple regression, while looking up more cue values on average than regression used.
+explanation: The striking result was matching the integration models' accuracy with under a third of the information they used, about 5.9 cue lookups. Frugality, not extra search, is the point of the rule.
+as_of: '1996'
+source:
+  repo: john1hsu/critical-thinking-graph
+  path: articles/heuristics-and-dual-process/take-the-best.md
+  commit: 0ef74bf92ec34b4dd91eab4516eb162379e82444
+  blob: 72b7a4b69d646040e12dabb6ed66210514f6cd13
+concepts:
+- ct:take-the-best
+- ct:reasoning-the-fast-and-frugal-way
+- ct:gerd-gigerenzer
+difficulty: 3
+created: '2026-11-23'
+status: active

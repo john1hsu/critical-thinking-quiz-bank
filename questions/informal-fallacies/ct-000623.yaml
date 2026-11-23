@@ -1,0 +1,19 @@
+id: ct-000623
+area: informal-fallacies
+kind: definition
+topic: Red herring
+topic_type: InformalFallacy
+true_statement: On Walton's classification, a digression that veers off without reaching any definite conclusion is a red herring, while one that proves a specific but different claim is an ignoratio elenchi.
+false_statement: On Walton's classification, a digression that proves a specific but different claim is a red herring, while one that veers off without reaching any definite conclusion is an ignoratio elenchi.
+explanation: Walton reads the wrong-conclusion fallacy as a bad shot at the target and the red herring as leading the audience elsewhere with no destination. So check whether a definite alternative conclusion was argued before choosing the label.
+source:
+  repo: john1hsu/critical-thinking-graph
+  path: articles/informal-fallacies/red-herring.md
+  commit: 0ef74bf92ec34b4dd91eab4516eb162379e82444
+  blob: 287019d7e9c5bb07dadeb0c9a61891bd984f5625
+concepts:
+- ct:red-herring
+- ct:ignoratio-elenchi
+difficulty: 3
+created: '2026-11-23'
+status: active

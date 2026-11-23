@@ -1,0 +1,20 @@
+id: ct-000590
+area: decision-making
+kind: mechanism
+topic: Choice architecture
+topic_type: Technique
+true_statement: Defaults tend to work better when people read the pre-set option as the designer's recommendation, or as the status quo they already hold.
+false_statement: Defaults tend to work better when people read the pre-set option as an arbitrary setting the designer has no view on, so that it carries no hint of advice.
+explanation: 'The 2019 default-effects meta-analysis found endorsement and endowment boosted defaults: the pre-set looks like advice or like what you already have. That is why an employer''s pre-selected pension plan pulls choices, beyond the effort saved.'
+source:
+  repo: john1hsu/critical-thinking-graph
+  path: articles/decision-making/choice-architecture.md
+  commit: 0ef74bf92ec34b4dd91eab4516eb162379e82444
+  blob: 7c5521c643bc462fe947f79e33a23e1e110686fc
+concepts:
+- ct:choice-architecture
+- ct:jachimowicz-2019-default-effects-meta-analysis
+- ct:status-quo-bias
+difficulty: 2
+created: '2026-11-23'
+status: active

@@ -1,0 +1,19 @@
+id: ct-000599
+area: history-and-thinkers
+kind: origin
+topic: Pope Sixtus V
+topic_type: Person
+true_statement: In 1977 Herbert and Estes proposed a "corporate devil's advocate" in the Academy of Management Review, citing the church's sainthood procedure as precedent for dissent that critiques decisions, not people.
+false_statement: In 1977 Herbert and Estes proposed a "corporate devil's advocate" in the Academy of Management Review, citing Janis's groupthink studies as precedent for dissent that critiques decisions, not people.
+explanation: The management version of the technique explicitly took the canonization office as its model, treating it as an analogy rather than a blueprint. The precedent they cited was the church procedure, which is why Sixtus V belongs in the history of the technique.
+source:
+  repo: john1hsu/critical-thinking-graph
+  path: articles/history-and-thinkers/pope-sixtus-v.md
+  commit: 0ef74bf92ec34b4dd91eab4516eb162379e82444
+  blob: b44d2454b5b24816aeedda2572cc3e546179aadf
+concepts:
+- ct:pope-sixtus-v
+- ct:devils-advocacy
+difficulty: 3
+created: '2026-11-23'
+status: active

@@ -1,0 +1,21 @@
+id: ct-000638
+area: debiasing-and-metacognition
+kind: figure
+topic: Broad bracketing
+topic_type: Technique
+true_statement: In Gneezy and Potters's 1997 experiment, students who chose one bet for a block of three rounds and saw only the combined result bet about 67% of their endowment, against about 50% with feedback every round.
+false_statement: In Gneezy and Potters's 1997 experiment, students who chose one bet for a block of three rounds and saw only the combined result bet about 50% of their endowment, against about 67% with feedback every round.
+explanation: Less frequent, pooled feedback made people more willing to take the favourable bet, and they earned more. Frequent narrow evaluation feeds myopic loss aversion, the timid risk-taking the study measured.
+as_of: '1997'
+source:
+  repo: john1hsu/critical-thinking-graph
+  path: articles/debiasing-and-metacognition/broad-bracketing.md
+  commit: 0ef74bf92ec34b4dd91eab4516eb162379e82444
+  blob: 2305554317d8ec3ddab44cdc0804b5da38e2f28f
+concepts:
+- ct:broad-bracketing
+- ct:gneezy-potters-1997-evaluation-periods
+- ct:myopic-loss-aversion
+difficulty: 3
+created: '2026-11-23'
+status: active

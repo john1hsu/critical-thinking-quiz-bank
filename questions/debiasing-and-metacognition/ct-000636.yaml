@@ -1,0 +1,20 @@
+id: ct-000636
+area: debiasing-and-metacognition
+kind: scenario
+topic: Broad bracketing
+topic_type: Technique
+true_statement: A sales director turns down each proposed small pilot with a new customer segment because each one alone will probably lose its modest budget, though the set of pilots has a clearly positive expected value. That is narrow bracketing.
+false_statement: A sales director turns down each proposed small pilot with a new customer segment because each one alone will probably lose its modest budget, though the set of pilots has a clearly positive expected value. That is broad bracketing.
+explanation: Judging each pilot in isolation lets the likely small loss dominate, which is how narrow bracketing gives loss aversion its full force. Broad bracketing would review the pilots as one programme, with a total budget cap, and see its positive value.
+source:
+  repo: john1hsu/critical-thinking-graph
+  path: articles/debiasing-and-metacognition/broad-bracketing.md
+  commit: 0ef74bf92ec34b4dd91eab4516eb162379e82444
+  blob: 2305554317d8ec3ddab44cdc0804b5da38e2f28f
+concepts:
+- ct:broad-bracketing
+- ct:narrow-bracketing
+- ct:loss-aversion
+difficulty: 2
+created: '2026-11-23'
+status: active

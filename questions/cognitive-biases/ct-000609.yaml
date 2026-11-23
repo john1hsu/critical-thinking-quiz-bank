@@ -1,0 +1,19 @@
+id: ct-000609
+area: cognitive-biases
+kind: scenario
+topic: Social psychology
+topic_type: Field
+true_statement: Junior staff rarely object in planning once the director has spoken. Rather than conclude they lack confidence, a team lead runs sessions where the director speaks last and counts the problems raised. That applies Lewin's view that behaviour depends on person and situation.
+false_statement: Junior staff rarely object in planning once the director has spoken. Rather than conclude they lack confidence, a team lead runs sessions where the director speaks last and counts the problems raised. That applies Floyd Allport's view that group behaviour reduces to individuals.
+explanation: 'She manipulates a feature of the situation and measures the effect, instead of stopping at a person-level story: Lewin''s experimental, person-and-situation approach. Floyd Allport''s position would explain the silence by the juniors'' individual psychology alone.'
+source:
+  repo: john1hsu/critical-thinking-graph
+  path: articles/cognitive-biases/social-psychology.md
+  commit: 0ef74bf92ec34b4dd91eab4516eb162379e82444
+  blob: e2a40132c832630aefe6f431def0d9fa2b82122a
+concepts:
+- ct:social-psychology
+- ct:kurt-lewin
+difficulty: 2
+created: '2026-11-23'
+status: active

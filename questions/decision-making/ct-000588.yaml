@@ -1,0 +1,19 @@
+id: ct-000588
+area: decision-making
+kind: scenario
+topic: Choice architecture
+topic_type: Technique
+true_statement: A staff canteen moves fruit to eye level by the till and puts pastries on a back shelf, leaving prices and labels unchanged. In Mertens and colleagues' scheme, that is a decision-structure nudge.
+false_statement: A staff canteen moves fruit to eye level by the till and puts pastries on a back shelf, leaving prices and labels unchanged. In Mertens and colleagues' scheme, that is a decision-information nudge.
+explanation: Nothing about how the options are described changes; only their arrangement and the effort to reach them does, which is decision structure. A decision-information nudge would reframe or relabel the options, such as adding calorie counts.
+source:
+  repo: john1hsu/critical-thinking-graph
+  path: articles/decision-making/choice-architecture.md
+  commit: 0ef74bf92ec34b4dd91eab4516eb162379e82444
+  blob: 7c5521c643bc462fe947f79e33a23e1e110686fc
+concepts:
+- ct:choice-architecture
+- ct:mertens-2022-nudging-meta-analysis
+difficulty: 2
+created: '2026-11-23'
+status: active

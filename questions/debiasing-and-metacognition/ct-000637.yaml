@@ -1,0 +1,19 @@
+id: ct-000637
+area: debiasing-and-metacognition
+kind: counter
+topic: Broad bracketing
+topic_type: Technique
+true_statement: Broad bracketing doesn't make a one-off bet that could sink the firm acceptable, because it assumes a series of similar, independent choices and the ability to survive a bad run.
+false_statement: Broad bracketing makes even a one-off bet that could sink the firm acceptable, provided the bet's expected value is positive when imagined as part of a portfolio.
+explanation: The technique works because losses in a real series are offset by other outcomes. With a single ruinous risk there is no series to pool over, so picturing a portfolio that doesn't exist only hides the danger.
+source:
+  repo: john1hsu/critical-thinking-graph
+  path: articles/debiasing-and-metacognition/broad-bracketing.md
+  commit: 0ef74bf92ec34b4dd91eab4516eb162379e82444
+  blob: 2305554317d8ec3ddab44cdc0804b5da38e2f28f
+concepts:
+- ct:broad-bracketing
+- ct:risk-aversion
+difficulty: 2
+created: '2026-11-23'
+status: active

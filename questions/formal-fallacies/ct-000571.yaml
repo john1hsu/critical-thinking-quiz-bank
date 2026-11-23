@@ -1,0 +1,20 @@
+id: ct-000571
+area: formal-fallacies
+kind: counter
+topic: Denying a conjunct
+topic_type: FormalFallacy
+true_statement: To repair "not both P and Q; not P; so Q", supply and defend the missing premise "P or Q", which turns the argument into a valid disjunctive syllogism.
+false_statement: To repair "not both P and Q; not P; so Q", supply and defend the missing premise "P or Q", which turns the argument into a valid conjunctive syllogism.
+explanation: With "P or Q" and "not P", Q follows by disjunctive syllogism, so the real question becomes whether the options are exhaustive. The conjunctive syllogism is the valid look-alike that affirms one conjunct and denies the other, not the repaired form.
+source:
+  repo: john1hsu/critical-thinking-graph
+  path: articles/formal-fallacies/denying-a-conjunct.md
+  commit: 0ef74bf92ec34b4dd91eab4516eb162379e82444
+  blob: c7df530714c6e9ec4e771f0990a9bad7ea9c452a
+concepts:
+- ct:denying-a-conjunct
+- ct:disjunctive-syllogism
+- ct:conjunctive-syllogism
+difficulty: 3
+created: '2026-11-23'
+status: active

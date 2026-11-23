@@ -1,0 +1,19 @@
+id: ct-000624
+area: probabilistic-reasoning
+kind: scenario
+topic: Probability theory
+topic_type: Field
+true_statement: 'A planner puts a 70% chance on the launch happening this quarter and a 50% chance on it not happening this quarter. Her beliefs are incoherent: a Dutch book argument says she could be sold bets she thinks fair that lose whatever happens.'
+false_statement: 'A planner puts a 70% chance on the launch happening this quarter and a 50% chance on it not happening this quarter. Her beliefs are coherent but may be inaccurate: only the launch''s actual outcome can show whether she misjudged.'
+explanation: An event and its complement must sum to 1, and 70% plus 50% is 120%, so no outcome is needed to find the fault. Ramsey and de Finetti's Dutch book argument turns that breach of the axioms into a guaranteed loss.
+source:
+  repo: john1hsu/critical-thinking-graph
+  path: articles/probabilistic-reasoning/probability-theory.md
+  commit: 0ef74bf92ec34b4dd91eab4516eb162379e82444
+  blob: 892c00bd264628b92913194874d231b704bf1138
+concepts:
+- ct:probability-theory
+- ct:interpretations-of-probability
+difficulty: 2
+created: '2026-11-23'
+status: active

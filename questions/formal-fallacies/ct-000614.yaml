@@ -1,0 +1,19 @@
+id: ct-000614
+area: formal-fallacies
+kind: mechanism
+topic: Affirmative conclusion from a negative premise
+topic_type: FormalFallacy
+true_statement: A negative premise can't support an affirmative conclusion because only affirmative statements assert that one class is included in another, and a negative link breaks the chain of inclusions.
+false_statement: A negative premise can't support an affirmative conclusion because a negative statement distributes none of its terms, so the middle term is never distributed.
+explanation: 'An affirmative conclusion places the subject inside the predicate class, which needs inclusions chained through the middle term; a negative premise only states a separation. The distribution claim is backwards: negative statements distribute their predicates.'
+source:
+  repo: john1hsu/critical-thinking-graph
+  path: articles/formal-fallacies/affirmative-conclusion-from-a-negative-premise.md
+  commit: 0ef74bf92ec34b4dd91eab4516eb162379e82444
+  blob: 4b75cf2a5d4a42f9fcd93690a02a6541f27c462b
+concepts:
+- ct:affirmative-conclusion-from-a-negative-premise
+- ct:categorical-proposition
+difficulty: 3
+created: '2026-11-23'
+status: active

@@ -1,0 +1,20 @@
+id: ct-000606
+area: argumentation
+kind: scenario
+topic: Dialectic
+topic_type: Method
+true_statement: In an incident review meant to find what caused an outage, an engineer offers to stop blaming the database team if they stop blaming hers. On Walton's account, a trade like that suits a negotiation but is out of place in an inquiry.
+false_statement: In an incident review meant to find what caused an outage, an engineer offers to stop blaming the database team if they stop blaming hers. On Walton's account, a trade like that suits an inquiry, since both sides give something up.
+explanation: 'Walton''s dialogue types each have their own goal and norms: bargaining aims at a deal, inquiry at establishing what is true. Swapping concessions settles nothing about the cause, so a move that is fine in negotiation becomes fallacious here.'
+source:
+  repo: john1hsu/critical-thinking-graph
+  path: articles/argumentation/dialectic.md
+  commit: 0ef74bf92ec34b4dd91eab4516eb162379e82444
+  blob: 937f2c051a85c481a411c9be5d2e7912f1e4d34e
+concepts:
+- ct:dialectic
+- ct:douglas-walton
+- ct:formal-dialogue-systems
+difficulty: 2
+created: '2026-11-23'
+status: active

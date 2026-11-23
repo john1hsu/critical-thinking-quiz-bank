@@ -1,7 +1,7 @@
 {
  "version": 1,
- "count": 542,
- "active": 542,
+ "count": 642,
+ "active": 642,
  "questions": [
   {
    "id": "ct-000001",
@@ -8786,6 +8786,1636 @@
    "difficulty": 2,
    "status": "active",
    "source": "https://john1hsu.github.io/critical-thinking-graph/a/source-monitoring-framework.html"
+  },
+  {
+   "id": "ct-000546",
+   "area": "evidence-and-information-literacy",
+   "kind": "scenario",
+   "topic": "Source evaluation",
+   "t": "A manager happily repeats a blog's statistic in a hallway chat but refuses to put it in a board report until she finds an independent source for it. That is sound source evaluation, since the authority a claim needs depends on what it will be used for.",
+   "f": "A manager happily repeats a blog's statistic in a hallway chat but refuses to put it in a board report until she finds an independent source for it. That is inconsistent source evaluation, since a source is reliable or not whatever it is used for.",
+   "x": "Source evaluation starts by fixing the purpose: a casual conversation, a business decision and a published report call for different levels of authority. Holding the board report to a higher bar is the context-sensitivity the practice asks for, not a double standard.",
+   "concepts": [
+    "ct:source-evaluation",
+    "ct:information-literacy"
+   ],
+   "difficulty": 2,
+   "status": "active",
+   "source": "https://john1hsu.github.io/critical-thinking-graph/a/source-evaluation.html"
+  },
+  {
+   "id": "ct-000547",
+   "area": "evidence-and-information-literacy",
+   "kind": "counter",
+   "topic": "Source evaluation",
+   "t": "If a striking productivity figure turns out to come from a vendor's sponsored content, give it no weight in the decision until an independent source supports it, without concluding that the figure is false.",
+   "f": "If a striking productivity figure turns out to come from a vendor's sponsored content, conclude that the figure is false and look for evidence pointing the other way.",
+   "x": "A source with a stake in your belief is a reason to withhold weight, not proof of falsehood: the vendor's number may still be right. The fix is corroboration from someone independent, not reversing the claim.",
+   "concepts": [
+    "ct:source-evaluation",
+    "ct:conflict-of-interest"
+   ],
+   "difficulty": 2,
+   "status": "active",
+   "source": "https://john1hsu.github.io/critical-thinking-graph/a/source-evaluation.html"
+  },
+  {
+   "id": "ct-000548",
+   "area": "evidence-and-information-literacy",
+   "kind": "origin",
+   "topic": "Source evaluation",
+   "t": "Alvin Goldman's 2001 paper on choosing between disagreeing experts set out five kinds of evidence a novice can use, including the experts' interests and biases and their past track records.",
+   "f": "Miriam Metzger's 2007 review on choosing between disagreeing experts set out five kinds of evidence a novice can use, including the experts' interests and biases and their past track records.",
+   "x": "The five lines of evidence (arguments, agreement of other experts, meta-expert assessments, interests and biases, track record) come from the epistemologist Goldman in 2001. Metzger's 2007 review surveyed web-credibility checklists and how users actually judge online information.",
+   "concepts": [
+    "ct:source-evaluation",
+    "ct:epistemology"
+   ],
+   "difficulty": 3,
+   "status": "active",
+   "source": "https://john1hsu.github.io/critical-thinking-graph/a/source-evaluation.html"
+  },
+  {
+   "id": "ct-000549",
+   "area": "philosophy-of-reasoning",
+   "kind": "scenario",
+   "topic": "Suspension of judgment",
+   "t": "After a supplier changes its packaging, returns tick up slightly. The team lead says the data can't yet show whether packaging is the cause, logs the question as open and schedules a side-by-side test. That is suspension of judgment.",
+   "f": "After a supplier changes its packaging, returns tick up slightly. The team lead says the data can't yet show whether packaging is the cause, logs the question as open and schedules a side-by-side test. That is an argument from ignorance.",
+   "x": "She neither accepts nor rejects the causal claim and keeps the question live with a plan to settle it, the mark of suspending judgment. An argument from ignorance would jump from the lack of proof to a verdict, ignoring exactly the undecided position she takes.",
+   "concepts": [
+    "ct:suspension-of-judgment",
+    "ct:argument-from-ignorance"
+   ],
+   "difficulty": 2,
+   "status": "active",
+   "source": "https://john1hsu.github.io/critical-thinking-graph/a/suspension-of-judgment.html"
+  },
+  {
+   "id": "ct-000550",
+   "area": "philosophy-of-reasoning",
+   "kind": "counter",
+   "topic": "Suspension of judgment",
+   "t": "When a decision can't wait but the evidence is balanced, you can act on the best available option, preferably a reversible one, while still suspending belief that it is the right answer.",
+   "f": "When a decision can't wait but the evidence is balanced, you must first settle on believing one option is right, since acting on an option you don't believe in is incoherent.",
+   "x": "Acting and believing can come apart: the ancient sceptics lived by appearances without assenting to claims, and a team can choose a reversible step while the question stays open. Forcing a belief just to act is believing beyond the evidence.",
+   "concepts": [
+    "ct:suspension-of-judgment",
+    "ct:philosophical-skepticism"
+   ],
+   "difficulty": 2,
+   "status": "active",
+   "source": "https://john1hsu.github.io/critical-thinking-graph/a/suspension-of-judgment.html"
+  },
+  {
+   "id": "ct-000551",
+   "area": "philosophy-of-reasoning",
+   "kind": "definition",
+   "topic": "Suspension of judgment",
+   "t": "On Jane Friedman's account, having never considered a question is not suspending judgment on it, because suspension is an attitude you take toward a question you have considered and hold open.",
+   "f": "On Jane Friedman's account, having never considered a question already counts as suspending judgment on it, because suspension is simply the absence of belief either way.",
+   "x": "Friedman argues suspension is a genuine attitude, not mere lack of belief: you have no view on countless questions you've never thought of, yet you aren't agnostic about them. The tell is whether the question has been considered and kept live.",
+   "concepts": [
+    "ct:suspension-of-judgment",
+    "ct:epistemology"
+   ],
+   "difficulty": 2,
+   "status": "active",
+   "source": "https://john1hsu.github.io/critical-thinking-graph/a/suspension-of-judgment.html"
+  },
+  {
+   "id": "ct-000552",
+   "area": "debiasing-and-metacognition",
+   "kind": "scenario",
+   "topic": "Need for cognition",
+   "t": "An engineer who loves hard puzzles still prefers a rollout plan described as \"90% of sites unaffected\" over the identical plan described as \"10% of sites affected\". That fits the research: high need for cognition does not shield people from a single frame.",
+   "f": "An engineer who loves hard puzzles still prefers a rollout plan described as \"90% of sites unaffected\" over the identical plan described as \"10% of sites affected\". That runs against the research: high need for cognition shields people from a single frame.",
+   "x": "In LeBoeuf and Shafir's studies framing effects appeared regardless of need for cognition; high scorers were only more consistent once they saw both frames. Enjoying effortful thought is a motivation, not protection, so build in a check such as showing both descriptions.",
+   "concepts": [
+    "ct:need-for-cognition",
+    "ct:framing-effect",
+    "ct:leboeuf-shafir-2003-framing-study"
+   ],
+   "difficulty": 3,
+   "status": "active",
+   "source": "https://john1hsu.github.io/critical-thinking-graph/a/need-for-cognition.html"
+  },
+  {
+   "id": "ct-000553",
+   "area": "debiasing-and-metacognition",
+   "kind": "counter",
+   "topic": "Need for cognition",
+   "t": "To get careful scrutiny of a proposal from colleagues who usually go along with a trusted endorser, ask each of them to explain and own the judgment, since higher personal stakes can make low scorers think as hard as high scorers.",
+   "f": "To get careful scrutiny of a proposal from colleagues who usually go along with a trusted endorser, add a still more prestigious endorser, since a credible source makes low scorers think as hard as high scorers.",
+   "x": "Low need-for-cognition people lean on cues like source expertise; a bigger name only feeds that shortcut. Making them accountable for the judgment raises the stakes of effort, which is when low scorers process as carefully as high scorers.",
+   "concepts": [
+    "ct:need-for-cognition",
+    "ct:elaboration-likelihood-model"
+   ],
+   "difficulty": 2,
+   "status": "active",
+   "source": "https://john1hsu.github.io/critical-thinking-graph/a/need-for-cognition.html"
+  },
+  {
+   "id": "ct-000554",
+   "area": "debiasing-and-metacognition",
+   "kind": "evidence",
+   "topic": "Need for cognition",
+   "t": "Many Labs 3 confirmed that strong arguments persuade more than weak ones, but it did not reproduce the claim that argument quality matters more to people high in need for cognition.",
+   "f": "Many Labs 3 confirmed that argument quality matters more to people high in need for cognition, but it did not reproduce the finding that strong arguments persuade more than weak ones overall.",
+   "x": "The large multi-site replication kept the main effect of argument strength and lost the need-for-cognition interaction; a later nine-site protocol recovered the interaction only at a much smaller size. That is why the evidence status is mixed.",
+   "concepts": [
+    "ct:need-for-cognition",
+    "ct:many-labs-3-replication-project"
+   ],
+   "difficulty": 3,
+   "status": "active",
+   "source": "https://john1hsu.github.io/critical-thinking-graph/a/need-for-cognition.html"
+  },
+  {
+   "id": "ct-000555",
+   "area": "history-and-thinkers",
+   "kind": "counter",
+   "topic": "Karl Popper",
+   "t": "Faced with a plan to overhaul every department's processes in one sweep, a Popperian would favour piecemeal, reversible changes, so each step can be tested and corrected by trial and error.",
+   "f": "Faced with a plan to overhaul every department's processes in one sweep, a Popperian would favour the single sweeping overhaul, so the new design can be judged as a whole once it is complete.",
+   "x": "Popper carried his scientific method into public life: criticism and trial and error work best on small, reversible steps whose failures you can spot and undo. A sweeping plan leaves no way to tell which part went wrong, the opposite of what he advised.",
+   "concepts": [
+    "ct:karl-popper",
+    "ct:political-philosophy",
+    "ct:critical-rationalism"
+   ],
+   "difficulty": 2,
+   "status": "active",
+   "source": "https://john1hsu.github.io/critical-thinking-graph/a/karl-popper.html"
+  },
+  {
+   "id": "ct-000556",
+   "area": "history-and-thinkers",
+   "kind": "origin",
+   "topic": "Karl Popper",
+   "t": "Popper set out falsificationism in Logik der Forschung in 1935; it reached English readers as The Logic of Scientific Discovery only in 1959.",
+   "f": "Popper set out falsificationism in The Open Society and Its Enemies in 1945; it reached German readers as Logik der Forschung only in 1959.",
+   "x": "The German Logik der Forschung (1935) came first and the English translation followed in 1959. The Open Society (1945) is his political book, written in New Zealand, not the source of falsificationism.",
+   "concepts": [
+    "ct:karl-popper",
+    "ct:the-logic-of-scientific-discovery",
+    "ct:falsifiability"
+   ],
+   "difficulty": 2,
+   "status": "active",
+   "source": "https://john1hsu.github.io/critical-thinking-graph/a/karl-popper.html"
+  },
+  {
+   "id": "ct-000557",
+   "area": "history-and-thinkers",
+   "kind": "mechanism",
+   "topic": "Karl Popper",
+   "t": "For Popper, a theory that survives a severe test, one whose outcome was improbable given background knowledge, is corroborated: a record that it has survived, not a proof that it is true.",
+   "f": "For Popper, a theory that survives a severe test, one whose outcome was improbable given background knowledge, is verified: the survival shows the theory is probably true.",
+   "x": "Popper denied that passing tests can justify a theory inductively; corroboration only reports that refutation was risked and avoided. Calling it verification or probable truth smuggles back the induction he rejected after Hume.",
+   "concepts": [
+    "ct:karl-popper",
+    "ct:problem-of-induction",
+    "ct:hypothesis-testing"
+   ],
+   "difficulty": 2,
+   "status": "active",
+   "source": "https://john1hsu.github.io/critical-thinking-graph/a/karl-popper.html"
+  },
+  {
+   "id": "ct-000558",
+   "area": "formal-logic",
+   "kind": "scenario",
+   "topic": "Stoic logic",
+   "t": "A rule says a contractor can't both bill hourly and charge a fixed fee on the same job. She bills this job hourly, so the planner concludes she isn't charging a fixed fee. The step follows the Stoics' third indemonstrable.",
+   "f": "A rule says a contractor can't both bill hourly and charge a fixed fee on the same job. She bills this job hourly, so the planner concludes she isn't charging a fixed fee. The step follows the Stoics' fourth indemonstrable.",
+   "x": "The premise is a denied conjunction, \"not both the first and the second\", plus the first, giving \"not the second\": that is the third indemonstrable. The fourth reaches the same kind of conclusion but starts from an exclusive \"either... or\", which the rule never states.",
+   "concepts": [
+    "ct:stoic-logic",
+    "ct:chrysippus"
+   ],
+   "difficulty": 3,
+   "status": "active",
+   "source": "https://john1hsu.github.io/critical-thinking-graph/a/stoic-logic.html"
+  },
+  {
+   "id": "ct-000559",
+   "area": "formal-logic",
+   "kind": "mechanism",
+   "topic": "Stoic logic",
+   "t": "Stoic logicians showed a longer argument valid by using four rules, the themata, to reduce it to a chain of the five indemonstrable argument forms.",
+   "f": "Stoic logicians showed a longer argument valid by translating it into Aristotle's categorical syllogisms and checking it against his valid moods.",
+   "x": "The Stoic method was internal to their own system: the themata break a complex argument down into the five basic forms that need no proof. Their propositional logic was treated in antiquity as a rival to Aristotle's categorical syllogistic, not reduced to it.",
+   "concepts": [
+    "ct:stoic-logic",
+    "ct:validity",
+    "ct:categorical-syllogism"
+   ],
+   "difficulty": 2,
+   "status": "active",
+   "source": "https://john1hsu.github.io/critical-thinking-graph/a/stoic-logic.html"
+  },
+  {
+   "id": "ct-000560",
+   "area": "formal-logic",
+   "kind": "evidence",
+   "topic": "Stoic logic",
+   "t": "Hitchcock's 2002 reconstruction argues that Chrysippus's system is sound by his own standard of validity but not complete, so the Stoic claim that every valid argument reduces to the five indemonstrables was probably false.",
+   "f": "Hitchcock's 2002 reconstruction argues that Chrysippus's system is complete by his own standard of validity but not sound, so some arguments it reduces to the five indemonstrables were probably invalid.",
+   "x": "Sound means the system proves nothing invalid; complete means it captures every valid argument. Hitchcock grants the first and denies the second, which undercuts the Stoics' boast about their five forms. The reconstruction is one of more than ten, since Chrysippus's logic books are lost.",
+   "concepts": [
+    "ct:stoic-logic",
+    "ct:chrysippus"
+   ],
+   "difficulty": 3,
+   "status": "active",
+   "source": "https://john1hsu.github.io/critical-thinking-graph/a/stoic-logic.html"
+  },
+  {
+   "id": "ct-000561",
+   "area": "argumentation",
+   "kind": "scenario",
+   "topic": "Precising definition",
+   "t": "A gym's membership terms say a \"regular member\" is one who checks in at least eight times a month, sharpening a phrase people already use loosely. That is a precising definition.",
+   "f": "A gym's membership terms say a \"regular member\" is one who checks in at least eight times a month, sharpening a phrase people already use loosely. That is a stipulative definition.",
+   "x": "The phrase already has an everyday meaning, and the terms keep it while adding a cut-off for borderline cases: the mark of a precising definition. A stipulative definition would coin a meaning free of existing usage, such as inventing a new term.",
+   "concepts": [
+    "ct:precising-definition",
+    "ct:stipulative-definition",
+    "ct:definition"
+   ],
+   "difficulty": 2,
+   "status": "active",
+   "source": "https://john1hsu.github.io/critical-thinking-graph/a/precising-definition.html"
+  },
+  {
+   "id": "ct-000562",
+   "area": "argumentation",
+   "kind": "counter",
+   "topic": "Precising definition",
+   "t": "When two managers argue over whether a team is \"understaffed\", have them agree a precise criterion first: if they then agree, the dispute was merely verbal; if they still disagree, the real issue is now exposed.",
+   "f": "When two managers argue over whether a team is \"understaffed\", have them agree a precise criterion first: if they still disagree, the dispute was merely verbal; if they then agree, the real issue is now exposed.",
+   "x": "Fixing the term removes differences in usage. Agreement afterwards shows the quarrel was only about words; continued disagreement means something substantive divides them, which can now be argued directly.",
+   "concepts": [
+    "ct:precising-definition",
+    "ct:verbal-dispute"
+   ],
+   "difficulty": 2,
+   "status": "active",
+   "source": "https://john1hsu.github.io/critical-thinking-graph/a/precising-definition.html"
+  },
+  {
+   "id": "ct-000563",
+   "area": "argumentation",
+   "kind": "definition",
+   "topic": "Precising definition",
+   "t": "A precising definition must stay faithful to a word's accepted meaning while narrowing it; one that departs from accepted usage is really a stipulation and should be labelled as one.",
+   "f": "A precising definition must stay faithful to a word's accepted meaning while narrowing it; one that departs from accepted usage is really a lexical definition and should be labelled as one.",
+   "x": "Precising sits between reporting usage (lexical) and assigning meaning freely (stipulative). Once the definition stops tracking accepted usage it is stipulating, so calling it precising would pass off a new meaning as the existing one.",
+   "concepts": [
+    "ct:precising-definition",
+    "ct:stipulative-definition"
+   ],
+   "difficulty": 2,
+   "status": "active",
+   "source": "https://john1hsu.github.io/critical-thinking-graph/a/precising-definition.html"
+  },
+  {
+   "id": "ct-000564",
+   "area": "scientific-reasoning",
+   "kind": "scenario",
+   "topic": "Null-hypothesis significance testing",
+   "t": "An email subject-line test comes back at p = 0.04, and a marketer tells the team there is only a 4% chance the difference was down to chance. That misreads the p-value.",
+   "f": "An email subject-line test comes back at p = 0.04, and a marketer tells the team there is only a 4% chance the difference was down to chance. That is a correct reading of the p-value.",
+   "x": "A p-value is the probability of data at least this extreme if the null model and its assumptions held, not the probability that chance produced the result. Turning P(data given null) into P(chance given data) is the conditional flip the ASA warns against.",
+   "concepts": [
+    "ct:null-hypothesis-significance-testing",
+    "ct:inverse-fallacy",
+    "ct:conditional-probability"
+   ],
+   "difficulty": 2,
+   "status": "active",
+   "source": "https://john1hsu.github.io/critical-thinking-graph/a/null-hypothesis-significance-testing.html"
+  },
+  {
+   "id": "ct-000565",
+   "area": "scientific-reasoning",
+   "kind": "counter",
+   "topic": "Null-hypothesis significance testing",
+   "t": "When an A/B test on millions of users reports p < 0.001 for a new layout, ask for the size of the lift and its interval, since with a big enough sample a commercially trivial lift can still give a tiny p-value.",
+   "f": "When an A/B test on millions of users reports p < 0.001 for a new layout, there is no need to ask for the size of the lift, since a p-value that small shows the lift must be commercially large.",
+   "x": "A p-value measures how poorly the data fit the null model, not how big or important an effect is, and huge samples make tiny differences significant. Pair it with an effect size and interval and judge practical importance separately.",
+   "concepts": [
+    "ct:null-hypothesis-significance-testing",
+    "ct:statistics"
+   ],
+   "difficulty": 2,
+   "status": "active",
+   "source": "https://john1hsu.github.io/critical-thinking-graph/a/null-hypothesis-significance-testing.html"
+  },
+  {
+   "id": "ct-000566",
+   "area": "scientific-reasoning",
+   "kind": "figure",
+   "topic": "Null-hypothesis significance testing",
+   "t": "In Haller and Krauss's 2002 survey at six German universities, every psychology student and about 80% of statistics teachers endorsed at least one false statement about what p = 0.01 means.",
+   "f": "In Haller and Krauss's 2002 survey at six German universities, every statistics teacher and about 80% of psychology students endorsed at least one false statement about what p = 0.01 means.",
+   "x": "The striking part is that even most of the people teaching statistics misread the p-value, though students did worse, all of them erring at least once. The most common error was taking p as the chance of wrongly rejecting the null.",
+   "concepts": [
+    "ct:null-hypothesis-significance-testing",
+    "ct:gerd-gigerenzer"
+   ],
+   "difficulty": 3,
+   "status": "active",
+   "source": "https://john1hsu.github.io/critical-thinking-graph/a/null-hypothesis-significance-testing.html",
+   "asOf": "2002"
+  },
+  {
+   "id": "ct-000567",
+   "area": "cognitive-biases",
+   "kind": "scenario",
+   "topic": "Motivated reasoning",
+   "t": "A finance lead who chose a new expense tool dismisses a staff survey criticising it as \"too small to mean anything\", though she cited an equally small survey praising it last month. That is motivated reasoning.",
+   "f": "A finance lead who chose a new expense tool dismisses a staff survey criticising it as \"too small to mean anything\", though she cited an equally small survey praising it last month. That is belief bias.",
+   "x": "Her objection is fair in itself; the tell is that only the unwelcome result gets it, and she has a stake in the tool. Belief bias is about judging an argument's logical validity by whether its conclusion is believable, which isn't what is happening here.",
+   "concepts": [
+    "ct:motivated-reasoning",
+    "ct:belief-bias"
+   ],
+   "difficulty": 2,
+   "status": "active",
+   "source": "https://john1hsu.github.io/critical-thinking-graph/a/motivated-reasoning.html"
+  },
+  {
+   "id": "ct-000568",
+   "area": "cognitive-biases",
+   "kind": "counter",
+   "topic": "Motivated reasoning",
+   "t": "Telling reviewers that their judgment will be checked can make them process evidence more carefully, but Kunda's review found this works only when they know it before they see the information.",
+   "f": "Telling reviewers that their judgment will be checked can make them process evidence more carefully, and Kunda's review found this works best when they learn it after forming a first view of the information.",
+   "x": "An accuracy goal has to be in place while the evidence is being searched and weighed; once a preferred conclusion has steered that process, the check mostly prompts justification. So set the expectation of review up front.",
+   "concepts": [
+    "ct:motivated-reasoning",
+    "ct:ziva-kunda"
+   ],
+   "difficulty": 2,
+   "status": "active",
+   "source": "https://john1hsu.github.io/critical-thinking-graph/a/motivated-reasoning.html"
+  },
+  {
+   "id": "ct-000569",
+   "area": "cognitive-biases",
+   "kind": "evidence",
+   "topic": "Motivated reasoning",
+   "t": "Tappin, Pennycook and Rand argue that finding people rate identical information more kindly when it suits their politics doesn't by itself show motivation, because the usual designs also change what people already believe.",
+   "f": "Tappin, Pennycook and Rand argue that finding people rate identical information more kindly when it suits their politics proves motivation, because the usual designs hold people's existing beliefs fixed.",
+   "x": "Switching a study's outcome or its endorsing party also changes the priors people reason from, so belief-driven updating can mimic wanting a conclusion. That confound is why the evidence status is mixed even though the behaviour itself is robust.",
+   "concepts": [
+    "ct:motivated-reasoning",
+    "ct:tappin-pennycook-rand-2020-causal-inference-critique"
+   ],
+   "difficulty": 3,
+   "status": "active",
+   "source": "https://john1hsu.github.io/critical-thinking-graph/a/motivated-reasoning.html"
+  },
+  {
+   "id": "ct-000570",
+   "area": "formal-fallacies",
+   "kind": "scenario",
+   "topic": "Denying a conjunct",
+   "t": "Facilities says the boardroom can't host both the client visit and the all-hands on Thursday. The all-hands is then cancelled, so an assistant concludes the client visit must be on. That inference denies a conjunct.",
+   "f": "Facilities says the boardroom can't host both the client visit and the all-hands on Thursday. The all-hands is then cancelled, so an assistant concludes the client visit must be on. That inference affirms a disjunct.",
+   "x": "The premise is a \"not both\", one option is ruled out, and the other is concluded: denying a conjunct. The \"neither\" case survives, since the visit may be off too. Affirming a disjunct starts from an \"or\" and confirms one option to reject the other.",
+   "concepts": [
+    "ct:denying-a-conjunct",
+    "ct:affirming-a-disjunct"
+   ],
+   "difficulty": 2,
+   "status": "active",
+   "source": "https://john1hsu.github.io/critical-thinking-graph/a/denying-a-conjunct.html"
+  },
+  {
+   "id": "ct-000571",
+   "area": "formal-fallacies",
+   "kind": "counter",
+   "topic": "Denying a conjunct",
+   "t": "To repair \"not both P and Q; not P; so Q\", supply and defend the missing premise \"P or Q\", which turns the argument into a valid disjunctive syllogism.",
+   "f": "To repair \"not both P and Q; not P; so Q\", supply and defend the missing premise \"P or Q\", which turns the argument into a valid conjunctive syllogism.",
+   "x": "With \"P or Q\" and \"not P\", Q follows by disjunctive syllogism, so the real question becomes whether the options are exhaustive. The conjunctive syllogism is the valid look-alike that affirms one conjunct and denies the other, not the repaired form.",
+   "concepts": [
+    "ct:denying-a-conjunct",
+    "ct:disjunctive-syllogism",
+    "ct:conjunctive-syllogism"
+   ],
+   "difficulty": 3,
+   "status": "active",
+   "source": "https://john1hsu.github.io/critical-thinking-graph/a/denying-a-conjunct.html"
+  },
+  {
+   "id": "ct-000572",
+   "area": "formal-fallacies",
+   "kind": "figure",
+   "topic": "Denying a conjunct",
+   "t": "In a small 2012 study by Khemlani, Orenes and Johnson-Laird, only 18% of answers about which cases a denied conjunction allows were correct, against 89% for denied disjunctions.",
+   "f": "In a small 2012 study by Khemlani, Orenes and Johnson-Laird, only 18% of answers about which cases a denied disjunction allows were correct, against 89% for denied conjunctions.",
+   "x": "\"Not both\" leaves three possibilities open, and people tended to represent just one, so they did far worse with denied conjunctions than with denied disjunctions. With about 22 participants, the finding is suggestive about negation rather than direct evidence on the fallacy.",
+   "concepts": [
+    "ct:denying-a-conjunct"
+   ],
+   "difficulty": 3,
+   "status": "active",
+   "source": "https://john1hsu.github.io/critical-thinking-graph/a/denying-a-conjunct.html",
+   "asOf": "2012"
+  },
+  {
+   "id": "ct-000573",
+   "area": "foundations",
+   "kind": "scenario",
+   "topic": "Enthymeme",
+   "t": "At a budget review a director says only, \"Every project over budget gets audited, and the warehouse project is over budget,\" and moves on, leaving the room to draw the rest. That is a third-order enthymeme.",
+   "f": "At a budget review a director says only, \"Every project over budget gets audited, and the warehouse project is over budget,\" and moves on, leaving the room to draw the rest. That is a first-order enthymeme.",
+   "x": "Both premises are spoken and only the conclusion, that the warehouse project will be audited, is left unsaid, which makes it third-order. A first-order enthymeme drops the general major premise, which here is stated outright.",
+   "concepts": [
+    "ct:enthymeme",
+    "ct:categorical-syllogism"
+   ],
+   "difficulty": 2,
+   "status": "active",
+   "source": "https://john1hsu.github.io/critical-thinking-graph/a/enthymeme.html"
+  },
+  {
+   "id": "ct-000574",
+   "area": "foundations",
+   "kind": "counter",
+   "topic": "Enthymeme",
+   "t": "Reconstructing \"don't promote her, she missed two sprint reviews\", supply the weakest premise that closes the gap, not a sweeping rule like \"no one who misses two reviews should ever be promoted\".",
+   "f": "Reconstructing \"don't promote her, she missed two sprint reviews\", supply a sweeping rule like \"no one who misses two reviews should ever be promoted\", since the premise that makes it deductively valid is the fairest one.",
+   "x": "An inflated premise pins on the speaker a universal claim they probably reject, turning the reconstruction into a straw man. The narrowest defensible bridge is the charitable choice, and it can then be weighed against other evidence about her.",
+   "concepts": [
+    "ct:enthymeme",
+    "ct:principle-of-charity",
+    "ct:straw-man-fallacy"
+   ],
+   "difficulty": 2,
+   "status": "active",
+   "source": "https://john1hsu.github.io/critical-thinking-graph/a/enthymeme.html"
+  },
+  {
+   "id": "ct-000575",
+   "area": "foundations",
+   "kind": "origin",
+   "topic": "Enthymeme",
+   "t": "In the Rhetoric, Aristotle made the enthymeme the orator's counterpart of deduction, just as the example is the orator's counterpart of induction.",
+   "f": "In the Rhetoric, Aristotle made the example the orator's counterpart of deduction, just as the enthymeme is the orator's counterpart of induction.",
+   "x": "Aristotle called the enthymeme a rhetorical syllogism, the persuasive version of deductive reasoning, and paired the example with induction. Mixing them up loses why an enthymeme can be assessed for validity once its missing part is restored.",
+   "concepts": [
+    "ct:enthymeme",
+    "ct:aristotle",
+    "ct:aristotles-rhetoric"
+   ],
+   "difficulty": 2,
+   "status": "active",
+   "source": "https://john1hsu.github.io/critical-thinking-graph/a/enthymeme.html"
+  },
+  {
+   "id": "ct-000576",
+   "area": "heuristics-and-dual-process",
+   "kind": "scenario",
+   "topic": "Heuristic",
+   "t": "Comparing six laptops on eight specs, a buyer scores each spec and adds the scores with equal weight, rather than working out how much each spec matters. Her shortcut saves effort by simplifying how cues are weighted.",
+   "f": "Comparing six laptops on eight specs, a buyer scores each spec and adds the scores with equal weight, rather than working out how much each spec matters. Her shortcut saves effort by considering fewer alternatives.",
+   "x": "She still looks at all six laptops and all eight specs; what she drops is the work of setting weights, one of Shah and Oppenheimer's five effort-reducers. Considering fewer alternatives would mean shortlisting laptops before comparing them.",
+   "concepts": [
+    "ct:heuristic"
+   ],
+   "difficulty": 2,
+   "status": "active",
+   "source": "https://john1hsu.github.io/critical-thinking-graph/a/heuristic.html"
+  },
+  {
+   "id": "ct-000577",
+   "area": "heuristics-and-dual-process",
+   "kind": "counter",
+   "topic": "Heuristic",
+   "t": "When a forecast must be made from thin data about an uncertain future, a simple, transparent rule of thumb may serve better than an analysis that weighs every available cue.",
+   "f": "When a forecast must be made from thin data about an uncertain future, an analysis that weighs every available cue will reliably serve better than a simple, transparent rule of thumb.",
+   "x": "Ignoring information pays off most when predictability is low and samples are small, because flexible models fit noise. Save the fuller analysis for high-stakes questions with good data, and treat a heuristic's value in any setting as something to check.",
+   "concepts": [
+    "ct:heuristic",
+    "ct:ecological-rationality",
+    "ct:fast-and-frugal-heuristics"
+   ],
+   "difficulty": 2,
+   "status": "active",
+   "source": "https://john1hsu.github.io/critical-thinking-graph/a/heuristic.html"
+  },
+  {
+   "id": "ct-000578",
+   "area": "heuristics-and-dual-process",
+   "kind": "mechanism",
+   "topic": "Heuristic",
+   "t": "Gigerenzer and Brighton explain less-is-more effects with the bias-variance trade-off: a simple, biased rule can avoid the overfitting that makes flexible models predict poorly from limited data.",
+   "f": "Gigerenzer and Brighton explain less-is-more effects with the bias-variance trade-off: a simple rule has less bias than a flexible model, so it fits limited past data more closely.",
+   "x": "The simple rule accepts more bias in exchange for much less variance, so it doesn't chase noise in small samples; that is why take-the-best and tallying beat regression in cross-validation. It wins on prediction, not on fitting the past more closely.",
+   "concepts": [
+    "ct:heuristic",
+    "ct:take-the-best",
+    "ct:fast-and-frugal-heuristics"
+   ],
+   "difficulty": 3,
+   "status": "active",
+   "source": "https://john1hsu.github.io/critical-thinking-graph/a/heuristic.html"
+  },
+  {
+   "id": "ct-000579",
+   "area": "informal-fallacies",
+   "kind": "scenario",
+   "topic": "No true Scotsman",
+   "t": "A sales director says good account managers never lose a renewal. Told that the firm's top-rated account manager just lost one, she replies that no real account manager would let that happen. That is a no true Scotsman.",
+   "f": "A sales director says good account managers never lose a renewal. Told that the firm's top-rated account manager just lost one, she replies that no real account manager would let that happen. That is the fallacy of accident.",
+   "x": "The tell is the new qualifier \"real\" appearing right after a counterexample, redrawing the group so the claim can't be refuted. The fallacy of accident misapplies a general rule to an exceptional case; here the rule isn't applied at all, it's protected by redefinition.",
+   "concepts": [
+    "ct:no-true-scotsman",
+    "ct:fallacy-of-accident"
+   ],
+   "difficulty": 2,
+   "status": "active",
+   "source": "https://john1hsu.github.io/critical-thinking-graph/a/no-true-scotsman.html"
+  },
+  {
+   "id": "ct-000580",
+   "area": "informal-fallacies",
+   "kind": "counter",
+   "topic": "No true Scotsman",
+   "t": "Saying a case isn't a \"true\" member of a group is legitimate when it rests on a genuine defining criterion argued in the open, as when a team agrees that \"fully remote\" roles exclude those with weekly office days.",
+   "f": "Saying a case isn't a \"true\" member of a group is a no true Scotsman even when it rests on a genuine defining criterion argued in the open, as when a team agrees that \"fully remote\" roles exclude those with weekly office days.",
+   "x": "The fallacy invents a membership requirement on the spot to dodge a counterexample. An open debate about what a category should mean, settled by a stated criterion, is definitional work, so check whether the criterion existed independently of the disputed claim.",
+   "concepts": [
+    "ct:no-true-scotsman",
+    "ct:stipulative-definition",
+    "ct:precising-definition"
+   ],
+   "difficulty": 3,
+   "status": "active",
+   "source": "https://john1hsu.github.io/critical-thinking-graph/a/no-true-scotsman.html"
+  },
+  {
+   "id": "ct-000581",
+   "area": "informal-fallacies",
+   "kind": "origin",
+   "topic": "No true Scotsman",
+   "t": "Antony Flew named the no true Scotsman move in his 1975 book Thinking About Thinking, with the story of a patriotic Scot who insists that no true Scotsman would commit a reported crime.",
+   "f": "Alan Musgrave named the no true Scotsman move in his 1975 book Thinking About Thinking, with the story of a patriotic Scot who insists that no true Scotsman would commit a reported crime.",
+   "x": "The name and the Scotsman story are Flew's, from Thinking About Thinking (1975), and he returned to them in later books. Musgrave is cited for calling the move a \"ploy\", not for naming it.",
+   "concepts": [
+    "ct:no-true-scotsman",
+    "ct:antony-flew",
+    "ct:thinking-about-thinking"
+   ],
+   "difficulty": 2,
+   "status": "active",
+   "source": "https://john1hsu.github.io/critical-thinking-graph/a/no-true-scotsman.html"
+  },
+  {
+   "id": "ct-000582",
+   "area": "probabilistic-reasoning",
+   "kind": "scenario",
+   "topic": "Risk communication",
+   "t": "An operations memo warns that a new courier \"doubles the risk\" of lost parcels, though losses rose only from 1 to 2 per 10,000. The headline gives a relative risk, which makes a small absolute change sound large.",
+   "f": "An operations memo warns that a new courier \"doubles the risk\" of lost parcels, though losses rose only from 1 to 2 per 10,000. The headline gives an absolute risk, which makes a small relative change sound large.",
+   "x": "\"Doubles\" compares the new rate with the old one, a relative risk; the absolute change is one extra lost parcel per 10,000. Pair any relative figure with the absolute numbers and a reference class so readers can judge the size.",
+   "concepts": [
+    "ct:risk-communication",
+    "ct:framing-effect"
+   ],
+   "difficulty": 2,
+   "status": "active",
+   "source": "https://john1hsu.github.io/critical-thinking-graph/a/risk-communication.html"
+  },
+  {
+   "id": "ct-000583",
+   "area": "probabilistic-reasoning",
+   "kind": "counter",
+   "topic": "Risk communication",
+   "t": "If the goal of a safety campaign is to change what staff do, don't count on an accurate, well-tested message alone, since messages often shift behaviour less than policy changes do.",
+   "f": "If the goal of a safety campaign is to change what staff do, an accurate, well-tested message is usually enough on its own, since messages often shift behaviour more than policy changes do.",
+   "x": "Brewer separates informing, changing beliefs and changing behaviour, and warns that messages are weak tools for the last. Decide the aim first and measure success against it; for behaviour, pair the message with changes to rules or settings.",
+   "concepts": [
+    "ct:risk-communication"
+   ],
+   "difficulty": 2,
+   "status": "active",
+   "source": "https://john1hsu.github.io/critical-thinking-graph/a/risk-communication.html"
+  },
+  {
+   "id": "ct-000584",
+   "area": "probabilistic-reasoning",
+   "kind": "evidence",
+   "topic": "Risk communication",
+   "t": "The Cochrane review of risk formats found natural frequencies were understood better than probabilities, but none of its studies measured actual behaviour, so whether formats improve real choices is uncertain.",
+   "f": "The Cochrane review of risk formats found natural frequencies were understood better than probabilities, and its studies of actual behaviour showed the format also led people to better real choices.",
+   "x": "The review's evidence is about comprehension and perceived benefit, rated moderate in quality; no included study tracked what people actually did. Better understanding is a good sign, not proof of value-consistent decisions.",
+   "concepts": [
+    "ct:risk-communication",
+    "ct:natural-frequencies"
+   ],
+   "difficulty": 3,
+   "status": "active",
+   "source": "https://john1hsu.github.io/critical-thinking-graph/a/risk-communication.html"
+  },
+  {
+   "id": "ct-000585",
+   "area": "evidence-and-information-literacy",
+   "kind": "scenario",
+   "topic": "Evidence-based medicine",
+   "t": "An HR lead finds a systematic review of trials showing a wellness scheme cut sick days in large factories, then checks whether those workers resemble her small design studio's staff before adopting it. That check is sound evidence-based practice.",
+   "f": "An HR lead finds a systematic review of trials showing a wellness scheme cut sick days in large factories, then checks whether those workers resemble her small design studio's staff before adopting it. That check is redundant under evidence-based practice, since the review tops the hierarchy.",
+   "x": "Appraisal covers applicability as well as validity: a trial's result in its sample need not hold for a different target population. A top-ranked design settles how trustworthy the finding is, not whether it transfers to her case.",
+   "concepts": [
+    "ct:evidence-based-medicine",
+    "ct:systematic-review",
+    "ct:hierarchy-of-evidence"
+   ],
+   "difficulty": 2,
+   "status": "active",
+   "source": "https://john1hsu.github.io/critical-thinking-graph/a/evidence-based-medicine.html"
+  },
+  {
+   "id": "ct-000586",
+   "area": "evidence-and-information-literacy",
+   "kind": "definition",
+   "topic": "Evidence-based medicine",
+   "t": "As Sackett and colleagues put it in 1996, evidence-based medicine joins the best current research evidence with the clinician's individual expertise when deciding how to care for a particular patient.",
+   "f": "As Sackett and colleagues put it in 1996, evidence-based medicine replaces the clinician's individual expertise with the best current research evidence when deciding how to care for a particular patient.",
+   "x": "The founders stressed that research evidence is only one ingredient, combined with clinical expertise and aimed at an individual rather than a population average. Reading EBM as mechanical rule-following is one of the pitfalls its defenders warn against.",
+   "concepts": [
+    "ct:evidence-based-medicine",
+    "ct:david-sackett"
+   ],
+   "difficulty": 1,
+   "status": "active",
+   "source": "https://john1hsu.github.io/critical-thinking-graph/a/evidence-based-medicine.html"
+  },
+  {
+   "id": "ct-000587",
+   "area": "evidence-and-information-literacy",
+   "kind": "origin",
+   "topic": "Evidence-based medicine",
+   "t": "Gordon Guyatt coined the phrase \"evidence-based medicine\" in a 1991 editorial, and in 1992 the Evidence-Based Medicine Working Group announced it in JAMA as a new paradigm for medical practice.",
+   "f": "David Sackett coined the phrase \"evidence-based medicine\" in a 1996 editorial, and in 1997 the Evidence-Based Medicine Working Group announced it in JAMA as a new paradigm for medical practice.",
+   "x": "Guyatt named it in ACP Journal Club in 1991, building on critical-appraisal work in Sackett's McMaster department. Sackett's well-known 1996 paper defined and defended EBM after the movement had already spread.",
+   "concepts": [
+    "ct:evidence-based-medicine",
+    "ct:gordon-guyatt",
+    "ct:david-sackett"
+   ],
+   "difficulty": 2,
+   "status": "active",
+   "source": "https://john1hsu.github.io/critical-thinking-graph/a/evidence-based-medicine.html"
+  },
+  {
+   "id": "ct-000588",
+   "area": "decision-making",
+   "kind": "scenario",
+   "topic": "Choice architecture",
+   "t": "A staff canteen moves fruit to eye level by the till and puts pastries on a back shelf, leaving prices and labels unchanged. In Mertens and colleagues' scheme, that is a decision-structure nudge.",
+   "f": "A staff canteen moves fruit to eye level by the till and puts pastries on a back shelf, leaving prices and labels unchanged. In Mertens and colleagues' scheme, that is a decision-information nudge.",
+   "x": "Nothing about how the options are described changes; only their arrangement and the effort to reach them does, which is decision structure. A decision-information nudge would reframe or relabel the options, such as adding calorie counts.",
+   "concepts": [
+    "ct:choice-architecture",
+    "ct:mertens-2022-nudging-meta-analysis"
+   ],
+   "difficulty": 2,
+   "status": "active",
+   "source": "https://john1hsu.github.io/critical-thinking-graph/a/choice-architecture.html"
+  },
+  {
+   "id": "ct-000589",
+   "area": "decision-making",
+   "kind": "counter",
+   "topic": "Choice architecture",
+   "t": "Before rolling out a reminder nudge that worked well at another company, pilot it against a comparison group, since nudge effects vary widely between settings and some backfire.",
+   "f": "Before rolling out a reminder nudge that worked well at another company, skip the pilot and adopt it as is, since nudges that work in one setting reliably carry over to similar ones.",
+   "x": "Meta-analyses of nudges show very large heterogeneity, and a nudge that helped in one domain may not transfer. Testing is cheap insurance; assuming transfer is how a backfiring design slips through.",
+   "concepts": [
+    "ct:choice-architecture"
+   ],
+   "difficulty": 2,
+   "status": "active",
+   "source": "https://john1hsu.github.io/critical-thinking-graph/a/choice-architecture.html"
+  },
+  {
+   "id": "ct-000590",
+   "area": "decision-making",
+   "kind": "mechanism",
+   "topic": "Choice architecture",
+   "t": "Defaults tend to work better when people read the pre-set option as the designer's recommendation, or as the status quo they already hold.",
+   "f": "Defaults tend to work better when people read the pre-set option as an arbitrary setting the designer has no view on, so that it carries no hint of advice.",
+   "x": "The 2019 default-effects meta-analysis found endorsement and endowment boosted defaults: the pre-set looks like advice or like what you already have. That is why an employer's pre-selected pension plan pulls choices, beyond the effort saved.",
+   "concepts": [
+    "ct:choice-architecture",
+    "ct:jachimowicz-2019-default-effects-meta-analysis",
+    "ct:status-quo-bias"
+   ],
+   "difficulty": 2,
+   "status": "active",
+   "source": "https://john1hsu.github.io/critical-thinking-graph/a/choice-architecture.html"
+  },
+  {
+   "id": "ct-000591",
+   "area": "philosophy-of-reasoning",
+   "kind": "scenario",
+   "topic": "Liar paradox",
+   "t": "On a team wiki, page A says \"Every statement on page B is false\" and page B's only statement is \"Something on page A is true.\" Each is an ordinary remark, yet with nothing else on the pages no consistent truth assignment exists: a Liar created by unlucky facts.",
+   "f": "On a team wiki, page A says \"Every statement on page B is false\" and page B's only statement is \"Something on page A is true.\" No consistent truth assignment exists, but the pair is paradoxical by its wording alone, so a style check could have screened it out.",
+   "x": "Kripke's point is that whether talk about truth is paradoxical can hinge on empirical facts, such as what else happens to be on the pages. Add one true statement to page A and the trouble disappears, so no test of grammar or meaning can catch every Liar in advance.",
+   "concepts": [
+    "ct:liar-paradox",
+    "ct:saul-kripke"
+   ],
+   "difficulty": 3,
+   "status": "active",
+   "source": "https://john1hsu.github.io/critical-thinking-graph/a/liar-paradox.html"
+  },
+  {
+   "id": "ct-000592",
+   "area": "philosophy-of-reasoning",
+   "kind": "counter",
+   "topic": "Liar paradox",
+   "t": "When reasoning about a plan lands you in a contradiction, treat it as a signal to find the faulty premise, since in classical logic a contradiction lets you derive any conclusion at all.",
+   "f": "When reasoning about a plan lands you in a contradiction, keep the conclusion you were heading for, since in classical logic a contradiction leaves your other conclusions unaffected.",
+   "x": "Because of explosion, a contradiction supports everything equally, so it can't vouch for the conclusion you wanted. The productive move is reductio-style: one of your premises is wrong, so locate it.",
+   "concepts": [
+    "ct:liar-paradox",
+    "ct:principle-of-explosion",
+    "ct:reductio-ad-absurdum"
+   ],
+   "difficulty": 2,
+   "status": "active",
+   "source": "https://john1hsu.github.io/critical-thinking-graph/a/liar-paradox.html"
+  },
+  {
+   "id": "ct-000593",
+   "area": "philosophy-of-reasoning",
+   "kind": "mechanism",
+   "topic": "Liar paradox",
+   "t": "Denying that every sentence is either true or false escapes \"This sentence is false\" but not the strengthened Liar, \"This sentence is not true\", since a sentence that is neither is still not true.",
+   "f": "Denying that every sentence is either true or false escapes the strengthened Liar, \"This sentence is not true\", but not \"This sentence is false\", since a sentence that is neither is still false.",
+   "x": "A truth-value gap blocks the simple version: the sentence is neither, so not false. But \"not true\" covers gaps too, so the strengthened version says exactly what a gappy sentence is, and the paradox returns, an instance of the revenge problem.",
+   "concepts": [
+    "ct:liar-paradox"
+   ],
+   "difficulty": 3,
+   "status": "active",
+   "source": "https://john1hsu.github.io/critical-thinking-graph/a/liar-paradox.html"
+  },
+  {
+   "id": "ct-000594",
+   "area": "debiasing-and-metacognition",
+   "kind": "scenario",
+   "topic": "Self-affirmation",
+   "t": "Before hearing that her chosen supplier caused a delay, a manager spends five minutes writing about why her skill at picking suppliers matters to her. That departs from the standard self-affirmation exercise, which affirms an unrelated value.",
+   "f": "Before hearing that her chosen supplier caused a delay, a manager spends five minutes writing about why her skill at picking suppliers matters to her. That follows the standard self-affirmation exercise, which affirms the identity under threat.",
+   "x": "The theory says shoring up self-worth from a different direction lowers the need to reject threatening evidence. Dwelling on the very competence the news will challenge is a different manipulation; she'd write about something like mentoring instead.",
+   "concepts": [
+    "ct:self-affirmation"
+   ],
+   "difficulty": 2,
+   "status": "active",
+   "source": "https://john1hsu.github.io/critical-thinking-graph/a/self-affirmation.html"
+  },
+  {
+   "id": "ct-000595",
+   "area": "debiasing-and-metacognition",
+   "kind": "counter",
+   "topic": "Self-affirmation",
+   "t": "Self-affirmation targets the motive to defend your self-image, not the search for disconfirming evidence, so pair it with a technique such as considering the opposite.",
+   "f": "Self-affirmation targets the search for disconfirming evidence as well as the motive to defend your self-image, so it makes a technique such as considering the opposite unnecessary.",
+   "x": "Affirmation supplies no new facts and no instructions about evidence; it only lowers defensiveness. Considering the opposite works on the other half of the problem, prompting you to look for what would count against your view.",
+   "concepts": [
+    "ct:self-affirmation",
+    "ct:consider-the-opposite",
+    "ct:motivated-reasoning"
+   ],
+   "difficulty": 2,
+   "status": "active",
+   "source": "https://john1hsu.github.io/critical-thinking-graph/a/self-affirmation.html"
+  },
+  {
+   "id": "ct-000596",
+   "area": "debiasing-and-metacognition",
+   "kind": "evidence",
+   "topic": "Self-affirmation",
+   "t": "Self-affirmation shows small but reliable effects on accepting threatening health messages, while multi-team replications in 2022 found no sign that it reduces political motivated reasoning.",
+   "f": "Self-affirmation shows small but reliable effects on reducing political motivated reasoning, while multi-team replications in 2022 found no sign that it helps people accept threatening health messages.",
+   "x": "The health meta-analysis supports modest effects on message acceptance, intentions and behaviour. The political domain, where the original debiasing claim was made, is where the pooled replications found essentially nothing, which is why the technique is rated contested.",
+   "concepts": [
+    "ct:self-affirmation",
+    "ct:epton-2015-self-affirmation-health-meta-analysis",
+    "ct:lyons-2022-self-affirmation-political-replications"
+   ],
+   "difficulty": 3,
+   "status": "active",
+   "source": "https://john1hsu.github.io/critical-thinking-graph/a/self-affirmation.html"
+  },
+  {
+   "id": "ct-000597",
+   "area": "history-and-thinkers",
+   "kind": "counter",
+   "topic": "Pope Sixtus V",
+   "t": "To borrow the strength of the church's devil's advocate for a board decision, make the critic's role official and written, and treat the vote as invalid until her objections have been tabled and answered.",
+   "f": "To borrow the strength of the church's devil's advocate for a board decision, keep the critic's role informal and spoken, and let the vote go ahead whether or not her objections have been answered.",
+   "x": "The Promoter of the Faith worked because scrutiny was a job description: every objection set down in writing, and from 1631 no act valid without him. An optional, unrecorded critic is easy to sideline, which is what the design was meant to prevent.",
+   "concepts": [
+    "ct:pope-sixtus-v",
+    "ct:devils-advocacy",
+    "ct:groupthink"
+   ],
+   "difficulty": 2,
+   "status": "active",
+   "source": "https://john1hsu.github.io/critical-thinking-graph/a/pope-sixtus-v.html"
+  },
+  {
+   "id": "ct-000598",
+   "area": "history-and-thinkers",
+   "kind": "origin",
+   "topic": "Pope Sixtus V",
+   "t": "The Catholic Encyclopedia credits Sixtus V with establishing the Promoter of the Faith, the \"devil's advocate\", in 1587, while noting that a similar officer is mentioned earlier, under Leo X.",
+   "f": "The Catholic Encyclopedia credits Urban VIII with establishing the Promoter of the Faith, the \"devil's advocate\", in 1631, while noting that a similar officer is mentioned earlier, under Leo X.",
+   "x": "The 1587 founding is attributed to Sixtus V, who is better seen as formalising the office than inventing it. Urban VIII came later and extended it, making the promoter's presence necessary for any act in a cause to be valid.",
+   "concepts": [
+    "ct:pope-sixtus-v",
+    "ct:devils-advocacy"
+   ],
+   "difficulty": 2,
+   "status": "active",
+   "source": "https://john1hsu.github.io/critical-thinking-graph/a/pope-sixtus-v.html"
+  },
+  {
+   "id": "ct-000599",
+   "area": "history-and-thinkers",
+   "kind": "origin",
+   "topic": "Pope Sixtus V",
+   "t": "In 1977 Herbert and Estes proposed a \"corporate devil's advocate\" in the Academy of Management Review, citing the church's sainthood procedure as precedent for dissent that critiques decisions, not people.",
+   "f": "In 1977 Herbert and Estes proposed a \"corporate devil's advocate\" in the Academy of Management Review, citing Janis's groupthink studies as precedent for dissent that critiques decisions, not people.",
+   "x": "The management version of the technique explicitly took the canonization office as its model, treating it as an analogy rather than a blueprint. The precedent they cited was the church procedure, which is why Sixtus V belongs in the history of the technique.",
+   "concepts": [
+    "ct:pope-sixtus-v",
+    "ct:devils-advocacy"
+   ],
+   "difficulty": 3,
+   "status": "active",
+   "source": "https://john1hsu.github.io/critical-thinking-graph/a/pope-sixtus-v.html"
+  },
+  {
+   "id": "ct-000600",
+   "area": "formal-logic",
+   "kind": "scenario",
+   "topic": "Categorical proposition",
+   "t": "A status update says, \"All the quarterly reports are not finished,\" and nothing in context shows which meaning is intended. The safer standard-form reading is the O proposition, \"Some quarterly reports are not finished.\"",
+   "f": "A status update says, \"All the quarterly reports are not finished,\" and nothing in context shows which meaning is intended. The safer standard-form reading is the E proposition, \"No quarterly reports are finished.\"",
+   "x": "\"All S is not P\" can mean no S is P or only that some S isn't. When context doesn't settle it, take the weaker O claim, since it is true under both readings, whereas the E reading may claim more than the writer meant.",
+   "concepts": [
+    "ct:categorical-proposition"
+   ],
+   "difficulty": 2,
+   "status": "active",
+   "source": "https://john1hsu.github.io/critical-thinking-graph/a/categorical-proposition.html"
+  },
+  {
+   "id": "ct-000601",
+   "area": "formal-logic",
+   "kind": "counter",
+   "topic": "Categorical proposition",
+   "t": "To refute a claim that every invoice over the limit got a second approval, one verified invoice over the limit without it is enough, because the A claim and its O contradictory cannot both be true.",
+   "f": "To refute a claim that every invoice over the limit got a second approval, you must show that no invoice over the limit got one, because only that E claim can contradict an A claim.",
+   "x": "\"Some invoices over the limit lack a second approval\" is the O contradictory of the A claim, so a single counterexample settles it. The E claim is the A claim's contrary: far stronger than needed, and both could even be false.",
+   "concepts": [
+    "ct:categorical-proposition",
+    "ct:square-of-opposition"
+   ],
+   "difficulty": 2,
+   "status": "active",
+   "source": "https://john1hsu.github.io/critical-thinking-graph/a/categorical-proposition.html"
+  },
+  {
+   "id": "ct-000602",
+   "area": "formal-logic",
+   "kind": "origin",
+   "topic": "Categorical proposition",
+   "t": "The vowel labels for categorical propositions are medieval: A and I come from the Latin affirmo, \"I affirm\", and E and O from nego, \"I deny\".",
+   "f": "The vowel labels for categorical propositions are Aristotle's own: A and I come from the Greek for \"all\" and \"some\", and E and O from the Greek for \"none\" and \"not all\".",
+   "x": "Aristotle analysed the four forms in the Prior Analytics but the letters came later, from medieval Latin teaching. The vowels track quality: the affirmatives take theirs from affirmo, the negatives from nego.",
+   "concepts": [
+    "ct:categorical-proposition",
+    "ct:aristotle",
+    "ct:prior-analytics"
+   ],
+   "difficulty": 1,
+   "status": "active",
+   "source": "https://john1hsu.github.io/critical-thinking-graph/a/categorical-proposition.html"
+  },
+  {
+   "id": "ct-000603",
+   "area": "scientific-reasoning",
+   "kind": "scenario",
+   "topic": "Selection bias",
+   "t": "A gym chain surveys only members still enrolled after a year, finds they rate its induction class highly and train often, and credits the class. Because people who quit are missing, the comparison suffers from selection bias.",
+   "f": "A gym chain surveys only members still enrolled after a year, finds they rate its induction class highly and train often, and credits the class. Because people who quit are missing, the comparison suffers from confounding.",
+   "x": "Staying enrolled is influenced both by whether the class helped and by how committed a member was, and the filter keeps only the stayers. That is selection on a downstream variable; confounding would be a shared upstream cause of taking the class and training often.",
+   "concepts": [
+    "ct:selection-bias",
+    "ct:confounding",
+    "ct:survivorship-bias"
+   ],
+   "difficulty": 2,
+   "status": "active",
+   "source": "https://john1hsu.github.io/critical-thinking-graph/a/selection-bias.html"
+  },
+  {
+   "id": "ct-000604",
+   "area": "scientific-reasoning",
+   "kind": "counter",
+   "topic": "Selection bias",
+   "t": "When a dataset tells a suspiciously clean story, ask how each case got into it and what would have kept a case out; if inclusion depended on the outcome, the exposure or something both affect, the comparison is suspect.",
+   "f": "When a dataset tells a suspiciously clean story, ask whether each case was measured accurately; if the measurements are sound, the comparison is safe from bias however the cases got into the data.",
+   "x": "Selection bias needs no bad measurement or falsified data: the filter on who enters does the work. Accurate records of an unrepresentative group still mislead, so the route into the data is the thing to question.",
+   "concepts": [
+    "ct:selection-bias"
+   ],
+   "difficulty": 2,
+   "status": "active",
+   "source": "https://john1hsu.github.io/critical-thinking-graph/a/selection-bias.html"
+  },
+  {
+   "id": "ct-000605",
+   "area": "scientific-reasoning",
+   "kind": "mechanism",
+   "topic": "Selection bias",
+   "t": "Hernán and colleagues proposed reserving \"confounding\" for bias from shared causes of exposure and outcome, and \"selection bias\" for bias from restricting to, or adjusting for, their shared effects.",
+   "f": "Hernán and colleagues proposed reserving \"selection bias\" for bias from shared causes of exposure and outcome, and \"confounding\" for bias from restricting to, or adjusting for, their shared effects.",
+   "x": "In their causal-diagram account, upstream common causes produce confounding while conditioning on downstream common effects produces selection bias. The two structures call for different fixes, which is why the labels are worth keeping apart.",
+   "concepts": [
+    "ct:selection-bias",
+    "ct:confounding",
+    "ct:causal-diagrams"
+   ],
+   "difficulty": 3,
+   "status": "active",
+   "source": "https://john1hsu.github.io/critical-thinking-graph/a/selection-bias.html"
+  },
+  {
+   "id": "ct-000606",
+   "area": "argumentation",
+   "kind": "scenario",
+   "topic": "Dialectic",
+   "t": "In an incident review meant to find what caused an outage, an engineer offers to stop blaming the database team if they stop blaming hers. On Walton's account, a trade like that suits a negotiation but is out of place in an inquiry.",
+   "f": "In an incident review meant to find what caused an outage, an engineer offers to stop blaming the database team if they stop blaming hers. On Walton's account, a trade like that suits an inquiry, since both sides give something up.",
+   "x": "Walton's dialogue types each have their own goal and norms: bargaining aims at a deal, inquiry at establishing what is true. Swapping concessions settles nothing about the cause, so a move that is fine in negotiation becomes fallacious here.",
+   "concepts": [
+    "ct:dialectic",
+    "ct:douglas-walton",
+    "ct:formal-dialogue-systems"
+   ],
+   "difficulty": 2,
+   "status": "active",
+   "source": "https://john1hsu.github.io/critical-thinking-graph/a/dialectic.html"
+  },
+  {
+   "id": "ct-000607",
+   "area": "argumentation",
+   "kind": "origin",
+   "topic": "Dialectic",
+   "t": "The slogan \"thesis, antithesis, synthesis\" comes from Fichte's vocabulary rather than Hegel's, and it fits Hegel's own texts poorly.",
+   "f": "The slogan \"thesis, antithesis, synthesis\" comes from Hegel's vocabulary rather than Fichte's, and it sums up Hegel's own texts well.",
+   "x": "Hegel described a one-sided concept passing into its opposite and being taken up into a richer one that cancels and preserves both. The tidy triad is Fichte's terminology, later pinned on Hegel, and misses that movement.",
+   "concepts": [
+    "ct:dialectic"
+   ],
+   "difficulty": 2,
+   "status": "active",
+   "source": "https://john1hsu.github.io/critical-thinking-graph/a/dialectic.html"
+  },
+  {
+   "id": "ct-000608",
+   "area": "argumentation",
+   "kind": "evidence",
+   "topic": "Dialectic",
+   "t": "Karl Popper attacked Hegelian dialectic on the ground that tolerating contradictions would mean the breakdown of science, while defenders such as Priest reply that some contradictions can be handled coherently.",
+   "f": "Karl Popper defended Hegelian dialectic on the ground that tolerating contradictions drives science forward, while critics such as Priest reply that no contradiction can be handled coherently.",
+   "x": "Popper is a challenger of Hegelian dialectic: for him, accepting contradictions would end the critical testing science depends on. Priest is on the other side, arguing that some contradictions need not collapse a system.",
+   "concepts": [
+    "ct:dialectic",
+    "ct:karl-popper"
+   ],
+   "difficulty": 3,
+   "status": "active",
+   "source": "https://john1hsu.github.io/critical-thinking-graph/a/dialectic.html"
+  },
+  {
+   "id": "ct-000609",
+   "area": "cognitive-biases",
+   "kind": "scenario",
+   "topic": "Social psychology",
+   "t": "Junior staff rarely object in planning once the director has spoken. Rather than conclude they lack confidence, a team lead runs sessions where the director speaks last and counts the problems raised. That applies Lewin's view that behaviour depends on person and situation.",
+   "f": "Junior staff rarely object in planning once the director has spoken. Rather than conclude they lack confidence, a team lead runs sessions where the director speaks last and counts the problems raised. That applies Floyd Allport's view that group behaviour reduces to individuals.",
+   "x": "She manipulates a feature of the situation and measures the effect, instead of stopping at a person-level story: Lewin's experimental, person-and-situation approach. Floyd Allport's position would explain the silence by the juniors' individual psychology alone.",
+   "concepts": [
+    "ct:social-psychology",
+    "ct:kurt-lewin"
+   ],
+   "difficulty": 2,
+   "status": "active",
+   "source": "https://john1hsu.github.io/critical-thinking-graph/a/social-psychology.html"
+  },
+  {
+   "id": "ct-000610",
+   "area": "cognitive-biases",
+   "kind": "counter",
+   "topic": "Social psychology",
+   "t": "Before building a staff training programme on one striking social-psychology finding, look for an independent replication, since social-psychology effects have replicated at a notably low rate.",
+   "f": "Before building a staff training programme on one striking social-psychology finding, there's little need to look for a replication, since social-psychology effects have replicated more reliably than cognitive ones.",
+   "x": "In the large 2015 replication project, social effects replicated at about half the rate of cognitive ones. A single eye-catching result is a hypothesis to check, not a foundation for policy.",
+   "concepts": [
+    "ct:social-psychology",
+    "ct:replication-crisis",
+    "ct:cognitive-psychology"
+   ],
+   "difficulty": 2,
+   "status": "active",
+   "source": "https://john1hsu.github.io/critical-thinking-graph/a/social-psychology.html"
+  },
+  {
+   "id": "ct-000611",
+   "area": "cognitive-biases",
+   "kind": "figure",
+   "topic": "Social psychology",
+   "t": "In the Open Science Collaboration's 2015 project, 14 of 55 social-psychology effects (25%) replicated at p < .05, against 21 of 42 cognitive-psychology effects (50%).",
+   "f": "In the Open Science Collaboration's 2015 project, 21 of 42 social-psychology effects (50%) replicated at p < .05, against 14 of 55 cognitive-psychology effects (25%).",
+   "x": "Social psychology fared worse, replicating at half the cognitive rate, although the shrinkage in effect sizes was similar in both fields. Across all 100 studies, only 36% of replications reached significance.",
+   "concepts": [
+    "ct:social-psychology",
+    "ct:replication-crisis",
+    "ct:cognitive-psychology"
+   ],
+   "difficulty": 3,
+   "status": "active",
+   "source": "https://john1hsu.github.io/critical-thinking-graph/a/social-psychology.html",
+   "asOf": "2015"
+  },
+  {
+   "id": "ct-000612",
+   "area": "formal-fallacies",
+   "kind": "scenario",
+   "topic": "Affirmative conclusion from a negative premise",
+   "t": "\"No interns can approve refunds. No interns are team leads. So some team leads can approve refunds.\" This syllogism commits both exclusive premises and an affirmative conclusion from a negative premise.",
+   "f": "\"No interns can approve refunds. No interns are team leads. So some team leads can approve refunds.\" This syllogism commits exclusive premises only, since the other fallacy requires exactly one negative premise.",
+   "x": "Exclusive premises is about having two negative premises, whatever the conclusion; the quality rule is broken whenever any premise is negative and the conclusion affirmative. Here both conditions hold, so the argument commits both at once.",
+   "concepts": [
+    "ct:affirmative-conclusion-from-a-negative-premise",
+    "ct:exclusive-premises"
+   ],
+   "difficulty": 3,
+   "status": "active",
+   "source": "https://john1hsu.github.io/critical-thinking-graph/a/affirmative-conclusion-from-a-negative-premise.html"
+  },
+  {
+   "id": "ct-000613",
+   "area": "formal-fallacies",
+   "kind": "counter",
+   "topic": "Affirmative conclusion from a negative premise",
+   "t": "When \"some of them do\" is backed only by premises about what things are not, ask which premise places the conclusion's subject inside its predicate class; if none does, the conclusion is unsupported.",
+   "f": "When \"some of them do\" is backed only by premises about what things are not, ask whether those negative premises are true; if they are, the conclusion is supported.",
+   "x": "True negative premises still only shut classes out from each other, so they can't establish an inclusion. The useful question is where the inclusion comes from; if it's missing, a counterexample with true premises and a false conclusion is easy to build.",
+   "concepts": [
+    "ct:affirmative-conclusion-from-a-negative-premise",
+    "ct:method-of-counterexample"
+   ],
+   "difficulty": 2,
+   "status": "active",
+   "source": "https://john1hsu.github.io/critical-thinking-graph/a/affirmative-conclusion-from-a-negative-premise.html"
+  },
+  {
+   "id": "ct-000614",
+   "area": "formal-fallacies",
+   "kind": "mechanism",
+   "topic": "Affirmative conclusion from a negative premise",
+   "t": "A negative premise can't support an affirmative conclusion because only affirmative statements assert that one class is included in another, and a negative link breaks the chain of inclusions.",
+   "f": "A negative premise can't support an affirmative conclusion because a negative statement distributes none of its terms, so the middle term is never distributed.",
+   "x": "An affirmative conclusion places the subject inside the predicate class, which needs inclusions chained through the middle term; a negative premise only states a separation. The distribution claim is backwards: negative statements distribute their predicates.",
+   "concepts": [
+    "ct:affirmative-conclusion-from-a-negative-premise",
+    "ct:categorical-proposition"
+   ],
+   "difficulty": 3,
+   "status": "active",
+   "source": "https://john1hsu.github.io/critical-thinking-graph/a/affirmative-conclusion-from-a-negative-premise.html"
+  },
+  {
+   "id": "ct-000615",
+   "area": "foundations",
+   "kind": "scenario",
+   "topic": "Argument evaluation",
+   "t": "A director says the firm should switch to a payroll vendor because its founder is a celebrated marathon runner, which is true. Judged by acceptability, relevance and sufficiency, the reason fails first on relevance.",
+   "f": "A director says the firm should switch to a payroll vendor because its founder is a celebrated marathon runner, which is true. Judged by acceptability, relevance and sufficiency, the reason fails first on acceptability.",
+   "x": "The premise is true, so a reasonable audience can accept it; the trouble is that it doesn't raise the likelihood that the software suits the firm. Acceptability asks whether a premise deserves belief, relevance whether it bears on the conclusion at all.",
+   "concepts": [
+    "ct:argument-evaluation",
+    "ct:informal-logic"
+   ],
+   "difficulty": 1,
+   "status": "active",
+   "source": "https://john1hsu.github.io/critical-thinking-graph/a/argument-evaluation.html"
+  },
+  {
+   "id": "ct-000616",
+   "area": "foundations",
+   "kind": "counter",
+   "topic": "Argument evaluation",
+   "t": "An argument that passes an acceptability-relevance-sufficiency checklist with no defects flagged isn't thereby certified as good; such checklists can pinpoint specific defects but can't vouch for an argument overall.",
+   "f": "An argument that passes an acceptability-relevance-sufficiency checklist with no defects flagged is thereby certified as good, since the three criteria together guarantee an argument's overall quality.",
+   "x": "Hoffmann and Catrambone stress that their checklist objectively flags defects, not that a clean result proves quality, and the criteria themselves lack agreed definitions. Treat a clean pass as \"no defects found\", then keep looking, for example at objections.",
+   "concepts": [
+    "ct:argument-evaluation",
+    "ct:critical-thinking-education"
+   ],
+   "difficulty": 2,
+   "status": "active",
+   "source": "https://john1hsu.github.io/critical-thinking-graph/a/argument-evaluation.html"
+  },
+  {
+   "id": "ct-000617",
+   "area": "foundations",
+   "kind": "evidence",
+   "topic": "Argument evaluation",
+   "t": "When Hoffmann and Catrambone coded student argument maps, insufficiently supported parts of a conclusion were the most common failure, well ahead of irrelevant premises, with unacceptable premises rarest.",
+   "f": "When Hoffmann and Catrambone coded student argument maps, unacceptable premises were the most common failure, well ahead of irrelevant premises, with insufficiently supported parts of a conclusion rarest.",
+   "x": "Students mostly offered believable premises; where they fell short was giving enough grounds for every part of a complex conclusion. So when reviewing an argument, sufficiency is the criterion most worth checking hard.",
+   "concepts": [
+    "ct:argument-evaluation",
+    "ct:argument-mapping"
+   ],
+   "difficulty": 3,
+   "status": "active",
+   "source": "https://john1hsu.github.io/critical-thinking-graph/a/argument-evaluation.html"
+  },
+  {
+   "id": "ct-000618",
+   "area": "heuristics-and-dual-process",
+   "kind": "counter",
+   "topic": "Take-the-best",
+   "t": "If a buyer's top criterion, such as passing the security audit, has historically mattered more than all her other criteria combined, deciding on the first criterion that separates two suppliers is likely to do well.",
+   "f": "If a buyer's top criterion, such as passing the security audit, has historically mattered more than all her other criteria combined, deciding on the first criterion that separates two suppliers is likely to do poorly.",
+   "x": "Take-the-best fits environments where cue weights fall off steeply, because no combination of later cues could overturn the first one anyway. It is compensatory settings, where several moderate cues can outweigh the top one, that call for weighing everything.",
+   "concepts": [
+    "ct:take-the-best",
+    "ct:ecological-rationality"
+   ],
+   "difficulty": 3,
+   "status": "active",
+   "source": "https://john1hsu.github.io/critical-thinking-graph/a/take-the-best.html"
+  },
+  {
+   "id": "ct-000619",
+   "area": "heuristics-and-dual-process",
+   "kind": "evidence",
+   "topic": "Take-the-best",
+   "t": "In strategy experiments, people used take-the-best far more when cues had to be recalled from memory or information was costly, yet many still bought more information than the rule needs.",
+   "f": "In strategy experiments, people used take-the-best far more when every cue was displayed on screen at no cost, yet many still bought more information than the rule needs.",
+   "x": "Bröder and Newell's review found strategy choice tracked costs and payoffs: memory retrieval and pricey information pushed people toward the one-reason rule. Free, visible cues favour adding everything up, and even then many over-searched, which is why its descriptive status is contested.",
+   "concepts": [
+    "ct:take-the-best",
+    "ct:judgment-and-decision-making"
+   ],
+   "difficulty": 3,
+   "status": "active",
+   "source": "https://john1hsu.github.io/critical-thinking-graph/a/take-the-best.html"
+  },
+  {
+   "id": "ct-000620",
+   "area": "heuristics-and-dual-process",
+   "kind": "figure",
+   "topic": "Take-the-best",
+   "t": "In Gigerenzer and Goldstein's 1996 test on German city sizes, take-the-best scored about 69% correct, essentially level with multiple regression, while looking up on average 5.9 cue values.",
+   "f": "In Gigerenzer and Goldstein's 1996 test on German city sizes, take-the-best scored about 69% correct, essentially level with multiple regression, while looking up more cue values on average than regression used.",
+   "x": "The striking result was matching the integration models' accuracy with under a third of the information they used, about 5.9 cue lookups. Frugality, not extra search, is the point of the rule.",
+   "concepts": [
+    "ct:take-the-best",
+    "ct:reasoning-the-fast-and-frugal-way",
+    "ct:gerd-gigerenzer"
+   ],
+   "difficulty": 3,
+   "status": "active",
+   "source": "https://john1hsu.github.io/critical-thinking-graph/a/take-the-best.html",
+   "asOf": "1996"
+  },
+  {
+   "id": "ct-000621",
+   "area": "informal-fallacies",
+   "kind": "scenario",
+   "topic": "Red herring",
+   "t": "A meeting is deciding whether to renew a cleaning contractor that missed half its scheduled visits. The facilities head launches into how hard it is to hire cleaners these days, and the meeting ends without a decision. That is a red herring.",
+   "f": "A meeting is deciding whether to renew a cleaning contractor that missed half its scheduled visits. The facilities head launches into how hard it is to hire cleaners these days, and the meeting ends without a decision. That is a straw man.",
+   "x": "Nobody's position is misstated; the subject simply changes, and the side topic, however true, puts no weight on whether to renew. A straw man would distort the case for not renewing; a red herring abandons the question altogether.",
+   "concepts": [
+    "ct:red-herring",
+    "ct:straw-man-fallacy"
+   ],
+   "difficulty": 2,
+   "status": "active",
+   "source": "https://john1hsu.github.io/critical-thinking-graph/a/red-herring.html"
+  },
+  {
+   "id": "ct-000622",
+   "area": "informal-fallacies",
+   "kind": "counter",
+   "topic": "Red herring",
+   "t": "When a side issue derails a decision meeting, restate the original question and bring the group back to it, acknowledging the side issue as a separate topic to take up later if it deserves it.",
+   "f": "When a side issue derails a decision meeting, settle the side issue fully before returning, since leaving it unanswered amounts to conceding the original question.",
+   "x": "A diversion works by letting the new trail replace the old one, so chasing it to the end finishes the job for the diverter. Naming the open question and parking the digression keeps both visible without letting either answer the other.",
+   "concepts": [
+    "ct:red-herring"
+   ],
+   "difficulty": 2,
+   "status": "active",
+   "source": "https://john1hsu.github.io/critical-thinking-graph/a/red-herring.html"
+  },
+  {
+   "id": "ct-000623",
+   "area": "informal-fallacies",
+   "kind": "definition",
+   "topic": "Red herring",
+   "t": "On Walton's classification, a digression that veers off without reaching any definite conclusion is a red herring, while one that proves a specific but different claim is an ignoratio elenchi.",
+   "f": "On Walton's classification, a digression that proves a specific but different claim is a red herring, while one that veers off without reaching any definite conclusion is an ignoratio elenchi.",
+   "x": "Walton reads the wrong-conclusion fallacy as a bad shot at the target and the red herring as leading the audience elsewhere with no destination. So check whether a definite alternative conclusion was argued before choosing the label.",
+   "concepts": [
+    "ct:red-herring",
+    "ct:ignoratio-elenchi"
+   ],
+   "difficulty": 3,
+   "status": "active",
+   "source": "https://john1hsu.github.io/critical-thinking-graph/a/red-herring.html"
+  },
+  {
+   "id": "ct-000624",
+   "area": "probabilistic-reasoning",
+   "kind": "scenario",
+   "topic": "Probability theory",
+   "t": "A planner puts a 70% chance on the launch happening this quarter and a 50% chance on it not happening this quarter. Her beliefs are incoherent: a Dutch book argument says she could be sold bets she thinks fair that lose whatever happens.",
+   "f": "A planner puts a 70% chance on the launch happening this quarter and a 50% chance on it not happening this quarter. Her beliefs are coherent but may be inaccurate: only the launch's actual outcome can show whether she misjudged.",
+   "x": "An event and its complement must sum to 1, and 70% plus 50% is 120%, so no outcome is needed to find the fault. Ramsey and de Finetti's Dutch book argument turns that breach of the axioms into a guaranteed loss.",
+   "concepts": [
+    "ct:probability-theory",
+    "ct:interpretations-of-probability"
+   ],
+   "difficulty": 2,
+   "status": "active",
+   "source": "https://john1hsu.github.io/critical-thinking-graph/a/probability-theory.html"
+  },
+  {
+   "id": "ct-000625",
+   "area": "probabilistic-reasoning",
+   "kind": "counter",
+   "topic": "Probability theory",
+   "t": "When a forecaster's probabilities all obey the axioms, don't treat that as evidence the forecasts are accurate: the rules guarantee only that the beliefs hang together.",
+   "f": "When a forecaster's probabilities all obey the axioms, treat that as good evidence the forecasts are accurate, since the rules rule out being badly wrong.",
+   "x": "Probability theory is a consistency standard. A perfectly coherent forecaster can still be far off, so accuracy has to be checked separately against outcomes.",
+   "concepts": [
+    "ct:probability-theory"
+   ],
+   "difficulty": 2,
+   "status": "active",
+   "source": "https://john1hsu.github.io/critical-thinking-graph/a/probability-theory.html"
+  },
+  {
+   "id": "ct-000626",
+   "area": "probabilistic-reasoning",
+   "kind": "origin",
+   "topic": "Probability theory",
+   "t": "Probability theory is usually dated to Pascal and Fermat's 1654 letters on gambling puzzles, while its modern axioms came from Kolmogorov's 1933 book recasting probability as part of measure theory.",
+   "f": "Probability theory is usually dated to Kolmogorov's 1654 letters on gambling puzzles, while its modern axioms came from Pascal and Fermat's 1933 book recasting probability as part of measure theory.",
+   "x": "Pascal and Fermat's correspondence on problems such as dividing stakes in an unfinished game launched the field; nearly three centuries later Kolmogorov's Grundbegriffe gave it agreed foundations. The two milestones are far apart in time and in kind.",
+   "concepts": [
+    "ct:probability-theory",
+    "ct:blaise-pascal",
+    "ct:pierre-de-fermat",
+    "ct:andrey-kolmogorov"
+   ],
+   "difficulty": 1,
+   "status": "active",
+   "source": "https://john1hsu.github.io/critical-thinking-graph/a/probability-theory.html"
+  },
+  {
+   "id": "ct-000627",
+   "area": "decision-making",
+   "kind": "scenario",
+   "topic": "Decision analysis",
+   "t": "After scoring three office-relocation options, an analyst varies each input in turn and finds the ranking changes only when the expected rent increase moves. That step is sensitivity analysis.",
+   "f": "After scoring three office-relocation options, an analyst varies each input in turn and finds the ranking changes only when the expected rent increase moves. That step is value-of-information analysis.",
+   "x": "Sensitivity analysis asks which inputs actually change the recommendation. Value-of-information analysis is the next question: what it would be worth to learn more about such an input, such as paying for a firm rent quote, before deciding.",
+   "concepts": [
+    "ct:decision-analysis"
+   ],
+   "difficulty": 2,
+   "status": "active",
+   "source": "https://john1hsu.github.io/critical-thinking-graph/a/decision-analysis.html"
+  },
+  {
+   "id": "ct-000628",
+   "area": "decision-making",
+   "kind": "counter",
+   "topic": "Decision analysis",
+   "t": "Don't judge a structured decision process by how satisfied and confident the team feels afterwards, since satisfaction can be an \"analysis placebo\"; ask whether it led to better outcomes.",
+   "f": "Judge a structured decision process mainly by how satisfied and confident the team feels afterwards, since satisfaction reliably shows that the process led to better outcomes.",
+   "x": "Hubbard and Samuelson cite users of one multi-criteria method who felt more satisfied without choosing better. Clemen calls satisfaction weak effectiveness; the test that matters is strong effectiveness, meaning better results.",
+   "concepts": [
+    "ct:decision-analysis",
+    "ct:hubbard-samuelson-2009-analysis-placebos"
+   ],
+   "difficulty": 2,
+   "status": "active",
+   "source": "https://john1hsu.github.io/critical-thinking-graph/a/decision-analysis.html"
+  },
+  {
+   "id": "ct-000629",
+   "area": "decision-making",
+   "kind": "origin",
+   "topic": "Decision analysis",
+   "t": "Ronald Howard gave decision analysis its name, presenting it at a 1965 conference and preferring it to \"decision engineering\", while Howard Raiffa wrote the first book on the subject in 1968.",
+   "f": "Howard Raiffa gave decision analysis its name, presenting it at a 1965 conference and preferring it to \"decision engineering\", while Ronald Howard wrote the first book on the subject in 1968.",
+   "x": "Howard of Stanford named the field after applying decision theory to real problems at General Electric. Raiffa, coming from statistical decision theory, wrote the 1968 book Decision Analysis.",
+   "concepts": [
+    "ct:decision-analysis",
+    "ct:ronald-howard",
+    "ct:howard-raiffa"
+   ],
+   "difficulty": 2,
+   "status": "active",
+   "source": "https://john1hsu.github.io/critical-thinking-graph/a/decision-analysis.html"
+  },
+  {
+   "id": "ct-000630",
+   "area": "evidence-and-information-literacy",
+   "kind": "scenario",
+   "topic": "Information literacy",
+   "t": "Asked to recommend a new expense policy, an analyst first lists what she doesn't yet know, such as how peer firms handle receipts and how common false claims are, before she starts searching. That opening step is recognising an information need.",
+   "f": "Asked to recommend a new expense policy, an analyst first lists what she doesn't yet know, such as how peer firms handle receipts and how common false claims are, before she starts searching. That opening step is source evaluation.",
+   "x": "Information literacy starts with knowing when information is needed and what exactly is unknown; only then come locating, evaluating and using it. Source evaluation judges where a claim came from, which can't happen before any sources are in hand.",
+   "concepts": [
+    "ct:information-literacy",
+    "ct:source-evaluation"
+   ],
+   "difficulty": 1,
+   "status": "active",
+   "source": "https://john1hsu.github.io/critical-thinking-graph/a/information-literacy.html"
+  },
+  {
+   "id": "ct-000631",
+   "area": "evidence-and-information-literacy",
+   "kind": "counter",
+   "topic": "Information literacy",
+   "t": "Before skipping information-skills training because staff rate their own research skills highly, test those skills directly, since people tend to overrate them and the least skilled overrate them most.",
+   "f": "Before skipping information-skills training because staff rate their own research skills highly, trust those self-ratings, since people tend to underrate their skills and the least skilled underrate them most.",
+   "x": "In Gross and Latham's study every incoming student overestimated their test score, and the non-proficient group overshot most. Self-assessment is the weakest guide exactly where help is needed, so measure performance instead.",
+   "concepts": [
+    "ct:information-literacy",
+    "ct:gross-latham-2007-information-literacy-self-estimates-study",
+    "ct:overconfidence-effect"
+   ],
+   "difficulty": 2,
+   "status": "active",
+   "source": "https://john1hsu.github.io/critical-thinking-graph/a/information-literacy.html"
+  },
+  {
+   "id": "ct-000632",
+   "area": "evidence-and-information-literacy",
+   "kind": "origin",
+   "topic": "Information literacy",
+   "t": "Paul Zurkowski, head of a US information-industry trade body, is credited with coining \"information literacy\" in a 1974 report, framing it mainly as a skill for economic competitiveness.",
+   "f": "The American Library Association is credited with coining \"information literacy\" in a 1974 report, framing it mainly as a skill for economic competitiveness.",
+   "x": "The term came from Zurkowski's 1974 report to a national libraries commission, which said little about teaching. Librarians took it up afterwards; the ALA's influential committee report came in 1989 and stressed learning and critical thinking.",
+   "concepts": [
+    "ct:information-literacy",
+    "ct:paul-zurkowski"
+   ],
+   "difficulty": 2,
+   "status": "active",
+   "source": "https://john1hsu.github.io/critical-thinking-graph/a/information-literacy.html"
+  },
+  {
+   "id": "ct-000633",
+   "area": "philosophy-of-reasoning",
+   "kind": "scenario",
+   "topic": "Philosophy of language",
+   "t": "Asked whether a new hire is good at her job, a manager replies only, \"She's always punctual.\" The hint that her work is weak is an implicature, since he could add \"and her work is excellent too\" without contradicting himself.",
+   "f": "Asked whether a new hire is good at her job, a manager replies only, \"She's always punctual.\" The hint that her work is weak is a logical entailment, since he could add \"and her work is excellent too\" without contradicting himself.",
+   "x": "Grice's test is cancellability: implied content can be withdrawn by adding a clause, while what a statement entails cannot. The hearer infers the hint because a cooperative speaker would have said more if he could; the words themselves don't assert it.",
+   "concepts": [
+    "ct:philosophy-of-language",
+    "ct:conversational-implicature"
+   ],
+   "difficulty": 2,
+   "status": "active",
+   "source": "https://john1hsu.github.io/critical-thinking-graph/a/philosophy-of-language.html"
+  },
+  {
+   "id": "ct-000634",
+   "area": "philosophy-of-reasoning",
+   "kind": "counter",
+   "topic": "Philosophy of language",
+   "t": "When weighing a vendor's pitch, separate what it literally asserted from what it merely implied, and hold the vendor to account for each, since much that goes wrong in argument comes from exploiting implied content.",
+   "f": "When weighing a vendor's pitch, treat what it implied as exactly what it asserted, since implied content carries the same commitment as a literal claim and cannot be withdrawn.",
+   "x": "Jacobs argues that speakers often exploit listeners' presumptions about cooperative communication. Implicatures can be cancelled, so a speaker may later deny them; keeping the two apart shows which claims the vendor is actually committed to.",
+   "concepts": [
+    "ct:philosophy-of-language",
+    "ct:conversational-implicature",
+    "ct:argumentation-theory"
+   ],
+   "difficulty": 2,
+   "status": "active",
+   "source": "https://john1hsu.github.io/critical-thinking-graph/a/philosophy-of-language.html"
+  },
+  {
+   "id": "ct-000635",
+   "area": "philosophy-of-reasoning",
+   "kind": "mechanism",
+   "topic": "Philosophy of language",
+   "t": "On Russell's theory of descriptions, \"The present King of France is bald\" is meaningful but false, because definite descriptions work as disguised quantifiers rather than names.",
+   "f": "On Russell's theory of descriptions, \"The present King of France is bald\" is meaningless rather than false, because a definite description that picks out nothing fails to express any claim.",
+   "x": "Russell treated \"the F\" as making a quantified claim about what exists, so with no such king the sentence asserts something false. That let him handle empty descriptions without saying the sentence lacks meaning.",
+   "concepts": [
+    "ct:philosophy-of-language",
+    "ct:bertrand-russell"
+   ],
+   "difficulty": 3,
+   "status": "active",
+   "source": "https://john1hsu.github.io/critical-thinking-graph/a/philosophy-of-language.html"
+  },
+  {
+   "id": "ct-000636",
+   "area": "debiasing-and-metacognition",
+   "kind": "scenario",
+   "topic": "Broad bracketing",
+   "t": "A sales director turns down each proposed small pilot with a new customer segment because each one alone will probably lose its modest budget, though the set of pilots has a clearly positive expected value. That is narrow bracketing.",
+   "f": "A sales director turns down each proposed small pilot with a new customer segment because each one alone will probably lose its modest budget, though the set of pilots has a clearly positive expected value. That is broad bracketing.",
+   "x": "Judging each pilot in isolation lets the likely small loss dominate, which is how narrow bracketing gives loss aversion its full force. Broad bracketing would review the pilots as one programme, with a total budget cap, and see its positive value.",
+   "concepts": [
+    "ct:broad-bracketing",
+    "ct:narrow-bracketing",
+    "ct:loss-aversion"
+   ],
+   "difficulty": 2,
+   "status": "active",
+   "source": "https://john1hsu.github.io/critical-thinking-graph/a/broad-bracketing.html"
+  },
+  {
+   "id": "ct-000637",
+   "area": "debiasing-and-metacognition",
+   "kind": "counter",
+   "topic": "Broad bracketing",
+   "t": "Broad bracketing doesn't make a one-off bet that could sink the firm acceptable, because it assumes a series of similar, independent choices and the ability to survive a bad run.",
+   "f": "Broad bracketing makes even a one-off bet that could sink the firm acceptable, provided the bet's expected value is positive when imagined as part of a portfolio.",
+   "x": "The technique works because losses in a real series are offset by other outcomes. With a single ruinous risk there is no series to pool over, so picturing a portfolio that doesn't exist only hides the danger.",
+   "concepts": [
+    "ct:broad-bracketing",
+    "ct:risk-aversion"
+   ],
+   "difficulty": 2,
+   "status": "active",
+   "source": "https://john1hsu.github.io/critical-thinking-graph/a/broad-bracketing.html"
+  },
+  {
+   "id": "ct-000638",
+   "area": "debiasing-and-metacognition",
+   "kind": "figure",
+   "topic": "Broad bracketing",
+   "t": "In Gneezy and Potters's 1997 experiment, students who chose one bet for a block of three rounds and saw only the combined result bet about 67% of their endowment, against about 50% with feedback every round.",
+   "f": "In Gneezy and Potters's 1997 experiment, students who chose one bet for a block of three rounds and saw only the combined result bet about 50% of their endowment, against about 67% with feedback every round.",
+   "x": "Less frequent, pooled feedback made people more willing to take the favourable bet, and they earned more. Frequent narrow evaluation feeds myopic loss aversion, the timid risk-taking the study measured.",
+   "concepts": [
+    "ct:broad-bracketing",
+    "ct:gneezy-potters-1997-evaluation-periods",
+    "ct:myopic-loss-aversion"
+   ],
+   "difficulty": 3,
+   "status": "active",
+   "source": "https://john1hsu.github.io/critical-thinking-graph/a/broad-bracketing.html",
+   "asOf": "1997"
+  },
+  {
+   "id": "ct-000639",
+   "area": "history-and-thinkers",
+   "kind": "scenario",
+   "topic": "Port-Royal Logic",
+   "t": "A support team decides a fault must lie in either the payment service or the login service, simply because those are the only two causes anyone thought of. In the Port-Royal Logic's terms, that is imperfect enumeration.",
+   "f": "A support team decides a fault must lie in either the payment service or the login service, simply because those are the only two causes anyone thought of. In the Port-Royal Logic's terms, that is faulty induction.",
+   "x": "Imperfect enumeration is concluding too fast because not every way something could happen has been considered, here other possible causes. Faulty induction is generalising from too few cases, which isn't what the team did.",
+   "concepts": [
+    "ct:port-royal-logic",
+    "ct:false-dilemma"
+   ],
+   "difficulty": 3,
+   "status": "active",
+   "source": "https://john1hsu.github.io/critical-thinking-graph/a/port-royal-logic.html"
+  },
+  {
+   "id": "ct-000640",
+   "area": "history-and-thinkers",
+   "kind": "counter",
+   "topic": "Port-Royal Logic",
+   "t": "When planning office safety, don't fixate on a dramatic but very unlikely harm while ignoring a small one that is probable; the Port-Royal Logic advises weighing outcomes by how likely they are.",
+   "f": "When planning office safety, fixate on the dramatic but very unlikely harm rather than a small one that is probable; the Port-Royal Logic advises guarding against the worst outcome whatever its likelihood.",
+   "x": "The book's closing chapter on judging future events warns against fearing great but improbable harms while neglecting likely small ones, an early statement of weighting outcomes by probability. Size alone is the wrong guide.",
+   "concepts": [
+    "ct:port-royal-logic"
+   ],
+   "difficulty": 2,
+   "status": "active",
+   "source": "https://john1hsu.github.io/critical-thinking-graph/a/port-royal-logic.html"
+  },
+  {
+   "id": "ct-000641",
+   "area": "history-and-thinkers",
+   "kind": "origin",
+   "topic": "Port-Royal Logic",
+   "t": "Antoine Arnauld and Pierre Nicole first published the Port-Royal Logic in 1662, and it became the most widely read formal-logic text between Aristotle and the late nineteenth century.",
+   "f": "René Descartes and Antoine Arnauld first published the Port-Royal Logic in 1662, and it became the most widely read formal-logic text between Aristotle and the late nineteenth century.",
+   "x": "The authors were the Port-Royal theologians Arnauld and Nicole. Descartes shaped the book's theory of ideas and its preference for method over syllogism, but he was an influence, not a co-author.",
+   "concepts": [
+    "ct:port-royal-logic",
+    "ct:antoine-arnauld",
+    "ct:pierre-nicole",
+    "ct:rene-descartes"
+   ],
+   "difficulty": 2,
+   "status": "active",
+   "source": "https://john1hsu.github.io/critical-thinking-graph/a/port-royal-logic.html"
+  },
+  {
+   "id": "ct-000642",
+   "area": "formal-logic",
+   "kind": "scenario",
+   "topic": "Categorical syllogism",
+   "t": "\"No full-time staff are contractors. All full-time staff are badge holders. So no badge holders are contractors.\" This EAE-3 syllogism is invalid, even though its mood, EAE, is valid in the first and second figures.",
+   "f": "\"No full-time staff are contractors. All full-time staff are badge holders. So no badge holders are contractors.\" This EAE-3 syllogism is valid, since its mood, EAE, is the valid mood the mnemonics call Celarent.",
+   "x": "Mood alone doesn't settle validity; the figure matters too. With the middle term as subject of both premises, the premises say nothing about badge holders who aren't full-time staff, and some of those could be contractors.",
+   "concepts": [
+    "ct:categorical-syllogism"
+   ],
+   "difficulty": 3,
+   "status": "active",
+   "source": "https://john1hsu.github.io/critical-thinking-graph/a/categorical-syllogism.html"
+  },
+  {
+   "id": "ct-000643",
+   "area": "formal-logic",
+   "kind": "mechanism",
+   "topic": "Categorical syllogism",
+   "t": "In the medieval mnemonic names for valid syllogisms, such as Celarent or Ferio, the vowels give the mood's three letters and the opening consonant names the first-figure mood a proof reduces to.",
+   "f": "In the medieval mnemonic names for valid syllogisms, such as Celarent or Ferio, the consonants give the mood's three letters and the opening vowel names the figure the syllogism belongs to.",
+   "x": "Celarent's vowels e, a, e spell EAE, and its opening C marks reduction to Celarent itself. Other letters, such as s, p, m and c, record the conversion, premise swap or indirect proof the reduction uses.",
+   "concepts": [
+    "ct:categorical-syllogism",
+    "ct:aristotle",
+    "ct:prior-analytics"
+   ],
+   "difficulty": 3,
+   "status": "active",
+   "source": "https://john1hsu.github.io/critical-thinking-graph/a/categorical-syllogism.html"
+  },
+  {
+   "id": "ct-000644",
+   "area": "formal-logic",
+   "kind": "figure",
+   "topic": "Categorical syllogism",
+   "t": "In Johnson-Laird and Bara's 1984 experiment, premises arranged A-B, B-C led people to draw A-C conclusions in 78% of their answers, an instance of the figural effect.",
+   "f": "In Johnson-Laird and Bara's 1984 experiment, premises arranged A-B, B-C led people to draw C-A conclusions in 78% of their answers, an instance of the figural effect.",
+   "x": "The figural effect is that term order in the premises steers the direction of the conclusion: A-B, B-C invites chaining from A through to C. A later replication found the same pattern, with 66% A-C conclusions.",
+   "concepts": [
+    "ct:categorical-syllogism",
+    "ct:cognitive-psychology"
+   ],
+   "difficulty": 3,
+   "status": "active",
+   "source": "https://john1hsu.github.io/critical-thinking-graph/a/categorical-syllogism.html",
+   "asOf": "1984"
+  },
+  {
+   "id": "ct-000645",
+   "area": "argumentation",
+   "kind": "scenario",
+   "topic": "Presumption",
+   "t": "Office policy presumes that anyone whose badge registered at the door is on site. A colleague argues that badge records are a poor guide to presence because staff often swipe each other in. She is challenging the presumption's rule itself.",
+   "f": "Office policy presumes that anyone whose badge registered at the door is on site. A colleague argues that badge records are a poor guide to presence because staff often swipe each other in. She is denying the presumption's triggering fact.",
+   "x": "She accepts that badges registered; what she disputes is the general link from a badge record to being on site, which is the rule. Denying the triggering fact would mean showing a particular badge never registered at all.",
+   "concepts": [
+    "ct:presumption",
+    "ct:defeasible-reasoning"
+   ],
+   "difficulty": 3,
+   "status": "active",
+   "source": "https://john1hsu.github.io/critical-thinking-graph/a/presumption.html"
   }
  ]
 }

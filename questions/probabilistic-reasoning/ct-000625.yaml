@@ -1,0 +1,18 @@
+id: ct-000625
+area: probabilistic-reasoning
+kind: counter
+topic: Probability theory
+topic_type: Field
+true_statement: 'When a forecaster''s probabilities all obey the axioms, don''t treat that as evidence the forecasts are accurate: the rules guarantee only that the beliefs hang together.'
+false_statement: When a forecaster's probabilities all obey the axioms, treat that as good evidence the forecasts are accurate, since the rules rule out being badly wrong.
+explanation: Probability theory is a consistency standard. A perfectly coherent forecaster can still be far off, so accuracy has to be checked separately against outcomes.
+source:
+  repo: john1hsu/critical-thinking-graph
+  path: articles/probabilistic-reasoning/probability-theory.md
+  commit: 0ef74bf92ec34b4dd91eab4516eb162379e82444
+  blob: 892c00bd264628b92913194874d231b704bf1138
+concepts:
+- ct:probability-theory
+difficulty: 2
+created: '2026-11-23'
+status: active

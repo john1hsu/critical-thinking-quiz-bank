@@ -1,0 +1,20 @@
+id: ct-000634
+area: philosophy-of-reasoning
+kind: counter
+topic: Philosophy of language
+topic_type: Field
+true_statement: When weighing a vendor's pitch, separate what it literally asserted from what it merely implied, and hold the vendor to account for each, since much that goes wrong in argument comes from exploiting implied content.
+false_statement: When weighing a vendor's pitch, treat what it implied as exactly what it asserted, since implied content carries the same commitment as a literal claim and cannot be withdrawn.
+explanation: Jacobs argues that speakers often exploit listeners' presumptions about cooperative communication. Implicatures can be cancelled, so a speaker may later deny them; keeping the two apart shows which claims the vendor is actually committed to.
+source:
+  repo: john1hsu/critical-thinking-graph
+  path: articles/philosophy-of-reasoning/philosophy-of-language.md
+  commit: 0ef74bf92ec34b4dd91eab4516eb162379e82444
+  blob: 1c5ca9210621a22a7e279b91c048710aebc36e12
+concepts:
+- ct:philosophy-of-language
+- ct:conversational-implicature
+- ct:argumentation-theory
+difficulty: 2
+created: '2026-11-23'
+status: active

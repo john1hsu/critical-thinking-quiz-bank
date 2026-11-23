@@ -1,0 +1,19 @@
+id: ct-000570
+area: formal-fallacies
+kind: scenario
+topic: Denying a conjunct
+topic_type: FormalFallacy
+true_statement: Facilities says the boardroom can't host both the client visit and the all-hands on Thursday. The all-hands is then cancelled, so an assistant concludes the client visit must be on. That inference denies a conjunct.
+false_statement: Facilities says the boardroom can't host both the client visit and the all-hands on Thursday. The all-hands is then cancelled, so an assistant concludes the client visit must be on. That inference affirms a disjunct.
+explanation: 'The premise is a "not both", one option is ruled out, and the other is concluded: denying a conjunct. The "neither" case survives, since the visit may be off too. Affirming a disjunct starts from an "or" and confirms one option to reject the other.'
+source:
+  repo: john1hsu/critical-thinking-graph
+  path: articles/formal-fallacies/denying-a-conjunct.md
+  commit: 0ef74bf92ec34b4dd91eab4516eb162379e82444
+  blob: c7df530714c6e9ec4e771f0990a9bad7ea9c452a
+concepts:
+- ct:denying-a-conjunct
+- ct:affirming-a-disjunct
+difficulty: 2
+created: '2026-11-23'
+status: active

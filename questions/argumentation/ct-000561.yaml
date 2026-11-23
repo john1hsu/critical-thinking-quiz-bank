@@ -1,0 +1,20 @@
+id: ct-000561
+area: argumentation
+kind: scenario
+topic: Precising definition
+topic_type: Technique
+true_statement: A gym's membership terms say a "regular member" is one who checks in at least eight times a month, sharpening a phrase people already use loosely. That is a precising definition.
+false_statement: A gym's membership terms say a "regular member" is one who checks in at least eight times a month, sharpening a phrase people already use loosely. That is a stipulative definition.
+explanation: 'The phrase already has an everyday meaning, and the terms keep it while adding a cut-off for borderline cases: the mark of a precising definition. A stipulative definition would coin a meaning free of existing usage, such as inventing a new term.'
+source:
+  repo: john1hsu/critical-thinking-graph
+  path: articles/argumentation/precising-definition.md
+  commit: 0ef74bf92ec34b4dd91eab4516eb162379e82444
+  blob: 7c462ac05ed489a138343ab2e843d9aec6baf9ee
+concepts:
+- ct:precising-definition
+- ct:stipulative-definition
+- ct:definition
+difficulty: 2
+created: '2026-11-23'
+status: active

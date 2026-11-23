@@ -1,0 +1,20 @@
+id: ct-000575
+area: foundations
+kind: origin
+topic: Enthymeme
+topic_type: Concept
+true_statement: In the Rhetoric, Aristotle made the enthymeme the orator's counterpart of deduction, just as the example is the orator's counterpart of induction.
+false_statement: In the Rhetoric, Aristotle made the example the orator's counterpart of deduction, just as the enthymeme is the orator's counterpart of induction.
+explanation: Aristotle called the enthymeme a rhetorical syllogism, the persuasive version of deductive reasoning, and paired the example with induction. Mixing them up loses why an enthymeme can be assessed for validity once its missing part is restored.
+source:
+  repo: john1hsu/critical-thinking-graph
+  path: articles/foundations/enthymeme.md
+  commit: 0ef74bf92ec34b4dd91eab4516eb162379e82444
+  blob: fb18f0b7f3704d0be33a70f129a67564b7373aea
+concepts:
+- ct:enthymeme
+- ct:aristotle
+- ct:aristotles-rhetoric
+difficulty: 2
+created: '2026-11-23'
+status: active

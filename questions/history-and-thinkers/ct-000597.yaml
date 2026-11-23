@@ -1,0 +1,20 @@
+id: ct-000597
+area: history-and-thinkers
+kind: counter
+topic: Pope Sixtus V
+topic_type: Person
+true_statement: To borrow the strength of the church's devil's advocate for a board decision, make the critic's role official and written, and treat the vote as invalid until her objections have been tabled and answered.
+false_statement: To borrow the strength of the church's devil's advocate for a board decision, keep the critic's role informal and spoken, and let the vote go ahead whether or not her objections have been answered.
+explanation: 'The Promoter of the Faith worked because scrutiny was a job description: every objection set down in writing, and from 1631 no act valid without him. An optional, unrecorded critic is easy to sideline, which is what the design was meant to prevent.'
+source:
+  repo: john1hsu/critical-thinking-graph
+  path: articles/history-and-thinkers/pope-sixtus-v.md
+  commit: 0ef74bf92ec34b4dd91eab4516eb162379e82444
+  blob: b44d2454b5b24816aeedda2572cc3e546179aadf
+concepts:
+- ct:pope-sixtus-v
+- ct:devils-advocacy
+- ct:groupthink
+difficulty: 2
+created: '2026-11-23'
+status: active

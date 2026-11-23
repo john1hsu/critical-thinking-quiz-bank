@@ -1,0 +1,19 @@
+id: ct-000619
+area: heuristics-and-dual-process
+kind: evidence
+topic: Take-the-best
+topic_type: Heuristic
+true_statement: In strategy experiments, people used take-the-best far more when cues had to be recalled from memory or information was costly, yet many still bought more information than the rule needs.
+false_statement: In strategy experiments, people used take-the-best far more when every cue was displayed on screen at no cost, yet many still bought more information than the rule needs.
+explanation: 'Bröder and Newell''s review found strategy choice tracked costs and payoffs: memory retrieval and pricey information pushed people toward the one-reason rule. Free, visible cues favour adding everything up, and even then many over-searched, which is why its descriptive status is contested.'
+source:
+  repo: john1hsu/critical-thinking-graph
+  path: articles/heuristics-and-dual-process/take-the-best.md
+  commit: 0ef74bf92ec34b4dd91eab4516eb162379e82444
+  blob: 72b7a4b69d646040e12dabb6ed66210514f6cd13
+concepts:
+- ct:take-the-best
+- ct:judgment-and-decision-making
+difficulty: 3
+created: '2026-11-23'
+status: active

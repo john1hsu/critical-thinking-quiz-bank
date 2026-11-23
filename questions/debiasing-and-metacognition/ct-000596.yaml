@@ -1,0 +1,20 @@
+id: ct-000596
+area: debiasing-and-metacognition
+kind: evidence
+topic: Self-affirmation
+topic_type: Technique
+true_statement: Self-affirmation shows small but reliable effects on accepting threatening health messages, while multi-team replications in 2022 found no sign that it reduces political motivated reasoning.
+false_statement: Self-affirmation shows small but reliable effects on reducing political motivated reasoning, while multi-team replications in 2022 found no sign that it helps people accept threatening health messages.
+explanation: The health meta-analysis supports modest effects on message acceptance, intentions and behaviour. The political domain, where the original debiasing claim was made, is where the pooled replications found essentially nothing, which is why the technique is rated contested.
+source:
+  repo: john1hsu/critical-thinking-graph
+  path: articles/debiasing-and-metacognition/self-affirmation.md
+  commit: 0ef74bf92ec34b4dd91eab4516eb162379e82444
+  blob: 318439513d0378fe41282d88aafc45ef7f57641b
+concepts:
+- ct:self-affirmation
+- ct:epton-2015-self-affirmation-health-meta-analysis
+- ct:lyons-2022-self-affirmation-political-replications
+difficulty: 3
+created: '2026-11-23'
+status: active

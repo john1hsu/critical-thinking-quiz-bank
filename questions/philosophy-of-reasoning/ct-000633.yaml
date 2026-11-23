@@ -1,0 +1,19 @@
+id: ct-000633
+area: philosophy-of-reasoning
+kind: scenario
+topic: Philosophy of language
+topic_type: Field
+true_statement: Asked whether a new hire is good at her job, a manager replies only, "She's always punctual." The hint that her work is weak is an implicature, since he could add "and her work is excellent too" without contradicting himself.
+false_statement: Asked whether a new hire is good at her job, a manager replies only, "She's always punctual." The hint that her work is weak is a logical entailment, since he could add "and her work is excellent too" without contradicting himself.
+explanation: 'Grice''s test is cancellability: implied content can be withdrawn by adding a clause, while what a statement entails cannot. The hearer infers the hint because a cooperative speaker would have said more if he could; the words themselves don''t assert it.'
+source:
+  repo: john1hsu/critical-thinking-graph
+  path: articles/philosophy-of-reasoning/philosophy-of-language.md
+  commit: 0ef74bf92ec34b4dd91eab4516eb162379e82444
+  blob: 1c5ca9210621a22a7e279b91c048710aebc36e12
+concepts:
+- ct:philosophy-of-language
+- ct:conversational-implicature
+difficulty: 2
+created: '2026-11-23'
+status: active

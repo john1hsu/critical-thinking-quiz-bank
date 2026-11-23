@@ -1,0 +1,18 @@
+id: ct-000627
+area: decision-making
+kind: scenario
+topic: Decision analysis
+topic_type: Method
+true_statement: After scoring three office-relocation options, an analyst varies each input in turn and finds the ranking changes only when the expected rent increase moves. That step is sensitivity analysis.
+false_statement: After scoring three office-relocation options, an analyst varies each input in turn and finds the ranking changes only when the expected rent increase moves. That step is value-of-information analysis.
+explanation: 'Sensitivity analysis asks which inputs actually change the recommendation. Value-of-information analysis is the next question: what it would be worth to learn more about such an input, such as paying for a firm rent quote, before deciding.'
+source:
+  repo: john1hsu/critical-thinking-graph
+  path: articles/decision-making/decision-analysis.md
+  commit: 0ef74bf92ec34b4dd91eab4516eb162379e82444
+  blob: fdb6fde772380ac4591c3cd1cda11de529020b80
+concepts:
+- ct:decision-analysis
+difficulty: 2
+created: '2026-11-23'
+status: active

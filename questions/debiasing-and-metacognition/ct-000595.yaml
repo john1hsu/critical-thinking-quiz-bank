@@ -1,0 +1,20 @@
+id: ct-000595
+area: debiasing-and-metacognition
+kind: counter
+topic: Self-affirmation
+topic_type: Technique
+true_statement: Self-affirmation targets the motive to defend your self-image, not the search for disconfirming evidence, so pair it with a technique such as considering the opposite.
+false_statement: Self-affirmation targets the search for disconfirming evidence as well as the motive to defend your self-image, so it makes a technique such as considering the opposite unnecessary.
+explanation: Affirmation supplies no new facts and no instructions about evidence; it only lowers defensiveness. Considering the opposite works on the other half of the problem, prompting you to look for what would count against your view.
+source:
+  repo: john1hsu/critical-thinking-graph
+  path: articles/debiasing-and-metacognition/self-affirmation.md
+  commit: 0ef74bf92ec34b4dd91eab4516eb162379e82444
+  blob: 318439513d0378fe41282d88aafc45ef7f57641b
+concepts:
+- ct:self-affirmation
+- ct:consider-the-opposite
+- ct:motivated-reasoning
+difficulty: 2
+created: '2026-11-23'
+status: active

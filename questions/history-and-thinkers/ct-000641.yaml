@@ -1,0 +1,21 @@
+id: ct-000641
+area: history-and-thinkers
+kind: origin
+topic: Port-Royal Logic
+topic_type: Work
+true_statement: Antoine Arnauld and Pierre Nicole first published the Port-Royal Logic in 1662, and it became the most widely read formal-logic text between Aristotle and the late nineteenth century.
+false_statement: René Descartes and Antoine Arnauld first published the Port-Royal Logic in 1662, and it became the most widely read formal-logic text between Aristotle and the late nineteenth century.
+explanation: The authors were the Port-Royal theologians Arnauld and Nicole. Descartes shaped the book's theory of ideas and its preference for method over syllogism, but he was an influence, not a co-author.
+source:
+  repo: john1hsu/critical-thinking-graph
+  path: articles/history-and-thinkers/port-royal-logic.md
+  commit: 0ef74bf92ec34b4dd91eab4516eb162379e82444
+  blob: 26091e5cb0d268b37801e78ff7b6df67a9422125
+concepts:
+- ct:port-royal-logic
+- ct:antoine-arnauld
+- ct:pierre-nicole
+- ct:rene-descartes
+difficulty: 2
+created: '2026-11-23'
+status: active

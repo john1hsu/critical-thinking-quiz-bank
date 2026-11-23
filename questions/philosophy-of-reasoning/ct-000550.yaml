@@ -1,0 +1,19 @@
+id: ct-000550
+area: philosophy-of-reasoning
+kind: counter
+topic: Suspension of judgment
+topic_type: Principle
+true_statement: When a decision can't wait but the evidence is balanced, you can act on the best available option, preferably a reversible one, while still suspending belief that it is the right answer.
+false_statement: When a decision can't wait but the evidence is balanced, you must first settle on believing one option is right, since acting on an option you don't believe in is incoherent.
+explanation: 'Acting and believing can come apart: the ancient sceptics lived by appearances without assenting to claims, and a team can choose a reversible step while the question stays open. Forcing a belief just to act is believing beyond the evidence.'
+source:
+  repo: john1hsu/critical-thinking-graph
+  path: articles/philosophy-of-reasoning/suspension-of-judgment.md
+  commit: 0ef74bf92ec34b4dd91eab4516eb162379e82444
+  blob: 7dab165bb2e3f3c05192c1b9ee8eac2916370d0f
+concepts:
+- ct:suspension-of-judgment
+- ct:philosophical-skepticism
+difficulty: 2
+created: '2026-11-23'
+status: active

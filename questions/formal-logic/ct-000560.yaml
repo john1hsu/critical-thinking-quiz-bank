@@ -1,0 +1,19 @@
+id: ct-000560
+area: formal-logic
+kind: evidence
+topic: Stoic logic
+topic_type: Field
+true_statement: Hitchcock's 2002 reconstruction argues that Chrysippus's system is sound by his own standard of validity but not complete, so the Stoic claim that every valid argument reduces to the five indemonstrables was probably false.
+false_statement: Hitchcock's 2002 reconstruction argues that Chrysippus's system is complete by his own standard of validity but not sound, so some arguments it reduces to the five indemonstrables were probably invalid.
+explanation: Sound means the system proves nothing invalid; complete means it captures every valid argument. Hitchcock grants the first and denies the second, which undercuts the Stoics' boast about their five forms. The reconstruction is one of more than ten, since Chrysippus's logic books are lost.
+source:
+  repo: john1hsu/critical-thinking-graph
+  path: articles/formal-logic/stoic-logic.md
+  commit: 0ef74bf92ec34b4dd91eab4516eb162379e82444
+  blob: 80e05c96d58b2719d9d828ff27b26d82c232e58c
+concepts:
+- ct:stoic-logic
+- ct:chrysippus
+difficulty: 3
+created: '2026-11-23'
+status: active

@@ -1,0 +1,19 @@
+id: ct-000598
+area: history-and-thinkers
+kind: origin
+topic: Pope Sixtus V
+topic_type: Person
+true_statement: The Catholic Encyclopedia credits Sixtus V with establishing the Promoter of the Faith, the "devil's advocate", in 1587, while noting that a similar officer is mentioned earlier, under Leo X.
+false_statement: The Catholic Encyclopedia credits Urban VIII with establishing the Promoter of the Faith, the "devil's advocate", in 1631, while noting that a similar officer is mentioned earlier, under Leo X.
+explanation: The 1587 founding is attributed to Sixtus V, who is better seen as formalising the office than inventing it. Urban VIII came later and extended it, making the promoter's presence necessary for any act in a cause to be valid.
+source:
+  repo: john1hsu/critical-thinking-graph
+  path: articles/history-and-thinkers/pope-sixtus-v.md
+  commit: 0ef74bf92ec34b4dd91eab4516eb162379e82444
+  blob: b44d2454b5b24816aeedda2572cc3e546179aadf
+concepts:
+- ct:pope-sixtus-v
+- ct:devils-advocacy
+difficulty: 2
+created: '2026-11-23'
+status: active

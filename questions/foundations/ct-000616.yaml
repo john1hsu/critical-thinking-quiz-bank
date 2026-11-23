@@ -1,0 +1,19 @@
+id: ct-000616
+area: foundations
+kind: counter
+topic: Argument evaluation
+topic_type: Concept
+true_statement: An argument that passes an acceptability-relevance-sufficiency checklist with no defects flagged isn't thereby certified as good; such checklists can pinpoint specific defects but can't vouch for an argument overall.
+false_statement: An argument that passes an acceptability-relevance-sufficiency checklist with no defects flagged is thereby certified as good, since the three criteria together guarantee an argument's overall quality.
+explanation: Hoffmann and Catrambone stress that their checklist objectively flags defects, not that a clean result proves quality, and the criteria themselves lack agreed definitions. Treat a clean pass as "no defects found", then keep looking, for example at objections.
+source:
+  repo: john1hsu/critical-thinking-graph
+  path: articles/foundations/argument-evaluation.md
+  commit: 0ef74bf92ec34b4dd91eab4516eb162379e82444
+  blob: b0ae415af83daa74f9da94e5e8e032c0d0423f12
+concepts:
+- ct:argument-evaluation
+- ct:critical-thinking-education
+difficulty: 2
+created: '2026-11-23'
+status: active

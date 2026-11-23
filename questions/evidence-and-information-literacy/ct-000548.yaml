@@ -1,0 +1,19 @@
+id: ct-000548
+area: evidence-and-information-literacy
+kind: origin
+topic: Source evaluation
+topic_type: Technique
+true_statement: Alvin Goldman's 2001 paper on choosing between disagreeing experts set out five kinds of evidence a novice can use, including the experts' interests and biases and their past track records.
+false_statement: Miriam Metzger's 2007 review on choosing between disagreeing experts set out five kinds of evidence a novice can use, including the experts' interests and biases and their past track records.
+explanation: The five lines of evidence (arguments, agreement of other experts, meta-expert assessments, interests and biases, track record) come from the epistemologist Goldman in 2001. Metzger's 2007 review surveyed web-credibility checklists and how users actually judge online information.
+source:
+  repo: john1hsu/critical-thinking-graph
+  path: articles/evidence-and-information-literacy/source-evaluation.md
+  commit: 0ef74bf92ec34b4dd91eab4516eb162379e82444
+  blob: fff056cea08a5fa2d406e59727f04ac45eb95d22
+concepts:
+- ct:source-evaluation
+- ct:epistemology
+difficulty: 3
+created: '2026-11-23'
+status: active

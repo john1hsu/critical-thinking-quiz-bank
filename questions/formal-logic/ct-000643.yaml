@@ -1,0 +1,20 @@
+id: ct-000643
+area: formal-logic
+kind: mechanism
+topic: Categorical syllogism
+topic_type: ReasoningForm
+true_statement: In the medieval mnemonic names for valid syllogisms, such as Celarent or Ferio, the vowels give the mood's three letters and the opening consonant names the first-figure mood a proof reduces to.
+false_statement: In the medieval mnemonic names for valid syllogisms, such as Celarent or Ferio, the consonants give the mood's three letters and the opening vowel names the figure the syllogism belongs to.
+explanation: Celarent's vowels e, a, e spell EAE, and its opening C marks reduction to Celarent itself. Other letters, such as s, p, m and c, record the conversion, premise swap or indirect proof the reduction uses.
+source:
+  repo: john1hsu/critical-thinking-graph
+  path: articles/formal-logic/categorical-syllogism.md
+  commit: 0ef74bf92ec34b4dd91eab4516eb162379e82444
+  blob: df10d2cf4f71287dc8d02169c6b013592b003c58
+concepts:
+- ct:categorical-syllogism
+- ct:aristotle
+- ct:prior-analytics
+difficulty: 3
+created: '2026-11-23'
+status: active

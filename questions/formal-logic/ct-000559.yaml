@@ -1,0 +1,20 @@
+id: ct-000559
+area: formal-logic
+kind: mechanism
+topic: Stoic logic
+topic_type: Field
+true_statement: Stoic logicians showed a longer argument valid by using four rules, the themata, to reduce it to a chain of the five indemonstrable argument forms.
+false_statement: Stoic logicians showed a longer argument valid by translating it into Aristotle's categorical syllogisms and checking it against his valid moods.
+explanation: 'The Stoic method was internal to their own system: the themata break a complex argument down into the five basic forms that need no proof. Their propositional logic was treated in antiquity as a rival to Aristotle''s categorical syllogistic, not reduced to it.'
+source:
+  repo: john1hsu/critical-thinking-graph
+  path: articles/formal-logic/stoic-logic.md
+  commit: 0ef74bf92ec34b4dd91eab4516eb162379e82444
+  blob: 80e05c96d58b2719d9d828ff27b26d82c232e58c
+concepts:
+- ct:stoic-logic
+- ct:validity
+- ct:categorical-syllogism
+difficulty: 2
+created: '2026-11-23'
+status: active

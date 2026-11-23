@@ -1,0 +1,20 @@
+id: ct-000592
+area: philosophy-of-reasoning
+kind: counter
+topic: Liar paradox
+topic_type: Concept
+true_statement: When reasoning about a plan lands you in a contradiction, treat it as a signal to find the faulty premise, since in classical logic a contradiction lets you derive any conclusion at all.
+false_statement: When reasoning about a plan lands you in a contradiction, keep the conclusion you were heading for, since in classical logic a contradiction leaves your other conclusions unaffected.
+explanation: 'Because of explosion, a contradiction supports everything equally, so it can''t vouch for the conclusion you wanted. The productive move is reductio-style: one of your premises is wrong, so locate it.'
+source:
+  repo: john1hsu/critical-thinking-graph
+  path: articles/philosophy-of-reasoning/liar-paradox.md
+  commit: 0ef74bf92ec34b4dd91eab4516eb162379e82444
+  blob: 4c8f0817d3f21cf79fc6b76ae91666422f52c947
+concepts:
+- ct:liar-paradox
+- ct:principle-of-explosion
+- ct:reductio-ad-absurdum
+difficulty: 2
+created: '2026-11-23'
+status: active

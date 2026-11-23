@@ -1,0 +1,19 @@
+id: ct-000554
+area: debiasing-and-metacognition
+kind: evidence
+topic: Need for cognition
+topic_type: Disposition
+true_statement: Many Labs 3 confirmed that strong arguments persuade more than weak ones, but it did not reproduce the claim that argument quality matters more to people high in need for cognition.
+false_statement: Many Labs 3 confirmed that argument quality matters more to people high in need for cognition, but it did not reproduce the finding that strong arguments persuade more than weak ones overall.
+explanation: The large multi-site replication kept the main effect of argument strength and lost the need-for-cognition interaction; a later nine-site protocol recovered the interaction only at a much smaller size. That is why the evidence status is mixed.
+source:
+  repo: john1hsu/critical-thinking-graph
+  path: articles/debiasing-and-metacognition/need-for-cognition.md
+  commit: 0ef74bf92ec34b4dd91eab4516eb162379e82444
+  blob: 110283a7d59d19457406f79bb55e64d81d3c13a0
+concepts:
+- ct:need-for-cognition
+- ct:many-labs-3-replication-project
+difficulty: 3
+created: '2026-11-23'
+status: active

@@ -1,0 +1,18 @@
+id: ct-000589
+area: decision-making
+kind: counter
+topic: Choice architecture
+topic_type: Technique
+true_statement: Before rolling out a reminder nudge that worked well at another company, pilot it against a comparison group, since nudge effects vary widely between settings and some backfire.
+false_statement: Before rolling out a reminder nudge that worked well at another company, skip the pilot and adopt it as is, since nudges that work in one setting reliably carry over to similar ones.
+explanation: Meta-analyses of nudges show very large heterogeneity, and a nudge that helped in one domain may not transfer. Testing is cheap insurance; assuming transfer is how a backfiring design slips through.
+source:
+  repo: john1hsu/critical-thinking-graph
+  path: articles/decision-making/choice-architecture.md
+  commit: 0ef74bf92ec34b4dd91eab4516eb162379e82444
+  blob: 7c5521c643bc462fe947f79e33a23e1e110686fc
+concepts:
+- ct:choice-architecture
+difficulty: 2
+created: '2026-11-23'
+status: active

@@ -1,0 +1,19 @@
+id: ct-000621
+area: informal-fallacies
+kind: scenario
+topic: Red herring
+topic_type: InformalFallacy
+true_statement: A meeting is deciding whether to renew a cleaning contractor that missed half its scheduled visits. The facilities head launches into how hard it is to hire cleaners these days, and the meeting ends without a decision. That is a red herring.
+false_statement: A meeting is deciding whether to renew a cleaning contractor that missed half its scheduled visits. The facilities head launches into how hard it is to hire cleaners these days, and the meeting ends without a decision. That is a straw man.
+explanation: Nobody's position is misstated; the subject simply changes, and the side topic, however true, puts no weight on whether to renew. A straw man would distort the case for not renewing; a red herring abandons the question altogether.
+source:
+  repo: john1hsu/critical-thinking-graph
+  path: articles/informal-fallacies/red-herring.md
+  commit: 0ef74bf92ec34b4dd91eab4516eb162379e82444
+  blob: 287019d7e9c5bb07dadeb0c9a61891bd984f5625
+concepts:
+- ct:red-herring
+- ct:straw-man-fallacy
+difficulty: 2
+created: '2026-11-23'
+status: active

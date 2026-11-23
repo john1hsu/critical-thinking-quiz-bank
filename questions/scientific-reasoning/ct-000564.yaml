@@ -1,0 +1,20 @@
+id: ct-000564
+area: scientific-reasoning
+kind: scenario
+topic: Null-hypothesis significance testing
+topic_type: Method
+true_statement: An email subject-line test comes back at p = 0.04, and a marketer tells the team there is only a 4% chance the difference was down to chance. That misreads the p-value.
+false_statement: An email subject-line test comes back at p = 0.04, and a marketer tells the team there is only a 4% chance the difference was down to chance. That is a correct reading of the p-value.
+explanation: A p-value is the probability of data at least this extreme if the null model and its assumptions held, not the probability that chance produced the result. Turning P(data given null) into P(chance given data) is the conditional flip the ASA warns against.
+source:
+  repo: john1hsu/critical-thinking-graph
+  path: articles/scientific-reasoning/null-hypothesis-significance-testing.md
+  commit: 0ef74bf92ec34b4dd91eab4516eb162379e82444
+  blob: 57df41bd954b444ad8c9dc8bdd343084ce7786f4
+concepts:
+- ct:null-hypothesis-significance-testing
+- ct:inverse-fallacy
+- ct:conditional-probability
+difficulty: 2
+created: '2026-11-23'
+status: active

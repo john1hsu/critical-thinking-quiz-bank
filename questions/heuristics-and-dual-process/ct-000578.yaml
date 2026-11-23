@@ -1,0 +1,20 @@
+id: ct-000578
+area: heuristics-and-dual-process
+kind: mechanism
+topic: Heuristic
+topic_type: Concept
+true_statement: 'Gigerenzer and Brighton explain less-is-more effects with the bias-variance trade-off: a simple, biased rule can avoid the overfitting that makes flexible models predict poorly from limited data.'
+false_statement: 'Gigerenzer and Brighton explain less-is-more effects with the bias-variance trade-off: a simple rule has less bias than a flexible model, so it fits limited past data more closely.'
+explanation: The simple rule accepts more bias in exchange for much less variance, so it doesn't chase noise in small samples; that is why take-the-best and tallying beat regression in cross-validation. It wins on prediction, not on fitting the past more closely.
+source:
+  repo: john1hsu/critical-thinking-graph
+  path: articles/heuristics-and-dual-process/heuristic.md
+  commit: 0ef74bf92ec34b4dd91eab4516eb162379e82444
+  blob: d60a9bfadb28014411c0f5b75073c9fd1ae924b1
+concepts:
+- ct:heuristic
+- ct:take-the-best
+- ct:fast-and-frugal-heuristics
+difficulty: 3
+created: '2026-11-23'
+status: active

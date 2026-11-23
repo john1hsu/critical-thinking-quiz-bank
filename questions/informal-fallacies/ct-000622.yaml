@@ -1,0 +1,18 @@
+id: ct-000622
+area: informal-fallacies
+kind: counter
+topic: Red herring
+topic_type: InformalFallacy
+true_statement: When a side issue derails a decision meeting, restate the original question and bring the group back to it, acknowledging the side issue as a separate topic to take up later if it deserves it.
+false_statement: When a side issue derails a decision meeting, settle the side issue fully before returning, since leaving it unanswered amounts to conceding the original question.
+explanation: A diversion works by letting the new trail replace the old one, so chasing it to the end finishes the job for the diverter. Naming the open question and parking the digression keeps both visible without letting either answer the other.
+source:
+  repo: john1hsu/critical-thinking-graph
+  path: articles/informal-fallacies/red-herring.md
+  commit: 0ef74bf92ec34b4dd91eab4516eb162379e82444
+  blob: 287019d7e9c5bb07dadeb0c9a61891bd984f5625
+concepts:
+- ct:red-herring
+difficulty: 2
+created: '2026-11-23'
+status: active

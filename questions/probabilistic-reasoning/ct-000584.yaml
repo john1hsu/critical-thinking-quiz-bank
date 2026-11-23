@@ -1,0 +1,19 @@
+id: ct-000584
+area: probabilistic-reasoning
+kind: evidence
+topic: Risk communication
+topic_type: Field
+true_statement: The Cochrane review of risk formats found natural frequencies were understood better than probabilities, but none of its studies measured actual behaviour, so whether formats improve real choices is uncertain.
+false_statement: The Cochrane review of risk formats found natural frequencies were understood better than probabilities, and its studies of actual behaviour showed the format also led people to better real choices.
+explanation: The review's evidence is about comprehension and perceived benefit, rated moderate in quality; no included study tracked what people actually did. Better understanding is a good sign, not proof of value-consistent decisions.
+source:
+  repo: john1hsu/critical-thinking-graph
+  path: articles/probabilistic-reasoning/risk-communication.md
+  commit: 0ef74bf92ec34b4dd91eab4516eb162379e82444
+  blob: e22081d1bd7600b60c46ca726197b72bc53b830d
+concepts:
+- ct:risk-communication
+- ct:natural-frequencies
+difficulty: 3
+created: '2026-11-23'
+status: active

@@ -1,0 +1,20 @@
+id: ct-000566
+area: scientific-reasoning
+kind: figure
+topic: Null-hypothesis significance testing
+topic_type: Method
+true_statement: In Haller and Krauss's 2002 survey at six German universities, every psychology student and about 80% of statistics teachers endorsed at least one false statement about what p = 0.01 means.
+false_statement: In Haller and Krauss's 2002 survey at six German universities, every statistics teacher and about 80% of psychology students endorsed at least one false statement about what p = 0.01 means.
+explanation: The striking part is that even most of the people teaching statistics misread the p-value, though students did worse, all of them erring at least once. The most common error was taking p as the chance of wrongly rejecting the null.
+as_of: '2002'
+source:
+  repo: john1hsu/critical-thinking-graph
+  path: articles/scientific-reasoning/null-hypothesis-significance-testing.md
+  commit: 0ef74bf92ec34b4dd91eab4516eb162379e82444
+  blob: 57df41bd954b444ad8c9dc8bdd343084ce7786f4
+concepts:
+- ct:null-hypothesis-significance-testing
+- ct:gerd-gigerenzer
+difficulty: 3
+created: '2026-11-23'
+status: active

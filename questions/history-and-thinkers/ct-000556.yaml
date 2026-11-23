@@ -1,0 +1,20 @@
+id: ct-000556
+area: history-and-thinkers
+kind: origin
+topic: Karl Popper
+topic_type: Person
+true_statement: Popper set out falsificationism in Logik der Forschung in 1935; it reached English readers as The Logic of Scientific Discovery only in 1959.
+false_statement: Popper set out falsificationism in The Open Society and Its Enemies in 1945; it reached German readers as Logik der Forschung only in 1959.
+explanation: The German Logik der Forschung (1935) came first and the English translation followed in 1959. The Open Society (1945) is his political book, written in New Zealand, not the source of falsificationism.
+source:
+  repo: john1hsu/critical-thinking-graph
+  path: articles/history-and-thinkers/karl-popper.md
+  commit: 0ef74bf92ec34b4dd91eab4516eb162379e82444
+  blob: 2c57904a06217637a21ec307d2e2fa5878eb7b69
+concepts:
+- ct:karl-popper
+- ct:the-logic-of-scientific-discovery
+- ct:falsifiability
+difficulty: 2
+created: '2026-11-23'
+status: active

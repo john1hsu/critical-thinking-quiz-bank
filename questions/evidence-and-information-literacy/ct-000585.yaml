@@ -1,0 +1,20 @@
+id: ct-000585
+area: evidence-and-information-literacy
+kind: scenario
+topic: Evidence-based medicine
+topic_type: Framework
+true_statement: An HR lead finds a systematic review of trials showing a wellness scheme cut sick days in large factories, then checks whether those workers resemble her small design studio's staff before adopting it. That check is sound evidence-based practice.
+false_statement: An HR lead finds a systematic review of trials showing a wellness scheme cut sick days in large factories, then checks whether those workers resemble her small design studio's staff before adopting it. That check is redundant under evidence-based practice, since the review tops the hierarchy.
+explanation: 'Appraisal covers applicability as well as validity: a trial''s result in its sample need not hold for a different target population. A top-ranked design settles how trustworthy the finding is, not whether it transfers to her case.'
+source:
+  repo: john1hsu/critical-thinking-graph
+  path: articles/evidence-and-information-literacy/evidence-based-medicine.md
+  commit: 0ef74bf92ec34b4dd91eab4516eb162379e82444
+  blob: 7e7aaec4223b4e0c0b3c4b6f60fae790d0992422
+concepts:
+- ct:evidence-based-medicine
+- ct:systematic-review
+- ct:hierarchy-of-evidence
+difficulty: 2
+created: '2026-11-23'
+status: active

@@ -1,0 +1,21 @@
+id: ct-000626
+area: probabilistic-reasoning
+kind: origin
+topic: Probability theory
+topic_type: Field
+true_statement: Probability theory is usually dated to Pascal and Fermat's 1654 letters on gambling puzzles, while its modern axioms came from Kolmogorov's 1933 book recasting probability as part of measure theory.
+false_statement: Probability theory is usually dated to Kolmogorov's 1654 letters on gambling puzzles, while its modern axioms came from Pascal and Fermat's 1933 book recasting probability as part of measure theory.
+explanation: Pascal and Fermat's correspondence on problems such as dividing stakes in an unfinished game launched the field; nearly three centuries later Kolmogorov's Grundbegriffe gave it agreed foundations. The two milestones are far apart in time and in kind.
+source:
+  repo: john1hsu/critical-thinking-graph
+  path: articles/probabilistic-reasoning/probability-theory.md
+  commit: 0ef74bf92ec34b4dd91eab4516eb162379e82444
+  blob: 892c00bd264628b92913194874d231b704bf1138
+concepts:
+- ct:probability-theory
+- ct:blaise-pascal
+- ct:pierre-de-fermat
+- ct:andrey-kolmogorov
+difficulty: 1
+created: '2026-11-23'
+status: active

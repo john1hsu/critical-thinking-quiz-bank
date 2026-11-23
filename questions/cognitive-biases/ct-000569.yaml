@@ -1,0 +1,19 @@
+id: ct-000569
+area: cognitive-biases
+kind: evidence
+topic: Motivated reasoning
+topic_type: CognitiveBias
+true_statement: Tappin, Pennycook and Rand argue that finding people rate identical information more kindly when it suits their politics doesn't by itself show motivation, because the usual designs also change what people already believe.
+false_statement: Tappin, Pennycook and Rand argue that finding people rate identical information more kindly when it suits their politics proves motivation, because the usual designs hold people's existing beliefs fixed.
+explanation: Switching a study's outcome or its endorsing party also changes the priors people reason from, so belief-driven updating can mimic wanting a conclusion. That confound is why the evidence status is mixed even though the behaviour itself is robust.
+source:
+  repo: john1hsu/critical-thinking-graph
+  path: articles/cognitive-biases/motivated-reasoning.md
+  commit: 0ef74bf92ec34b4dd91eab4516eb162379e82444
+  blob: 41c873e3672cb6b90f08d551cdfd1efa417f7189
+concepts:
+- ct:motivated-reasoning
+- ct:tappin-pennycook-rand-2020-causal-inference-critique
+difficulty: 3
+created: '2026-11-23'
+status: active

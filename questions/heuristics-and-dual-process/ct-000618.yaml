@@ -1,0 +1,19 @@
+id: ct-000618
+area: heuristics-and-dual-process
+kind: counter
+topic: Take-the-best
+topic_type: Heuristic
+true_statement: If a buyer's top criterion, such as passing the security audit, has historically mattered more than all her other criteria combined, deciding on the first criterion that separates two suppliers is likely to do well.
+false_statement: If a buyer's top criterion, such as passing the security audit, has historically mattered more than all her other criteria combined, deciding on the first criterion that separates two suppliers is likely to do poorly.
+explanation: Take-the-best fits environments where cue weights fall off steeply, because no combination of later cues could overturn the first one anyway. It is compensatory settings, where several moderate cues can outweigh the top one, that call for weighing everything.
+source:
+  repo: john1hsu/critical-thinking-graph
+  path: articles/heuristics-and-dual-process/take-the-best.md
+  commit: 0ef74bf92ec34b4dd91eab4516eb162379e82444
+  blob: 72b7a4b69d646040e12dabb6ed66210514f6cd13
+concepts:
+- ct:take-the-best
+- ct:ecological-rationality
+difficulty: 3
+created: '2026-11-23'
+status: active

@@ -1,0 +1,20 @@
+id: ct-000557
+area: history-and-thinkers
+kind: mechanism
+topic: Karl Popper
+topic_type: Person
+true_statement: 'For Popper, a theory that survives a severe test, one whose outcome was improbable given background knowledge, is corroborated: a record that it has survived, not a proof that it is true.'
+false_statement: 'For Popper, a theory that survives a severe test, one whose outcome was improbable given background knowledge, is verified: the survival shows the theory is probably true.'
+explanation: Popper denied that passing tests can justify a theory inductively; corroboration only reports that refutation was risked and avoided. Calling it verification or probable truth smuggles back the induction he rejected after Hume.
+source:
+  repo: john1hsu/critical-thinking-graph
+  path: articles/history-and-thinkers/karl-popper.md
+  commit: 0ef74bf92ec34b4dd91eab4516eb162379e82444
+  blob: 2c57904a06217637a21ec307d2e2fa5878eb7b69
+concepts:
+- ct:karl-popper
+- ct:problem-of-induction
+- ct:hypothesis-testing
+difficulty: 2
+created: '2026-11-23'
+status: active

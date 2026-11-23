@@ -1,0 +1,19 @@
+id: ct-000586
+area: evidence-and-information-literacy
+kind: definition
+topic: Evidence-based medicine
+topic_type: Framework
+true_statement: As Sackett and colleagues put it in 1996, evidence-based medicine joins the best current research evidence with the clinician's individual expertise when deciding how to care for a particular patient.
+false_statement: As Sackett and colleagues put it in 1996, evidence-based medicine replaces the clinician's individual expertise with the best current research evidence when deciding how to care for a particular patient.
+explanation: The founders stressed that research evidence is only one ingredient, combined with clinical expertise and aimed at an individual rather than a population average. Reading EBM as mechanical rule-following is one of the pitfalls its defenders warn against.
+source:
+  repo: john1hsu/critical-thinking-graph
+  path: articles/evidence-and-information-literacy/evidence-based-medicine.md
+  commit: 0ef74bf92ec34b4dd91eab4516eb162379e82444
+  blob: 7e7aaec4223b4e0c0b3c4b6f60fae790d0992422
+concepts:
+- ct:evidence-based-medicine
+- ct:david-sackett
+difficulty: 1
+created: '2026-11-23'
+status: active

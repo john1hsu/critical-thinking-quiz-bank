@@ -1,0 +1,18 @@
+id: ct-000607
+area: argumentation
+kind: origin
+topic: Dialectic
+topic_type: Method
+true_statement: The slogan "thesis, antithesis, synthesis" comes from Fichte's vocabulary rather than Hegel's, and it fits Hegel's own texts poorly.
+false_statement: The slogan "thesis, antithesis, synthesis" comes from Hegel's vocabulary rather than Fichte's, and it sums up Hegel's own texts well.
+explanation: Hegel described a one-sided concept passing into its opposite and being taken up into a richer one that cancels and preserves both. The tidy triad is Fichte's terminology, later pinned on Hegel, and misses that movement.
+source:
+  repo: john1hsu/critical-thinking-graph
+  path: articles/argumentation/dialectic.md
+  commit: 0ef74bf92ec34b4dd91eab4516eb162379e82444
+  blob: 937f2c051a85c481a411c9be5d2e7912f1e4d34e
+concepts:
+- ct:dialectic
+difficulty: 2
+created: '2026-11-23'
+status: active

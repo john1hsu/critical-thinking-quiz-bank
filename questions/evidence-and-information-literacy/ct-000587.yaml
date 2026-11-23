@@ -1,0 +1,20 @@
+id: ct-000587
+area: evidence-and-information-literacy
+kind: origin
+topic: Evidence-based medicine
+topic_type: Framework
+true_statement: Gordon Guyatt coined the phrase "evidence-based medicine" in a 1991 editorial, and in 1992 the Evidence-Based Medicine Working Group announced it in JAMA as a new paradigm for medical practice.
+false_statement: David Sackett coined the phrase "evidence-based medicine" in a 1996 editorial, and in 1997 the Evidence-Based Medicine Working Group announced it in JAMA as a new paradigm for medical practice.
+explanation: Guyatt named it in ACP Journal Club in 1991, building on critical-appraisal work in Sackett's McMaster department. Sackett's well-known 1996 paper defined and defended EBM after the movement had already spread.
+source:
+  repo: john1hsu/critical-thinking-graph
+  path: articles/evidence-and-information-literacy/evidence-based-medicine.md
+  commit: 0ef74bf92ec34b4dd91eab4516eb162379e82444
+  blob: 7e7aaec4223b4e0c0b3c4b6f60fae790d0992422
+concepts:
+- ct:evidence-based-medicine
+- ct:gordon-guyatt
+- ct:david-sackett
+difficulty: 2
+created: '2026-11-23'
+status: active

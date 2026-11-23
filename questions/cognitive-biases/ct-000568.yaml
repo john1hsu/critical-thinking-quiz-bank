@@ -1,0 +1,19 @@
+id: ct-000568
+area: cognitive-biases
+kind: counter
+topic: Motivated reasoning
+topic_type: CognitiveBias
+true_statement: Telling reviewers that their judgment will be checked can make them process evidence more carefully, but Kunda's review found this works only when they know it before they see the information.
+false_statement: Telling reviewers that their judgment will be checked can make them process evidence more carefully, and Kunda's review found this works best when they learn it after forming a first view of the information.
+explanation: An accuracy goal has to be in place while the evidence is being searched and weighed; once a preferred conclusion has steered that process, the check mostly prompts justification. So set the expectation of review up front.
+source:
+  repo: john1hsu/critical-thinking-graph
+  path: articles/cognitive-biases/motivated-reasoning.md
+  commit: 0ef74bf92ec34b4dd91eab4516eb162379e82444
+  blob: 41c873e3672cb6b90f08d551cdfd1efa417f7189
+concepts:
+- ct:motivated-reasoning
+- ct:ziva-kunda
+difficulty: 2
+created: '2026-11-23'
+status: active

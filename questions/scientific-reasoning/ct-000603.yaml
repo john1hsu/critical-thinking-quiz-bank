@@ -1,0 +1,20 @@
+id: ct-000603
+area: scientific-reasoning
+kind: scenario
+topic: Selection bias
+topic_type: Phenomenon
+true_statement: A gym chain surveys only members still enrolled after a year, finds they rate its induction class highly and train often, and credits the class. Because people who quit are missing, the comparison suffers from selection bias.
+false_statement: A gym chain surveys only members still enrolled after a year, finds they rate its induction class highly and train often, and credits the class. Because people who quit are missing, the comparison suffers from confounding.
+explanation: Staying enrolled is influenced both by whether the class helped and by how committed a member was, and the filter keeps only the stayers. That is selection on a downstream variable; confounding would be a shared upstream cause of taking the class and training often.
+source:
+  repo: john1hsu/critical-thinking-graph
+  path: articles/scientific-reasoning/selection-bias.md
+  commit: 0ef74bf92ec34b4dd91eab4516eb162379e82444
+  blob: 228d4c220d80cb93344189c4cd2bf3462c0925d3
+concepts:
+- ct:selection-bias
+- ct:confounding
+- ct:survivorship-bias
+difficulty: 2
+created: '2026-11-23'
+status: active

@@ -1,72 +1,72 @@
 {
  "totals": {
-  "active": 542
+  "active": 642
  },
  "areas": {
   "argumentation": {
-   "active": 39
+   "active": 46
   },
   "cognitive-biases": {
-   "active": 39
+   "active": 45
   },
   "debiasing-and-metacognition": {
-   "active": 38
+   "active": 47
   },
   "decision-making": {
-   "active": 40
+   "active": 46
   },
   "evidence-and-information-literacy": {
-   "active": 37
+   "active": 46
   },
   "formal-fallacies": {
-   "active": 39
+   "active": 45
   },
   "formal-logic": {
-   "active": 39
+   "active": 48
   },
   "foundations": {
-   "active": 39
+   "active": 45
   },
   "heuristics-and-dual-process": {
-   "active": 39
+   "active": 45
   },
   "history-and-thinkers": {
-   "active": 39
+   "active": 48
   },
   "informal-fallacies": {
-   "active": 39
+   "active": 45
   },
   "philosophy-of-reasoning": {
-   "active": 37
+   "active": 46
   },
   "probabilistic-reasoning": {
-   "active": 39
+   "active": 45
   },
   "scientific-reasoning": {
-   "active": 39
+   "active": 45
   }
  },
  "kinds": {
   "counter": {
-   "active": 152
+   "active": 181
   },
   "definition": {
-   "active": 24
+   "active": 28
   },
   "evidence": {
-   "active": 75
+   "active": 83
   },
   "figure": {
-   "active": 34
+   "active": 40
   },
   "mechanism": {
-   "active": 32
+   "active": 41
   },
   "origin": {
-   "active": 50
+   "active": 63
   },
   "scenario": {
-   "active": 175
+   "active": 206
   }
  },
  "articles": {
@@ -88,6 +88,9 @@
   "articles/argumentation/argumentation-theory.md": {
    "active": 3
   },
+  "articles/argumentation/dialectic.md": {
+   "active": 3
+  },
   "articles/argumentation/informal-logic.md": {
    "active": 3
   },
@@ -99,6 +102,12 @@
   },
   "articles/argumentation/pragma-dialectics.md": {
    "active": 3
+  },
+  "articles/argumentation/precising-definition.md": {
+   "active": 3
+  },
+  "articles/argumentation/presumption.md": {
+   "active": 1
   },
   "articles/argumentation/principle-of-charity.md": {
    "active": 3
@@ -136,10 +145,16 @@
   "articles/cognitive-biases/insensitivity-to-sample-size.md": {
    "active": 3
   },
+  "articles/cognitive-biases/motivated-reasoning.md": {
+   "active": 3
+  },
   "articles/cognitive-biases/overconfidence-effect.md": {
    "active": 3
   },
   "articles/cognitive-biases/planning-fallacy.md": {
+   "active": 3
+  },
+  "articles/cognitive-biases/social-psychology.md": {
    "active": 3
   },
   "articles/cognitive-biases/status-quo-bias.md": {
@@ -149,6 +164,9 @@
    "active": 3
   },
   "articles/debiasing-and-metacognition/actively-open-minded-thinking.md": {
+   "active": 3
+  },
+  "articles/debiasing-and-metacognition/broad-bracketing.md": {
    "active": 3
   },
   "articles/debiasing-and-metacognition/consider-the-opposite.md": {
@@ -175,6 +193,9 @@
   "articles/debiasing-and-metacognition/metacognition.md": {
    "active": 3
   },
+  "articles/debiasing-and-metacognition/need-for-cognition.md": {
+   "active": 3
+  },
   "articles/debiasing-and-metacognition/numeracy.md": {
    "active": 3
   },
@@ -182,6 +203,9 @@
    "active": 3
   },
   "articles/debiasing-and-metacognition/reversal-test.md": {
+   "active": 3
+  },
+  "articles/debiasing-and-metacognition/self-affirmation.md": {
    "active": 3
   },
   "articles/debiasing-and-metacognition/source-monitoring-framework.md": {
@@ -197,6 +221,12 @@
    "active": 3
   },
   "articles/decision-making/bright-line-rule.md": {
+   "active": 3
+  },
+  "articles/decision-making/choice-architecture.md": {
+   "active": 3
+  },
+  "articles/decision-making/decision-analysis.md": {
    "active": 3
   },
   "articles/decision-making/devils-advocacy.md": {
@@ -241,10 +271,16 @@
   "articles/evidence-and-information-literacy/elaboration-likelihood-model.md": {
    "active": 1
   },
+  "articles/evidence-and-information-literacy/evidence-based-medicine.md": {
+   "active": 3
+  },
   "articles/evidence-and-information-literacy/hierarchy-of-evidence.md": {
    "active": 3
   },
   "articles/evidence-and-information-literacy/information-disorder-report.md": {
+   "active": 3
+  },
+  "articles/evidence-and-information-literacy/information-literacy.md": {
    "active": 3
   },
   "articles/evidence-and-information-literacy/lateral-reading.md": {
@@ -265,16 +301,25 @@
   "articles/evidence-and-information-literacy/source-credibility.md": {
    "active": 3
   },
+  "articles/evidence-and-information-literacy/source-evaluation.md": {
+   "active": 3
+  },
   "articles/evidence-and-information-literacy/suppressed-evidence.md": {
    "active": 3
   },
   "articles/evidence-and-information-literacy/systematic-review.md": {
    "active": 3
   },
+  "articles/formal-fallacies/affirmative-conclusion-from-a-negative-premise.md": {
+   "active": 3
+  },
   "articles/formal-fallacies/affirming-a-disjunct.md": {
    "active": 3
   },
   "articles/formal-fallacies/affirming-the-consequent.md": {
+   "active": 3
+  },
+  "articles/formal-fallacies/denying-a-conjunct.md": {
    "active": 3
   },
   "articles/formal-fallacies/denying-the-antecedent.md": {
@@ -313,6 +358,12 @@
   "articles/formal-logic/antilogism.md": {
    "active": 3
   },
+  "articles/formal-logic/categorical-proposition.md": {
+   "active": 3
+  },
+  "articles/formal-logic/categorical-syllogism.md": {
+   "active": 3
+  },
   "articles/formal-logic/deductive-reasoning.md": {
    "active": 3
   },
@@ -340,6 +391,9 @@
   "articles/formal-logic/square-of-opposition.md": {
    "active": 3
   },
+  "articles/formal-logic/stoic-logic.md": {
+   "active": 3
+  },
   "articles/formal-logic/syllogism.md": {
    "active": 3
   },
@@ -350,6 +404,9 @@
    "active": 3
   },
   "articles/foundations/ambiguity.md": {
+   "active": 3
+  },
+  "articles/foundations/argument-evaluation.md": {
    "active": 3
   },
   "articles/foundations/argument.md": {
@@ -365,6 +422,9 @@
    "active": 3
   },
   "articles/foundations/defeasible-reasoning.md": {
+   "active": 3
+  },
+  "articles/foundations/enthymeme.md": {
    "active": 3
   },
   "articles/foundations/inductive-reasoning.md": {
@@ -415,6 +475,9 @@
   "articles/heuristics-and-dual-process/fast-and-frugal-heuristics.md": {
    "active": 3
   },
+  "articles/heuristics-and-dual-process/heuristic.md": {
+   "active": 3
+  },
   "articles/heuristics-and-dual-process/heuristics-and-biases-program.md": {
    "active": 3
   },
@@ -425,6 +488,9 @@
    "active": 3
   },
   "articles/heuristics-and-dual-process/satisficing.md": {
+   "active": 3
+  },
+  "articles/heuristics-and-dual-process/take-the-best.md": {
    "active": 3
   },
   "articles/history-and-thinkers/alfred-tarski.md": {
@@ -448,7 +514,16 @@
   "articles/history-and-thinkers/james-frederick-ferrier.md": {
    "active": 3
   },
+  "articles/history-and-thinkers/karl-popper.md": {
+   "active": 3
+  },
   "articles/history-and-thinkers/organon.md": {
+   "active": 3
+  },
+  "articles/history-and-thinkers/pope-sixtus-v.md": {
+   "active": 3
+  },
+  "articles/history-and-thinkers/port-royal-logic.md": {
    "active": 3
   },
   "articles/history-and-thinkers/posterior-analytics.md": {
@@ -493,7 +568,13 @@
   "articles/informal-fallacies/informal-fallacy.md": {
    "active": 3
   },
+  "articles/informal-fallacies/no-true-scotsman.md": {
+   "active": 3
+  },
   "articles/informal-fallacies/post-hoc-ergo-propter-hoc.md": {
+   "active": 3
+  },
+  "articles/informal-fallacies/red-herring.md": {
    "active": 3
   },
   "articles/informal-fallacies/slippery-slope.md": {
@@ -523,6 +604,9 @@
   "articles/philosophy-of-reasoning/justified-true-belief.md": {
    "active": 3
   },
+  "articles/philosophy-of-reasoning/liar-paradox.md": {
+   "active": 3
+  },
   "articles/philosophy-of-reasoning/logic.md": {
    "active": 3
   },
@@ -532,6 +616,9 @@
   "articles/philosophy-of-reasoning/philosophical-skepticism.md": {
    "active": 3
   },
+  "articles/philosophy-of-reasoning/philosophy-of-language.md": {
+   "active": 3
+  },
   "articles/philosophy-of-reasoning/problem-of-induction.md": {
    "active": 3
   },
@@ -539,6 +626,9 @@
    "active": 1
   },
   "articles/philosophy-of-reasoning/sorites-paradox.md": {
+   "active": 3
+  },
+  "articles/philosophy-of-reasoning/suspension-of-judgment.md": {
    "active": 3
   },
   "articles/philosophy-of-reasoning/vagueness.md": {
@@ -574,10 +664,16 @@
   "articles/probabilistic-reasoning/natural-frequencies.md": {
    "active": 3
   },
+  "articles/probabilistic-reasoning/probability-theory.md": {
+   "active": 3
+  },
   "articles/probabilistic-reasoning/prosecutors-fallacy.md": {
    "active": 3
   },
   "articles/probabilistic-reasoning/regression-to-the-mean.md": {
+   "active": 3
+  },
+  "articles/probabilistic-reasoning/risk-communication.md": {
    "active": 3
   },
   "articles/probabilistic-reasoning/simpsons-paradox.md": {
@@ -601,6 +697,9 @@
   "articles/scientific-reasoning/mills-methods.md": {
    "active": 3
   },
+  "articles/scientific-reasoning/null-hypothesis-significance-testing.md": {
+   "active": 3
+  },
   "articles/scientific-reasoning/occams-razor.md": {
    "active": 3
   },
@@ -620,6 +719,9 @@
    "active": 3
   },
   "articles/scientific-reasoning/scientific-method.md": {
+   "active": 3
+  },
+  "articles/scientific-reasoning/selection-bias.md": {
    "active": 3
   }
  }

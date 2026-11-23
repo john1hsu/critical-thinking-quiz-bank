@@ -1,0 +1,20 @@
+id: ct-000605
+area: scientific-reasoning
+kind: mechanism
+topic: Selection bias
+topic_type: Phenomenon
+true_statement: Hernán and colleagues proposed reserving "confounding" for bias from shared causes of exposure and outcome, and "selection bias" for bias from restricting to, or adjusting for, their shared effects.
+false_statement: Hernán and colleagues proposed reserving "selection bias" for bias from shared causes of exposure and outcome, and "confounding" for bias from restricting to, or adjusting for, their shared effects.
+explanation: In their causal-diagram account, upstream common causes produce confounding while conditioning on downstream common effects produces selection bias. The two structures call for different fixes, which is why the labels are worth keeping apart.
+source:
+  repo: john1hsu/critical-thinking-graph
+  path: articles/scientific-reasoning/selection-bias.md
+  commit: 0ef74bf92ec34b4dd91eab4516eb162379e82444
+  blob: 228d4c220d80cb93344189c4cd2bf3462c0925d3
+concepts:
+- ct:selection-bias
+- ct:confounding
+- ct:causal-diagrams
+difficulty: 3
+created: '2026-11-23'
+status: active

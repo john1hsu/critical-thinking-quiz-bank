@@ -1,0 +1,19 @@
+id: ct-000573
+area: foundations
+kind: scenario
+topic: Enthymeme
+topic_type: Concept
+true_statement: At a budget review a director says only, "Every project over budget gets audited, and the warehouse project is over budget," and moves on, leaving the room to draw the rest. That is a third-order enthymeme.
+false_statement: At a budget review a director says only, "Every project over budget gets audited, and the warehouse project is over budget," and moves on, leaving the room to draw the rest. That is a first-order enthymeme.
+explanation: Both premises are spoken and only the conclusion, that the warehouse project will be audited, is left unsaid, which makes it third-order. A first-order enthymeme drops the general major premise, which here is stated outright.
+source:
+  repo: john1hsu/critical-thinking-graph
+  path: articles/foundations/enthymeme.md
+  commit: 0ef74bf92ec34b4dd91eab4516eb162379e82444
+  blob: fb18f0b7f3704d0be33a70f129a67564b7373aea
+concepts:
+- ct:enthymeme
+- ct:categorical-syllogism
+difficulty: 2
+created: '2026-11-23'
+status: active

@@ -1,0 +1,19 @@
+id: ct-000615
+area: foundations
+kind: scenario
+topic: Argument evaluation
+topic_type: Concept
+true_statement: A director says the firm should switch to a payroll vendor because its founder is a celebrated marathon runner, which is true. Judged by acceptability, relevance and sufficiency, the reason fails first on relevance.
+false_statement: A director says the firm should switch to a payroll vendor because its founder is a celebrated marathon runner, which is true. Judged by acceptability, relevance and sufficiency, the reason fails first on acceptability.
+explanation: The premise is true, so a reasonable audience can accept it; the trouble is that it doesn't raise the likelihood that the software suits the firm. Acceptability asks whether a premise deserves belief, relevance whether it bears on the conclusion at all.
+source:
+  repo: john1hsu/critical-thinking-graph
+  path: articles/foundations/argument-evaluation.md
+  commit: 0ef74bf92ec34b4dd91eab4516eb162379e82444
+  blob: b0ae415af83daa74f9da94e5e8e032c0d0423f12
+concepts:
+- ct:argument-evaluation
+- ct:informal-logic
+difficulty: 1
+created: '2026-11-23'
+status: active

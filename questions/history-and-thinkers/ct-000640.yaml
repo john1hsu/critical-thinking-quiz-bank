@@ -1,0 +1,18 @@
+id: ct-000640
+area: history-and-thinkers
+kind: counter
+topic: Port-Royal Logic
+topic_type: Work
+true_statement: When planning office safety, don't fixate on a dramatic but very unlikely harm while ignoring a small one that is probable; the Port-Royal Logic advises weighing outcomes by how likely they are.
+false_statement: When planning office safety, fixate on the dramatic but very unlikely harm rather than a small one that is probable; the Port-Royal Logic advises guarding against the worst outcome whatever its likelihood.
+explanation: The book's closing chapter on judging future events warns against fearing great but improbable harms while neglecting likely small ones, an early statement of weighting outcomes by probability. Size alone is the wrong guide.
+source:
+  repo: john1hsu/critical-thinking-graph
+  path: articles/history-and-thinkers/port-royal-logic.md
+  commit: 0ef74bf92ec34b4dd91eab4516eb162379e82444
+  blob: 26091e5cb0d268b37801e78ff7b6df67a9422125
+concepts:
+- ct:port-royal-logic
+difficulty: 2
+created: '2026-11-23'
+status: active

@@ -1,0 +1,19 @@
+id: ct-000582
+area: probabilistic-reasoning
+kind: scenario
+topic: Risk communication
+topic_type: Field
+true_statement: An operations memo warns that a new courier "doubles the risk" of lost parcels, though losses rose only from 1 to 2 per 10,000. The headline gives a relative risk, which makes a small absolute change sound large.
+false_statement: An operations memo warns that a new courier "doubles the risk" of lost parcels, though losses rose only from 1 to 2 per 10,000. The headline gives an absolute risk, which makes a small relative change sound large.
+explanation: '"Doubles" compares the new rate with the old one, a relative risk; the absolute change is one extra lost parcel per 10,000. Pair any relative figure with the absolute numbers and a reference class so readers can judge the size.'
+source:
+  repo: john1hsu/critical-thinking-graph
+  path: articles/probabilistic-reasoning/risk-communication.md
+  commit: 0ef74bf92ec34b4dd91eab4516eb162379e82444
+  blob: e22081d1bd7600b60c46ca726197b72bc53b830d
+concepts:
+- ct:risk-communication
+- ct:framing-effect
+difficulty: 2
+created: '2026-11-23'
+status: active
