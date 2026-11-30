@@ -1,0 +1,19 @@
+id: ct-000652
+area: formal-fallacies
+kind: scenario
+topic: Illicit conversion
+topic_type: FormalFallacy
+true_statement: 'An auditor reasons: "Every member of the data team has admin rights, so anyone with admin rights must be on the data team." Swapping the terms of an "all" statement like this is illicit conversion.'
+false_statement: 'An auditor reasons: "Every member of the data team has admin rights, so anyone with admin rights must be on the data team." Swapping the terms of an "all" statement like this is affirming the consequent.'
+explanation: The move reverses the subject and predicate of a categorical A statement, which is illicit conversion. Affirming the consequent is the parallel error with an if-then conditional, not an "all" statement about classes.
+source:
+  repo: john1hsu/critical-thinking-graph
+  path: articles/formal-fallacies/illicit-conversion.md
+  commit: 056e93e6d162ee7db3ccc17ed134edd12d6513be
+  blob: af96f4f9290ba989c6b71a5a615130328370b21e
+concepts:
+- ct:illicit-conversion
+- ct:affirming-the-consequent
+difficulty: 2
+created: '2026-11-30'
+status: active

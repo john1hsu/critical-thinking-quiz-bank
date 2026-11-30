@@ -1,0 +1,20 @@
+id: ct-000699
+area: foundations
+kind: evidence
+topic: Explanation
+topic_type: Concept
+true_statement: Deriving a flagpole's height from the length of its shadow fits the deductive-nomological model yet explains nothing, which shows a sound derivation isn't automatically an explanation.
+false_statement: Deriving a flagpole's shadow from the pole's height fits the deductive-nomological model yet explains nothing, which shows a sound derivation isn't automatically an explanation.
+explanation: The pole's height does explain its shadow; the reverse derivation is just as valid but explains nothing. That asymmetry is a well-known counterexample to treating explanation as mere derivation from laws.
+source:
+  repo: john1hsu/critical-thinking-graph
+  path: articles/foundations/explanation.md
+  commit: 056e93e6d162ee7db3ccc17ed134edd12d6513be
+  blob: 176847fec3f267494ef5fdb404640bdfb912e382
+concepts:
+- ct:explanation
+- ct:deductive-nomological-model
+- ct:philosophy-of-science
+difficulty: 3
+created: '2026-11-30'
+status: active

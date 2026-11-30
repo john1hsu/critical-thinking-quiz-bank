@@ -1,0 +1,18 @@
+id: ct-000650
+area: cognitive-biases
+kind: counter
+topic: Biased assimilation
+topic_type: CognitiveBias
+true_statement: To guard against biased assimilation, agree what a good test of the question looks like and score each study's method with its result hidden, before you learn which way it came out.
+false_statement: To guard against biased assimilation, agree what a good test of the question looks like and score each study's method once you know its result, so your scrutiny can focus on the surprising one.
+explanation: Biased assimilation works by letting the result decide how hard you look at the method. Hiding or swapping the result removes that cue; aiming scrutiny at the surprising study is the bias itself.
+source:
+  repo: john1hsu/critical-thinking-graph
+  path: articles/cognitive-biases/biased-assimilation.md
+  commit: 056e93e6d162ee7db3ccc17ed134edd12d6513be
+  blob: 76d948a8c45863e6b970dd0274e84bc83b4a351b
+concepts:
+- ct:biased-assimilation
+difficulty: 2
+created: '2026-11-30'
+status: active

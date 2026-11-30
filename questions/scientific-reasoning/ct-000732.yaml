@@ -1,0 +1,19 @@
+id: ct-000732
+area: scientific-reasoning
+kind: evidence
+topic: Replication crisis
+topic_type: Phenomenon
+true_statement: Gilbert and colleagues blamed the 2015 replication failures on low-fidelity, underpowered replications, but later high-powered replications with expert-reviewed protocols did little to raise effect sizes.
+false_statement: Gilbert and colleagues blamed the 2015 replication failures on low-fidelity, underpowered replications, and later high-powered replications with expert-reviewed protocols restored most of the original effect sizes.
+explanation: If poor fidelity had caused the failures, more careful replications should have recovered the effects. They produced little or no increase, which weakens the defence.
+source:
+  repo: john1hsu/critical-thinking-graph
+  path: articles/scientific-reasoning/replication-crisis.md
+  commit: 056e93e6d162ee7db3ccc17ed134edd12d6513be
+  blob: 75d8a4e0f99b83941b04dfd3907e469be84454e8
+concepts:
+- ct:replication-crisis
+- ct:gilbert-2016-comment-on-reproducibility
+difficulty: 3
+created: '2026-11-30'
+status: active

@@ -1,0 +1,19 @@
+id: ct-000701
+area: heuristics-and-dual-process
+kind: counter
+topic: Mental model theory
+topic_type: Framework
+true_statement: To guard against illusory inferences from "only one of these is true" premises, write out the possibilities in which each statement would be false, not just those in which it is true.
+false_statement: To guard against illusory inferences from "only one of these is true" premises, write out only the possibilities in which each statement is true, since the cases where it is false add nothing.
+explanation: Mental model theory says people save working memory by representing only what is true in each possibility. Spelling out the false cases is the direct antidote, because that is where the overlooked counterexamples hide.
+source:
+  repo: john1hsu/critical-thinking-graph
+  path: articles/heuristics-and-dual-process/mental-model-theory.md
+  commit: 056e93e6d162ee7db3ccc17ed134edd12d6513be
+  blob: b9b6a5ba67d0960b24c38f0db29f12b3f5c5ac3b
+concepts:
+- ct:mental-model-theory
+- ct:method-of-counterexample
+difficulty: 2
+created: '2026-11-30'
+status: active

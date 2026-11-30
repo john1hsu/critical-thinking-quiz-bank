@@ -1,0 +1,19 @@
+id: ct-000726
+area: history-and-thinkers
+kind: mechanism
+topic: Jonathan St B. T. Evans
+topic_type: Person
+true_statement: In Evans's heuristic-analytic theory, preconscious heuristics first pick out which features of a problem seem relevant, and analytic reasoning then works only on that selection.
+false_statement: In Evans's heuristic-analytic theory, analytic reasoning first picks out which features of a problem seem relevant, and preconscious heuristics then work only on that selection.
+explanation: Because the heuristic stage comes first, biases arise when relevant information is screened out or irrelevant information let in before careful reasoning even starts. The swap reverses the order of the two stages.
+source:
+  repo: john1hsu/critical-thinking-graph
+  path: articles/history-and-thinkers/jonathan-st-b-t-evans.md
+  commit: 056e93e6d162ee7db3ccc17ed134edd12d6513be
+  blob: 46ed05e15c8a990a127f38d938ecfebfa187fe32
+concepts:
+- ct:jonathan-st-b-t-evans
+- ct:heuristic-analytic-theory
+difficulty: 2
+created: '2026-11-30'
+status: active

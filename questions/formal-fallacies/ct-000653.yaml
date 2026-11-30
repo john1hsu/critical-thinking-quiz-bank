@@ -1,0 +1,19 @@
+id: ct-000653
+area: formal-fallacies
+kind: counter
+topic: Illicit conversion
+topic_type: FormalFallacy
+true_statement: To refute "all certified suppliers passed the audit, so every supplier that passed is certified", name one uncertified supplier that passed, since it keeps the premise true and the conclusion false.
+false_statement: To refute "all certified suppliers passed the audit, so every supplier that passed is certified", name one certified supplier that failed, since it keeps the premise true and the conclusion false.
+explanation: A counterexample to an inference must make the premise true and the conclusion false. A certified supplier that failed would contradict the premise itself; an uncertified one that passed is the member of the predicate class outside the subject class.
+source:
+  repo: john1hsu/critical-thinking-graph
+  path: articles/formal-fallacies/illicit-conversion.md
+  commit: 056e93e6d162ee7db3ccc17ed134edd12d6513be
+  blob: af96f4f9290ba989c6b71a5a615130328370b21e
+concepts:
+- ct:illicit-conversion
+- ct:method-of-counterexample
+difficulty: 2
+created: '2026-11-30'
+status: active

@@ -1,0 +1,19 @@
+id: ct-000735
+area: cognitive-biases
+kind: evidence
+topic: Endowment effect
+topic_type: CognitiveBias
+true_statement: A 2014 meta-analysis found the gap between willingness to accept and willingness to pay is real, but smaller for ordinary private goods than for public and non-market goods.
+false_statement: A 2014 meta-analysis found the gap between willingness to accept and willingness to pay is real, but larger for ordinary private goods than for public and non-market goods.
+explanation: Tunçel and Hammitt found the disparity shrinks for familiar market goods, with market experience and with incentive-compatible methods. That is why the effect is best read as common but conditional, not a constant multiplier.
+source:
+  repo: john1hsu/critical-thinking-graph
+  path: articles/cognitive-biases/endowment-effect.md
+  commit: 056e93e6d162ee7db3ccc17ed134edd12d6513be
+  blob: 3c6973b8aa0c12c92c300a9b0a183e8c9c51b74c
+concepts:
+- ct:endowment-effect
+- ct:tuncel-hammitt-2014-wtp-wta-meta-analysis
+difficulty: 3
+created: '2026-11-30'
+status: active

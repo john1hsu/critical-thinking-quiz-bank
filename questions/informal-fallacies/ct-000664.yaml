@@ -1,0 +1,20 @@
+id: ct-000664
+area: informal-fallacies
+kind: scenario
+topic: Ad verecundiam
+topic_type: InformalFallacy
+true_statement: A department head tells her team a supplier's figures are accurate "because I'm your manager and I say so", and treats further questions as insubordination. Passing off rank as knowledge like this is ad verecundiam.
+false_statement: A department head tells her team a supplier's figures are accurate "because I'm your manager and I say so", and treats further questions as insubordination. Passing off rank as knowledge like this is ad hominem.
+explanation: She offers her administrative authority as if it settled a factual question, and uses deference to stop the questions, the core of ad verecundiam. An ad hominem would attack the person making an argument, which nobody here does.
+source:
+  repo: john1hsu/critical-thinking-graph
+  path: articles/informal-fallacies/ad-verecundiam.md
+  commit: 056e93e6d162ee7db3ccc17ed134edd12d6513be
+  blob: e6e856052f4708b749cb0c436da51819f65b54ca
+concepts:
+- ct:ad-verecundiam
+- ct:epistemic-and-deontic-authority
+- ct:ad-hominem
+difficulty: 2
+created: '2026-11-30'
+status: active

@@ -1,0 +1,20 @@
+id: ct-000693
+area: cognitive-biases
+kind: figure
+topic: Loss aversion
+topic_type: CognitiveBias
+true_statement: A 2024 meta-analysis pooling 607 estimates from 150 articles put the average loss-aversion coefficient at about 1.96, with a credible range of roughly 1.8 to 2.1.
+false_statement: A 2024 meta-analysis pooling 607 estimates from 150 articles put the average loss-aversion coefficient at about 1.2, with a credible range of roughly 1.1 to 1.3.
+explanation: Brown and colleagues found losses weighed about twice as much as equal gains on average, with study design shifting estimates little. That is an average across studies; whether losses loom larger in general is still contested.
+as_of: '2024'
+source:
+  repo: john1hsu/critical-thinking-graph
+  path: articles/cognitive-biases/loss-aversion.md
+  commit: 056e93e6d162ee7db3ccc17ed134edd12d6513be
+  blob: f63cd60fef2a3b3a66e061e059d361862266c7d6
+concepts:
+- ct:loss-aversion
+- ct:brown-2024-loss-aversion-meta-analysis
+difficulty: 3
+created: '2026-11-30'
+status: active

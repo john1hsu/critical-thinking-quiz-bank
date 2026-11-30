@@ -1,0 +1,19 @@
+id: ct-000698
+area: foundations
+kind: counter
+topic: Explanation
+topic_type: Concept
+true_statement: When judging an explanation, check that each cited factor is actually relevant, since an irrelevant factor that would be harmless in a valid argument spoils an explanation.
+false_statement: When judging an explanation, don't worry whether each cited factor is relevant, since an irrelevant factor spoils a valid argument but is harmless in an explanation.
+explanation: Adding an irrelevant premise leaves a valid argument valid, but citing a factor that played no part misstates why the thing happened. Salmon stressed this as a key way the two need different standards.
+source:
+  repo: john1hsu/critical-thinking-graph
+  path: articles/foundations/explanation.md
+  commit: 056e93e6d162ee7db3ccc17ed134edd12d6513be
+  blob: 176847fec3f267494ef5fdb404640bdfb912e382
+concepts:
+- ct:explanation
+- ct:argument-evaluation
+difficulty: 2
+created: '2026-11-30'
+status: active

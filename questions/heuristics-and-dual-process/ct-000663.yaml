@@ -1,0 +1,20 @@
+id: ct-000663
+area: heuristics-and-dual-process
+kind: evidence
+topic: Anchoring-and-adjustment heuristic
+topic_type: Heuristic
+true_statement: A 2024 replication of Epley and Gilovich's studies still found robust anchoring, but forewarning, cognitive load and need for cognition made no difference to it with either kind of anchor.
+false_statement: A 2024 replication of Epley and Gilovich's studies still found robust anchoring, and forewarning, cognitive load and need for cognition weakened it, but only with self-generated anchors.
+explanation: The adjustment account predicts those factors should matter for self-generated anchors, and the replication found they didn't. That is part of why the process explanation, unlike the anchoring effect itself, is now contested.
+source:
+  repo: john1hsu/critical-thinking-graph
+  path: articles/heuristics-and-dual-process/anchoring-and-adjustment-heuristic.md
+  commit: 056e93e6d162ee7db3ccc17ed134edd12d6513be
+  blob: 8853afed49dfef57f55e32e3520c9872c3ca57ab
+concepts:
+- ct:anchoring-and-adjustment-heuristic
+- ct:roseler-2024-epley-gilovich-replication
+- ct:epley-gilovich-2001-self-generated-anchor-studies
+difficulty: 3
+created: '2026-11-30'
+status: active

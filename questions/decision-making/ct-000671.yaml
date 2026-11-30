@@ -1,0 +1,18 @@
+id: ct-000671
+area: decision-making
+kind: counter
+topic: Delphi method
+topic_type: Method
+true_statement: Before the first round of a Delphi panel, state the rule for what will count as consensus, since thresholds in use range from 50% to 97% agreement and are often chosen arbitrarily.
+false_statement: Leave the rule for what will count as consensus in a Delphi panel until you see how far answers converge, since thresholds in use range from 50% to 97% agreement and are often chosen arbitrarily.
+explanation: With no standard threshold, picking one after seeing the results lets the organiser declare consensus wherever it suits. Fixing the stopping and consensus rules in advance keeps the result honest.
+source:
+  repo: john1hsu/critical-thinking-graph
+  path: articles/decision-making/delphi-method.md
+  commit: 056e93e6d162ee7db3ccc17ed134edd12d6513be
+  blob: 13e17db612199a162a3dde04bfbddd44808b34d1
+concepts:
+- ct:delphi-method
+difficulty: 2
+created: '2026-11-30'
+status: active

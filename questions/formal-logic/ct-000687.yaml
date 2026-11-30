@@ -1,0 +1,19 @@
+id: ct-000687
+area: formal-logic
+kind: mechanism
+topic: Exists-forall to forall-exists inference
+topic_type: ReasoningForm
+true_statement: In "some y is related to every x", the choice of y is made once for all x, while in "every x is related to some y" it may vary with x, which is why the first implies the second.
+false_statement: In "some y is related to every x", the choice of y may vary with x, while in "every x is related to some y" it is made once for all x, which is why the first implies the second.
+explanation: When the existential quantifier has wider scope, one choice must work for everything, so it also works for each thing. When it has narrower scope, the choice can depend on the case, and varying choices need not share a common value.
+source:
+  repo: john1hsu/critical-thinking-graph
+  path: articles/formal-logic/exists-forall-to-forall-exists-inference.md
+  commit: 056e93e6d162ee7db3ccc17ed134edd12d6513be
+  blob: 8b42ef16b2817226b97fd76f785a904dc6991668
+concepts:
+- ct:exists-forall-to-forall-exists-inference
+- ct:quantifier-scope
+difficulty: 3
+created: '2026-11-30'
+status: active

@@ -1,0 +1,19 @@
+id: ct-000686
+area: formal-logic
+kind: counter
+topic: Exists-forall to forall-exists inference
+topic_type: ReasoningForm
+true_statement: The step from "one senior engineer reviewed every pull request" to "every pull request had some reviewer" is valid, but check the review log first, since a valid form says nothing about whether the premise is true.
+false_statement: The step from "one senior engineer reviewed every pull request" to "every pull request had some reviewer" is valid, so there's no need to check the review log, since a valid form guarantees a true conclusion.
+explanation: Validity only promises that a true premise gives a true conclusion; soundness also needs the premise to be true. If no single engineer reviewed everything, the conclusion may still be false.
+source:
+  repo: john1hsu/critical-thinking-graph
+  path: articles/formal-logic/exists-forall-to-forall-exists-inference.md
+  commit: 056e93e6d162ee7db3ccc17ed134edd12d6513be
+  blob: 8b42ef16b2817226b97fd76f785a904dc6991668
+concepts:
+- ct:exists-forall-to-forall-exists-inference
+- ct:validity
+difficulty: 1
+created: '2026-11-30'
+status: active

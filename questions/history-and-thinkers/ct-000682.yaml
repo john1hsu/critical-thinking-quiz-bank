@@ -1,0 +1,20 @@
+id: ct-000682
+area: history-and-thinkers
+kind: counter
+topic: Gerd Gigerenzer
+topic_type: Person
+true_statement: When a report explains an error simply as "representativeness at work", ask whether that label predicts when the heuristic will operate, since Gigerenzer argued such heuristics were too vague to test.
+false_statement: When a report explains an error simply as "representativeness at work", accept the label once it fits the error after the fact, since Gigerenzer praised such heuristics as precise, testable process models.
+explanation: A label that can be fitted to any error after the event explains nothing in advance. Gigerenzer's 1996 critique called for precise process models that say when a shortcut will be used, which is the question to put.
+source:
+  repo: john1hsu/critical-thinking-graph
+  path: articles/history-and-thinkers/gerd-gigerenzer.md
+  commit: 056e93e6d162ee7db3ccc17ed134edd12d6513be
+  blob: 5af78b10dbc9d0e6950fa07410e3fd2c77049130
+concepts:
+- ct:gerd-gigerenzer
+- ct:representativeness-heuristic
+- ct:heuristics-and-biases-program
+difficulty: 3
+created: '2026-11-30'
+status: active

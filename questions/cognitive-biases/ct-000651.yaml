@@ -1,0 +1,19 @@
+id: ct-000651
+area: cognitive-biases
+kind: mechanism
+topic: Biased assimilation
+topic_type: CognitiveBias
+true_statement: Scrutinising a finding harder because it clashes with well-founded knowledge isn't itself the error; biased assimilation goes wrong when evidence read through a belief is then counted as fresh support for it.
+false_statement: Scrutinising a finding harder because it clashes with well-founded knowledge is itself the error; biased assimilation goes wrong as soon as surprising evidence gets more scrutiny than expected evidence.
+explanation: Lord and colleagues accepted that surprising claims deserve extra checking. The fault is the circular step that turns already-filtered evidence into new confirmation, making the belief almost impossible to falsify.
+source:
+  repo: john1hsu/critical-thinking-graph
+  path: articles/cognitive-biases/biased-assimilation.md
+  commit: 056e93e6d162ee7db3ccc17ed134edd12d6513be
+  blob: 76d948a8c45863e6b970dd0274e84bc83b4a351b
+concepts:
+- ct:biased-assimilation
+- ct:lord-ross-lepper-1979-capital-punishment-study
+difficulty: 3
+created: '2026-11-30'
+status: active

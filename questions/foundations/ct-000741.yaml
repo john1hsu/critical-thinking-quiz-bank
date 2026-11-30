@@ -1,0 +1,19 @@
+id: ct-000741
+area: foundations
+kind: definition
+topic: Logical consistency
+topic_type: Concept
+true_statement: Two false statements can still be consistent with each other, since consistency asks only whether they could all be true together, not whether they actually are.
+false_statement: Two false statements can never be consistent with each other, since consistency asks whether they actually are all true together, not merely whether they could be.
+explanation: Consistency is about statements fitting together; truth is about fitting the world. A consistent story can be entirely false, so passing a consistency check is necessary, not sufficient, for believing it.
+source:
+  repo: john1hsu/critical-thinking-graph
+  path: articles/foundations/logical-consistency.md
+  commit: 056e93e6d162ee7db3ccc17ed134edd12d6513be
+  blob: e12c412d0382464132beb664ef0619bc95329cf3
+concepts:
+- ct:logical-consistency
+- ct:truth
+difficulty: 1
+created: '2026-11-30'
+status: active

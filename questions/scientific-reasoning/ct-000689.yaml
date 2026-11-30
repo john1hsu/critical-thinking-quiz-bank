@@ -1,0 +1,18 @@
+id: ct-000689
+area: scientific-reasoning
+kind: counter
+topic: Publication bias
+topic_type: Phenomenon
+true_statement: When every study you can find on a workplace programme is small and positive, treat the absence of failures as a warning sign and look for registries or unpublished results.
+false_statement: When every study you can find on a workplace programme is small and positive, treat the absence of failures as strong evidence that the programme works and stop looking for unpublished results.
+explanation: Real research produces some null results, so a literature with none suggests they were filtered out. Sterling's near-total rate of significant findings in 1950s journals is the classic sign of this.
+source:
+  repo: john1hsu/critical-thinking-graph
+  path: articles/scientific-reasoning/publication-bias.md
+  commit: 056e93e6d162ee7db3ccc17ed134edd12d6513be
+  blob: 91569ca9173d53d688e58309049d5763ab9f27bd
+concepts:
+- ct:publication-bias
+difficulty: 2
+created: '2026-11-30'
+status: active

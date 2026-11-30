@@ -1,0 +1,19 @@
+id: ct-000716
+area: evidence-and-information-literacy
+kind: counter
+topic: Media literacy
+topic_type: Concept
+true_statement: Spotting that a glossy industry report is vendor marketing doesn't show its claim is false; it means the claim's evidence needs checking elsewhere, which is scepticism rather than cynicism.
+false_statement: Spotting that a glossy industry report is vendor marketing shows its claim is false and can be dismissed, which is the healthy scepticism media literacy aims for.
+explanation: Knowing who made a message and why changes how much you trust it unchecked, not whether it is true. Dismissing it outright tips scepticism into cynicism, which media-literacy principles warn against.
+source:
+  repo: john1hsu/critical-thinking-graph
+  path: articles/evidence-and-information-literacy/media-literacy.md
+  commit: 056e93e6d162ee7db3ccc17ed134edd12d6513be
+  blob: 80a0ec93b06c98c57f8de663b5769a8a945c155d
+concepts:
+- ct:media-literacy
+- ct:source-evaluation
+difficulty: 2
+created: '2026-11-30'
+status: active

@@ -1,0 +1,18 @@
+id: ct-000647
+area: scientific-reasoning
+kind: counter
+topic: Preregistration
+topic_type: Technique
+true_statement: When preregistering an analysis of a dataset you have already explored, state what you have seen and set aside a holdout sample, which can still give a clean confirmatory test.
+false_statement: When preregistering an analysis of a dataset you have already explored, state what you have seen and rerun your chosen analysis on the full dataset, which can still give a clean confirmatory test.
+explanation: Data you have already looked at can't test an idea it suggested; only data not yet seen can. A holdout kept aside gives that fresh test, while rerunning on the full, already-seen dataset just repeats the postdiction.
+source:
+  repo: john1hsu/critical-thinking-graph
+  path: articles/scientific-reasoning/preregistration.md
+  commit: 056e93e6d162ee7db3ccc17ed134edd12d6513be
+  blob: 3e794b4f0df2379002b1078972ce09234eefd12c
+concepts:
+- ct:preregistration
+difficulty: 3
+created: '2026-11-30'
+status: active

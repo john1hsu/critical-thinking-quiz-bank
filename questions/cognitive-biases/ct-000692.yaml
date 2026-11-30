@@ -1,0 +1,19 @@
+id: ct-000692
+area: cognitive-biases
+kind: counter
+topic: Loss aversion
+topic_type: CognitiveBias
+true_statement: When a business case assumes customers weigh losses exactly twice as much as gains, test the asymmetry locally, since its strength varies with the person, the stakes and the attribute.
+false_statement: When a business case assumes customers weigh losses exactly twice as much as gains, accept it as given, since research has fixed the ratio at two for all people, stakes and attributes.
+explanation: A gain-loss asymmetry is common on average, but studies find it weaker where people know an attribute well, and its generality is disputed. A fixed "losses count twice" rule overstates what the evidence supports.
+source:
+  repo: john1hsu/critical-thinking-graph
+  path: articles/cognitive-biases/loss-aversion.md
+  commit: 056e93e6d162ee7db3ccc17ed134edd12d6513be
+  blob: f63cd60fef2a3b3a66e061e059d361862266c7d6
+concepts:
+- ct:loss-aversion
+- ct:mrkva-2020-moderating-loss-aversion
+difficulty: 3
+created: '2026-11-30'
+status: active

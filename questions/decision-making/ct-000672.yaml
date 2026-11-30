@@ -1,0 +1,20 @@
+id: ct-000672
+area: decision-making
+kind: figure
+topic: Delphi method
+topic_type: Method
+true_statement: In Rowe and Wright's 2001 review of controlled studies, Delphi beat interacting committees in 5 comparisons, lost 1 and tied 2.
+false_statement: In Rowe and Wright's 2001 review of controlled studies, Delphi lost to interacting committees in 5 comparisons, won 1 and tied 2.
+explanation: The review found Delphi usually, though not always, more accurate than face-to-face committees. Many studies used students and almanac questions, so the edge may not carry over to real expert panels.
+as_of: '2001'
+source:
+  repo: john1hsu/critical-thinking-graph
+  path: articles/decision-making/delphi-method.md
+  commit: 056e93e6d162ee7db3ccc17ed134edd12d6513be
+  blob: 13e17db612199a162a3dde04bfbddd44808b34d1
+concepts:
+- ct:delphi-method
+- ct:group-decision-making
+difficulty: 3
+created: '2026-11-30'
+status: active

@@ -1,0 +1,19 @@
+id: ct-000705
+area: informal-fallacies
+kind: origin
+topic: Gish gallop
+topic_type: InformalFallacy
+true_statement: Eugenie Scott named the Gish gallop after creationist debater Duane Gish, though the tactic of overwhelming an opponent with claims did not originate with him.
+false_statement: Eugenie Scott named the Gish gallop after creationist debater Duane Gish, because he invented the tactic of overwhelming an opponent with claims in his evolution debates.
+explanation: Scott, of the National Center for Science Education, gave the tactic a memorable name from Gish's staged debates. The technique is older; he only lent it the label.
+source:
+  repo: john1hsu/critical-thinking-graph
+  path: articles/informal-fallacies/gish-gallop.md
+  commit: 056e93e6d162ee7db3ccc17ed134edd12d6513be
+  blob: 47f68d8358bac5c860b839332443d66190c33d84
+concepts:
+- ct:gish-gallop
+- ct:eugenie-scott
+difficulty: 1
+created: '2026-11-30'
+status: active

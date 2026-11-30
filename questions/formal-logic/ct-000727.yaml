@@ -1,0 +1,20 @@
+id: ct-000727
+area: formal-logic
+kind: scenario
+topic: Propositional logic
+topic_type: Field
+true_statement: '"If the budget is approved and the vendor signs, the project starts in March. It won''t start in March. So the budget wasn''t approved." This is invalid: what follows is only that the budget wasn''t approved or the vendor didn''t sign.'
+false_statement: '"If the budget is approved and the vendor signs, the project starts in March. It won''t start in March. So the budget wasn''t approved." This is valid: the conclusion follows by modus tollens.'
+explanation: Modus tollens denies the whole antecedent, "approved and signed", which by De Morgan's law gives "not approved or not signed". The row where the budget was approved but the vendor didn't sign makes the premises true and the conclusion false.
+source:
+  repo: john1hsu/critical-thinking-graph
+  path: articles/formal-logic/propositional-logic.md
+  commit: 056e93e6d162ee7db3ccc17ed134edd12d6513be
+  blob: 534069b2a1eb560877dff013b64df1bdb5173915
+concepts:
+- ct:propositional-logic
+- ct:modus-tollens
+- ct:validity
+difficulty: 2
+created: '2026-11-30'
+status: active

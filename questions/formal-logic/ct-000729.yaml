@@ -1,0 +1,20 @@
+id: ct-000729
+area: formal-logic
+kind: mechanism
+topic: Propositional logic
+topic_type: Field
+true_statement: Classical propositional logic is decidable, since a truth table always settles validity in finitely many steps, but the table doubles in size with every new sentence letter.
+false_statement: Classical propositional logic is decidable, since a truth table always settles validity in finitely many steps, and the table grows by just one row with every new sentence letter.
+explanation: Each new letter can be true or false in every existing row, so n letters need 2 to the power n rows. Decidable therefore doesn't mean cheap, which is why satisfiability is a central hard problem in computing.
+source:
+  repo: john1hsu/critical-thinking-graph
+  path: articles/formal-logic/propositional-logic.md
+  commit: 056e93e6d162ee7db3ccc17ed134edd12d6513be
+  blob: 534069b2a1eb560877dff013b64df1bdb5173915
+concepts:
+- ct:propositional-logic
+- ct:truth-table
+- ct:computer-science
+difficulty: 2
+created: '2026-11-30'
+status: active

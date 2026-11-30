@@ -1,0 +1,19 @@
+id: ct-000675
+area: evidence-and-information-literacy
+kind: evidence
+topic: Evaluating expert testimony
+topic_type: Technique
+true_statement: Neil Levy argues that criteria for picking between experts can extend trust from sources a novice already trusts, but cannot ground that trust from scratch.
+false_statement: Neil Levy argues that criteria for picking between experts can ground a novice's trust from scratch, but cannot extend it from sources the novice already trusts.
+explanation: Levy's critique is that each criterion, from credentials to track records, needs prior trusted judgments to work. He concludes a better information environment may do more than individual vetting.
+source:
+  repo: john1hsu/critical-thinking-graph
+  path: articles/evidence-and-information-literacy/evaluating-expert-testimony.md
+  commit: 056e93e6d162ee7db3ccc17ed134edd12d6513be
+  blob: 9773d66a28676e842bf6a9455b77d7bab2364d5d
+concepts:
+- ct:evaluating-expert-testimony
+- ct:levy-2024-no-trespassing
+difficulty: 3
+created: '2026-11-30'
+status: active

@@ -1,0 +1,20 @@
+id: ct-000684
+area: history-and-thinkers
+kind: evidence
+topic: Gerd Gigerenzer
+topic_type: Person
+true_statement: Gigerenzer and Goldstein presented Take The Best's accuracy in simulations as an existence proof that successful reasoning need not satisfy classical norms, not as proof that people reason that way.
+false_statement: Gigerenzer and Goldstein presented Take The Best's accuracy in simulations as proof that people actually reason that way, rather than as an existence proof that good reasoning can break classical norms.
+explanation: A simulation shows what a simple rule can achieve, not what minds do; whether people follow it is a separate empirical question, later disputed by critics of the recognition heuristic.
+source:
+  repo: john1hsu/critical-thinking-graph
+  path: articles/history-and-thinkers/gerd-gigerenzer.md
+  commit: 056e93e6d162ee7db3ccc17ed134edd12d6513be
+  blob: 5af78b10dbc9d0e6950fa07410e3fd2c77049130
+concepts:
+- ct:gerd-gigerenzer
+- ct:fast-and-frugal-heuristics
+- ct:bounded-rationality
+difficulty: 3
+created: '2026-11-30'
+status: active

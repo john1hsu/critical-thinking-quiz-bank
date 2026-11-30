@@ -1,0 +1,20 @@
+id: ct-000725
+area: history-and-thinkers
+kind: definition
+topic: Jonathan St B. T. Evans
+topic_type: Person
+true_statement: Evans and Stanovich narrowed the defining feature of Type 1 processes to autonomy and of Type 2 processes to cognitive decoupling, treating traits such as speed as mere correlates.
+false_statement: Evans and Stanovich narrowed the defining feature of Type 1 processes to speed and of Type 2 processes to conscious awareness, treating autonomy and decoupling as mere correlates.
+explanation: Their 2013 account dropped the long attribute lists of System 1 and System 2 stories. Speed often goes with Type 1, but it isn't what defines it, which leaves room for fast processes that are not biased.
+source:
+  repo: john1hsu/critical-thinking-graph
+  path: articles/history-and-thinkers/jonathan-st-b-t-evans.md
+  commit: 056e93e6d162ee7db3ccc17ed134edd12d6513be
+  blob: 46ed05e15c8a990a127f38d938ecfebfa187fe32
+concepts:
+- ct:jonathan-st-b-t-evans
+- ct:keith-stanovich
+- ct:dual-process-theory
+difficulty: 3
+created: '2026-11-30'
+status: active

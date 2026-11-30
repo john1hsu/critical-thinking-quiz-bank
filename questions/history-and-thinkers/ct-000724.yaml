@@ -1,0 +1,21 @@
+id: ct-000724
+area: history-and-thinkers
+kind: counter
+topic: Jonathan St B. T. Evans
+topic_type: Person
+true_statement: 'When someone explains a quick choice with logical-sounding reasons, don''t assume those reasons drove it: in Evans and Wason''s studies, people picked cards matching the rule''s terms, then offered other reasons.'
+false_statement: 'When someone explains a quick choice with logical-sounding reasons, assume those reasons drove it: in Evans and Wason''s studies, people''s stated reasons matched how they had actually picked the cards.'
+explanation: In the matching-bias work, choices tracked the words named in the rule while people showed no awareness of this. That gap between cause and stated reason is what seeded the dual-process account.
+source:
+  repo: john1hsu/critical-thinking-graph
+  path: articles/history-and-thinkers/jonathan-st-b-t-evans.md
+  commit: 056e93e6d162ee7db3ccc17ed134edd12d6513be
+  blob: 46ed05e15c8a990a127f38d938ecfebfa187fe32
+concepts:
+- ct:jonathan-st-b-t-evans
+- ct:matching-bias
+- ct:wason-selection-task
+- ct:peter-wason
+difficulty: 2
+created: '2026-11-30'
+status: active

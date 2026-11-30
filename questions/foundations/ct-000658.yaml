@@ -1,0 +1,18 @@
+id: ct-000658
+area: foundations
+kind: scenario
+topic: Definition
+topic_type: Concept
+true_statement: A draft HR policy defines a "remote worker" as anyone who has ever worked from home, which sweeps in nearly every office-based employee. By the usual rules, that definition is too broad.
+false_statement: A draft HR policy defines a "remote worker" as anyone who has ever worked from home, which sweeps in nearly every office-based employee. By the usual rules, that definition is too narrow.
+explanation: A good definition should match the term's extension. This one includes many people the term isn't meant to cover, which makes it too broad; a too-narrow definition would wrongly leave out real cases.
+source:
+  repo: john1hsu/critical-thinking-graph
+  path: articles/foundations/definition.md
+  commit: 056e93e6d162ee7db3ccc17ed134edd12d6513be
+  blob: 1b455b40dd783d928415f29faef157af02e2e0e5
+concepts:
+- ct:definition
+difficulty: 1
+created: '2026-11-30'
+status: active

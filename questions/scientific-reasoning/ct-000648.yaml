@@ -1,0 +1,18 @@
+id: ct-000648
+area: scientific-reasoning
+kind: definition
+topic: Preregistration
+topic_type: Technique
+true_statement: Preregistration doesn't rank prediction above postdiction; it keeps the two labelled, so findings built from data already in hand aren't passed off as tests.
+false_statement: Preregistration ranks prediction above postdiction, so findings built from data already in hand are treated as worthless and left out of the write-up.
+explanation: Both kinds of research are valuable; the harm comes from mixing them up, which makes results look more certain than they are. A good write-up reports exploratory findings too, clearly marked as exploratory.
+source:
+  repo: john1hsu/critical-thinking-graph
+  path: articles/scientific-reasoning/preregistration.md
+  commit: 056e93e6d162ee7db3ccc17ed134edd12d6513be
+  blob: 3e794b4f0df2379002b1078972ce09234eefd12c
+concepts:
+- ct:preregistration
+difficulty: 1
+created: '2026-11-30'
+status: active

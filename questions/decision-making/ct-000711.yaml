@@ -1,0 +1,20 @@
+id: ct-000711
+area: decision-making
+kind: evidence
+topic: Risk aversion
+topic_type: Concept
+true_statement: Rabin and Thaler argued that modest risk aversion over small stakes can't come from concave utility of total wealth, since enough curvature to produce it would imply absurd caution over large stakes.
+false_statement: Rabin and Thaler argued that modest risk aversion over small stakes can't come from concave utility of total wealth, since enough curvature to produce it would imply near risk-neutrality over large stakes.
+explanation: Their calibration critique says the curvature needed for small-stakes caution would make large-stakes choices wildly over-cautious. They proposed loss aversion and mental accounting as the better explanation.
+source:
+  repo: john1hsu/critical-thinking-graph
+  path: articles/decision-making/risk-aversion.md
+  commit: 056e93e6d162ee7db3ccc17ed134edd12d6513be
+  blob: 4c757581003ff9ef4f16a07ab904e0c0042f4843
+concepts:
+- ct:risk-aversion
+- ct:loss-aversion
+- ct:richard-thaler
+difficulty: 3
+created: '2026-11-30'
+status: active

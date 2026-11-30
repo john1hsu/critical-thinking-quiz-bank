@@ -1,0 +1,19 @@
+id: ct-000695
+area: formal-fallacies
+kind: counter
+topic: Illicit contraposition
+topic_type: FormalFallacy
+true_statement: To test "no contractors are on the payroll, so everyone off the payroll is a contractor", look for someone who is neither, such as an agency temp, since the premise says nothing about that group.
+false_statement: To test "no contractors are on the payroll, so everyone off the payroll is a contractor", look for a contractor who is on the payroll, since the premise says nothing about that group.
+explanation: An E statement only says two classes don't overlap; it is silent about things outside both, and the contrapositive makes a claim about exactly them. A contractor on the payroll would contradict the premise rather than expose the gap.
+source:
+  repo: john1hsu/critical-thinking-graph
+  path: articles/formal-fallacies/illicit-contraposition.md
+  commit: 056e93e6d162ee7db3ccc17ed134edd12d6513be
+  blob: ba0773983d4abd5ca548b9216656052d3848839d
+concepts:
+- ct:illicit-contraposition
+- ct:method-of-counterexample
+difficulty: 2
+created: '2026-11-30'
+status: active

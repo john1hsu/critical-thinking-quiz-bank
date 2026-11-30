@@ -1,0 +1,19 @@
+id: ct-000649
+area: cognitive-biases
+kind: scenario
+topic: Biased assimilation
+topic_type: CognitiveBias
+true_statement: Two department heads split on a four-day week read the same two trials, one favourable and one not. Each finds flaws only in the trial against them and leaves more convinced, though the evidence overall is a draw. That is biased assimilation.
+false_statement: Two department heads split on a four-day week read the same two trials, one favourable and one not. Each finds flaws only in the trial against them and leaves more convinced, though the evidence overall is a draw. That is belief perseverance.
+explanation: The tell-tale is the lopsided grading of comparable evidence, so a mixed set seems to favour both sides. Belief perseverance is clinging to a belief after its evidence has been discredited, which isn't what happens here.
+source:
+  repo: john1hsu/critical-thinking-graph
+  path: articles/cognitive-biases/biased-assimilation.md
+  commit: 056e93e6d162ee7db3ccc17ed134edd12d6513be
+  blob: 76d948a8c45863e6b970dd0274e84bc83b4a351b
+concepts:
+- ct:biased-assimilation
+- ct:belief-perseverance
+difficulty: 2
+created: '2026-11-30'
+status: active

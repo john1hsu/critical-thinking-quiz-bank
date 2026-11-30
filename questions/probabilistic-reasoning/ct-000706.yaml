@@ -1,0 +1,19 @@
+id: ct-000706
+area: probabilistic-reasoning
+kind: scenario
+topic: Hot-hand fallacy
+topic_type: ProbabilisticFallacy
+true_statement: An account executive who usually wins about half her pitches wins four in a row, so her manager hands her the hardest prospect, calling her "on fire", without checking how often such runs occur by chance. That fits the hot-hand fallacy.
+false_statement: An account executive who usually wins about half her pitches wins four in a row, so her manager hands her the hardest prospect, calling her "on fire", without checking how often such runs occur by chance. That fits the gambler's fallacy.
+explanation: The manager expects the run to continue, reading a short streak as a rise in skill. The gambler's fallacy is the mirror image, expecting a run to reverse; and four wins is unremarkable for someone with a 50% rate.
+source:
+  repo: john1hsu/critical-thinking-graph
+  path: articles/probabilistic-reasoning/hot-hand-fallacy.md
+  commit: 056e93e6d162ee7db3ccc17ed134edd12d6513be
+  blob: c5f1c09bd9b0408f1e928400f36179e90420631f
+concepts:
+- ct:hot-hand-fallacy
+- ct:gamblers-fallacy
+difficulty: 2
+created: '2026-11-30'
+status: active

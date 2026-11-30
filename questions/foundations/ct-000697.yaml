@@ -1,0 +1,19 @@
+id: ct-000697
+area: foundations
+kind: scenario
+topic: Explanation
+topic_type: Concept
+true_statement: 'A planner says: "The supplier''s factory shuts for a holiday next week, and shutdowns always hold up our orders, so we should expect late deliveries." Since the late deliveries are still in doubt, the passage is an argument.'
+false_statement: 'A planner says: "The supplier''s factory shuts for a holiday next week, and shutdowns always hold up our orders, so we should expect late deliveries." Since the late deliveries are still in doubt, the passage is an explanation.'
+explanation: The test is whether the main claim is already accepted. Here the delays are a prediction the other statements are meant to support, which makes it an argument; an explanation would start from delays everyone already knows about.
+source:
+  repo: john1hsu/critical-thinking-graph
+  path: articles/foundations/explanation.md
+  commit: 056e93e6d162ee7db3ccc17ed134edd12d6513be
+  blob: 176847fec3f267494ef5fdb404640bdfb912e382
+concepts:
+- ct:explanation
+- ct:argument
+difficulty: 1
+created: '2026-11-30'
+status: active

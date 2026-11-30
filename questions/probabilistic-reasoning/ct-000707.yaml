@@ -1,0 +1,20 @@
+id: ct-000707
+area: probabilistic-reasoning
+kind: counter
+topic: Hot-hand fallacy
+topic_type: ProbabilisticFallacy
+true_statement: If you measure how often successes follow a streak within short sequences, correct for streak selection bias, because under pure chance that rate comes out biased downward.
+false_statement: If you measure how often successes follow a streak within short sequences, correct for streak selection bias, because under pure chance that rate comes out biased upward.
+explanation: Miller and Sanjurjo showed that in a finite fair sequence, the share of heads after a head is expected to fall below one half. Ignoring that downward bias hides a real hot hand, which is how the 1985 study's conclusion came to be reversed.
+source:
+  repo: john1hsu/critical-thinking-graph
+  path: articles/probabilistic-reasoning/hot-hand-fallacy.md
+  commit: 056e93e6d162ee7db3ccc17ed134edd12d6513be
+  blob: c5f1c09bd9b0408f1e928400f36179e90420631f
+concepts:
+- ct:hot-hand-fallacy
+- ct:miller-sanjurjo-2018-streak-selection-bias-study
+- ct:selection-bias
+difficulty: 3
+created: '2026-11-30'
+status: active

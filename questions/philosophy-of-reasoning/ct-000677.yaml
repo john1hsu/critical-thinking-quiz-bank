@@ -1,0 +1,19 @@
+id: ct-000677
+area: philosophy-of-reasoning
+kind: counter
+topic: Paul–Elder critical thinking framework
+topic_type: Framework
+true_statement: When reviewing a plan with the Paul–Elder elements, put the intellectual standards to each element too, since listing the elements without assessing them defeats the framework's purpose.
+false_statement: When reviewing a plan with the Paul–Elder elements, list the elements and skip the standards, since identifying purpose, assumptions and the rest is itself the assessment the framework asks for.
+explanation: The elements only say what parts a piece of reasoning has; the standards, such as accuracy and fairness, are what judge them. Elder names skipping the standards as a frequent pitfall.
+source:
+  repo: john1hsu/critical-thinking-graph
+  path: articles/philosophy-of-reasoning/paul-elder-critical-thinking-framework.md
+  commit: 056e93e6d162ee7db3ccc17ed134edd12d6513be
+  blob: e53ca9e519750aea3d340c256e34eae3794631e9
+concepts:
+- ct:paul-elder-critical-thinking-framework
+- ct:linda-elder
+difficulty: 2
+created: '2026-11-30'
+status: active

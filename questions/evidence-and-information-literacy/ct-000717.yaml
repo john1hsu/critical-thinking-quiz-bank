@@ -1,0 +1,21 @@
+id: ct-000717
+area: evidence-and-information-literacy
+kind: figure
+topic: Media literacy
+topic_type: Concept
+true_statement: A 2024 meta-analysis found media literacy interventions cut sharing of misinformation strongly (d = 1.04) but reduced belief in false content only modestly (d = 0.27).
+false_statement: A 2024 meta-analysis found media literacy interventions reduced belief in false content strongly (d = 1.04) but cut sharing of misinformation only modestly (d = 0.27).
+explanation: Across 49 experiments, Huang and colleagues found the biggest gains in sharing and in telling true from false, and the smallest in belief in false items. Effects also varied with dose and audience.
+as_of: '2024'
+source:
+  repo: john1hsu/critical-thinking-graph
+  path: articles/evidence-and-information-literacy/media-literacy.md
+  commit: 056e93e6d162ee7db3ccc17ed134edd12d6513be
+  blob: 80a0ec93b06c98c57f8de663b5769a8a945c155d
+concepts:
+- ct:media-literacy
+- ct:huang-2024-media-literacy-misinformation-meta-analysis
+- ct:misinformation-and-disinformation
+difficulty: 3
+created: '2026-11-30'
+status: active

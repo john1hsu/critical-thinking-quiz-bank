@@ -1,0 +1,19 @@
+id: ct-000688
+area: scientific-reasoning
+kind: scenario
+topic: Publication bias
+topic_type: Phenomenon
+true_statement: Twenty firms trial a new rota app; the one that saw a chance lift gives a conference talk, and the rest shelve their flat results. A manager who reads only the talks and concludes the app works has been misled by publication bias.
+false_statement: Twenty firms trial a new rota app; the one that saw a chance lift gives a conference talk, and the rest shelve their flat results. A manager who reads only the talks and concludes the app works has been misled by suppressed evidence.
+explanation: No single presenter hid anything; the distortion comes from which results got shared at all, a filter on whole studies. Suppressed evidence is one arguer leaving out unfavourable facts they know about.
+source:
+  repo: john1hsu/critical-thinking-graph
+  path: articles/scientific-reasoning/publication-bias.md
+  commit: 056e93e6d162ee7db3ccc17ed134edd12d6513be
+  blob: 91569ca9173d53d688e58309049d5763ab9f27bd
+concepts:
+- ct:publication-bias
+- ct:suppressed-evidence
+difficulty: 2
+created: '2026-11-30'
+status: active

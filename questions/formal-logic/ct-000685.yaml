@@ -1,0 +1,19 @@
+id: ct-000685
+area: formal-logic
+kind: scenario
+topic: Exists-forall to forall-exists inference
+topic_type: ReasoningForm
+true_statement: A facilities manager notes that one cleaning firm services every office in the region, and concludes that every office in the region is serviced by some cleaning firm or other. Her inference is valid.
+false_statement: A facilities manager notes that one cleaning firm services every office in the region, and concludes that every office in the region is serviced by some cleaning firm or other. Her inference commits the quantifier shift fallacy.
+explanation: 'She moves from one firm serving all offices to each office having a firm, the safe direction: the single firm is a witness for every office. The fallacy runs the other way, from each office having a firm to one firm serving all.'
+source:
+  repo: john1hsu/critical-thinking-graph
+  path: articles/formal-logic/exists-forall-to-forall-exists-inference.md
+  commit: 056e93e6d162ee7db3ccc17ed134edd12d6513be
+  blob: 8b42ef16b2817226b97fd76f785a904dc6991668
+concepts:
+- ct:exists-forall-to-forall-exists-inference
+- ct:quantifier-shift-fallacy
+difficulty: 2
+created: '2026-11-30'
+status: active

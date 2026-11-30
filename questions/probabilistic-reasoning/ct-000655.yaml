@@ -1,0 +1,20 @@
+id: ct-000655
+area: probabilistic-reasoning
+kind: scenario
+topic: Statistical reasoning
+topic_type: ReasoningMode
+true_statement: A project office gave each of ten projects an 80% chance of finishing on time, and eight did. A director calls the forecasts poor because two ran late. That reflects the outcome approach, reading each probability as a single-case prediction.
+false_statement: A project office gave each of ten projects an 80% chance of finishing on time, and eight did. A director calls the forecasts poor because two ran late. That reflects the law of small numbers, expecting a small sample to mirror the population.
+explanation: Eight of ten is exactly what well-calibrated 80% forecasts predict; the director treats each 80% as a call that the project will be on time. The law of small numbers is about over-trusting small samples, not about judging forecasts one outcome at a time.
+source:
+  repo: john1hsu/critical-thinking-graph
+  path: articles/probabilistic-reasoning/statistical-reasoning.md
+  commit: 056e93e6d162ee7db3ccc17ed134edd12d6513be
+  blob: e83bf8ab551378221026b90397e0850f95814295
+concepts:
+- ct:statistical-reasoning
+- ct:outcome-approach
+- ct:law-of-small-numbers
+difficulty: 2
+created: '2026-11-30'
+status: active

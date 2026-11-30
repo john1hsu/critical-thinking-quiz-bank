@@ -1,0 +1,19 @@
+id: ct-000733
+area: cognitive-biases
+kind: scenario
+topic: Endowment effect
+topic_type: CognitiveBias
+true_statement: Asked to transfer a spare test server to another team, its owners name a price far above what they would pay for the identical server if the other team held it. That gap fits the endowment effect.
+false_statement: Asked to transfer a spare test server to another team, its owners name a price far above what they would pay for the identical server if the other team held it. That gap fits the sunk cost fallacy.
+explanation: Nothing about the server differs between the two questions; only who owns it does, the signature gap between willingness to accept and willingness to pay. The sunk cost fallacy is letting past spending drive whether to keep investing.
+source:
+  repo: john1hsu/critical-thinking-graph
+  path: articles/cognitive-biases/endowment-effect.md
+  commit: 056e93e6d162ee7db3ccc17ed134edd12d6513be
+  blob: 3c6973b8aa0c12c92c300a9b0a183e8c9c51b74c
+concepts:
+- ct:endowment-effect
+- ct:sunk-cost-fallacy
+difficulty: 2
+created: '2026-11-30'
+status: active

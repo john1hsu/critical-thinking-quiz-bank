@@ -1,0 +1,18 @@
+id: ct-000730
+area: scientific-reasoning
+kind: scenario
+topic: Replication crisis
+topic_type: Phenomenon
+true_statement: An auditor reruns a vendor's own analysis on the vendor's own dataset and gets the same results. In the terms used in the replication-crisis literature, that checks reproducibility, not replication.
+false_statement: An auditor reruns a vendor's own analysis on the vendor's own dataset and gets the same results. In the terms used in the replication-crisis literature, that checks replication, not reproducibility.
+explanation: Replication means testing the claim again with fresh data; rerunning the same analysis on the same data only shows the result was computed correctly. A finding can pass that check and still fail to reappear in new data.
+source:
+  repo: john1hsu/critical-thinking-graph
+  path: articles/scientific-reasoning/replication-crisis.md
+  commit: 056e93e6d162ee7db3ccc17ed134edd12d6513be
+  blob: 75d8a4e0f99b83941b04dfd3907e469be84454e8
+concepts:
+- ct:replication-crisis
+difficulty: 2
+created: '2026-11-30'
+status: active

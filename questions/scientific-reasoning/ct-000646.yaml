@@ -1,0 +1,19 @@
+id: ct-000646
+area: scientific-reasoning
+kind: scenario
+topic: Preregistration
+topic_type: Technique
+true_statement: Before a pricing-page test, an analyst records sign-ups as the primary metric in a dated plan. Sign-ups come out flat but time on page rises, so the time-on-page result should be reported as exploratory and checked in a follow-up test.
+false_statement: Before a pricing-page test, an analyst records sign-ups as the primary metric in a dated plan. Sign-ups come out flat but time on page rises, so the time-on-page result can be reported as a confirmed effect, since it came from the same experiment.
+explanation: The plan named sign-ups, so only that test is confirmatory; a metric picked after seeing the data is postdiction. Coming from the same experiment doesn't make it a prediction, which is why it needs its own follow-up test.
+source:
+  repo: john1hsu/critical-thinking-graph
+  path: articles/scientific-reasoning/preregistration.md
+  commit: 056e93e6d162ee7db3ccc17ed134edd12d6513be
+  blob: 3e794b4f0df2379002b1078972ce09234eefd12c
+concepts:
+- ct:preregistration
+- ct:hindsight-bias
+difficulty: 2
+created: '2026-11-30'
+status: active

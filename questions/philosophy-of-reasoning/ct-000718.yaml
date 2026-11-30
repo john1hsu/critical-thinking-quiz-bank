@@ -1,0 +1,20 @@
+id: ct-000718
+area: philosophy-of-reasoning
+kind: scenario
+topic: Cancellability test
+topic_type: Technique
+true_statement: A summary says "Some regions hit their sales target," and a director orders reviews of the regions that missed. Since "some hit target; in fact, all did" is consistent, her inference went beyond what the summary established.
+false_statement: A summary says "Some regions hit their sales target," and a director orders reviews of the regions that missed. Since "some hit target; in fact, all did" is contradictory, her inference followed from what the summary said.
+explanation: The "not all" reading of "some" can be withdrawn without contradiction, so it was only implicated, not entailed. The director treated a hint as a premise, the step behind the unwarranted-contrast fallacy.
+source:
+  repo: john1hsu/critical-thinking-graph
+  path: articles/philosophy-of-reasoning/cancellability-test.md
+  commit: 056e93e6d162ee7db3ccc17ed134edd12d6513be
+  blob: 003b8190fa72f868769a447284f184ed9b636e78
+concepts:
+- ct:cancellability-test
+- ct:unwarranted-contrast
+- ct:conversational-implicature
+difficulty: 2
+created: '2026-11-30'
+status: active

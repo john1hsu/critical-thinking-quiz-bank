@@ -1,0 +1,19 @@
+id: ct-000690
+area: scientific-reasoning
+kind: evidence
+topic: Publication bias
+topic_type: Phenomenon
+true_statement: Franco, Malhotra and Simonovits found that much of the file drawer comes from authors never writing up null results, not from journals rejecting them.
+false_statement: Franco, Malhotra and Simonovits found that much of the file drawer comes from journals rejecting null results, not from authors never writing them up.
+explanation: In their TESS cohort most null results were never written up, and among papers that were, result strength didn't predict acceptance. Researchers dropped null projects expecting little chance of publication.
+source:
+  repo: john1hsu/critical-thinking-graph
+  path: articles/scientific-reasoning/publication-bias.md
+  commit: 056e93e6d162ee7db3ccc17ed134edd12d6513be
+  blob: 91569ca9173d53d688e58309049d5763ab9f27bd
+concepts:
+- ct:publication-bias
+- ct:franco-2014-tess-file-drawer-study
+difficulty: 3
+created: '2026-11-30'
+status: active

@@ -1,0 +1,18 @@
+id: ct-000734
+area: cognitive-biases
+kind: counter
+topic: Endowment effect
+topic_type: CognitiveBias
+true_statement: To check whether ownership is inflating your value for a team asset, ask both what you would pay to get it if you didn't have it and what you would accept to give it up.
+false_statement: To check whether ownership is inflating your value for a team asset, ask only what you would accept to give it up, since the owner's asking price is the truest measure of its worth.
+explanation: A large difference between the two answers signals that ownership, not the asset, is doing the work. Relying on the owner's asking price alone builds the bias into the estimate.
+source:
+  repo: john1hsu/critical-thinking-graph
+  path: articles/cognitive-biases/endowment-effect.md
+  commit: 056e93e6d162ee7db3ccc17ed134edd12d6513be
+  blob: 3c6973b8aa0c12c92c300a9b0a183e8c9c51b74c
+concepts:
+- ct:endowment-effect
+difficulty: 2
+created: '2026-11-30'
+status: active

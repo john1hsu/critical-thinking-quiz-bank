@@ -1,0 +1,19 @@
+id: ct-000702
+area: heuristics-and-dual-process
+kind: evidence
+topic: Mental model theory
+topic_type: Framework
+true_statement: Comparing 12 theories of syllogistic reasoning on six data sets in 2012, Khemlani and Johnson-Laird concluded that none was adequate, the mental-model theory included.
+false_statement: Comparing 12 theories of syllogistic reasoning on six data sets in 2012, Khemlani and Johnson-Laird concluded that the mental-model theory was adequate, unlike its eleven rivals.
+explanation: Model theory predicted the conclusions people drew better than any rival but was less accurate overall than some, and even its own author judged none of the theories adequate. That is part of why the framework is rated contested.
+source:
+  repo: john1hsu/critical-thinking-graph
+  path: articles/heuristics-and-dual-process/mental-model-theory.md
+  commit: 056e93e6d162ee7db3ccc17ed134edd12d6513be
+  blob: b9b6a5ba67d0960b24c38f0db29f12b3f5c5ac3b
+concepts:
+- ct:mental-model-theory
+- ct:philip-johnson-laird
+difficulty: 3
+created: '2026-11-30'
+status: active

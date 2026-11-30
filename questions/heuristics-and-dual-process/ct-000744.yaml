@@ -1,0 +1,20 @@
+id: ct-000744
+area: heuristics-and-dual-process
+kind: definition
+topic: Psychology of reasoning
+topic_type: Field
+true_statement: What Evans called the "deduction paradigm" gives untrained people premises, tells them to assume the premises are true, and scores their conclusions against logic.
+false_statement: What Evans called the "deduction paradigm" gives untrained people premises, tells them to judge how likely the premises are, and scores their conclusions against probability theory.
+explanation: For about forty years the field's standard method used classical logic as the yardstick. The later "new paradigm" is what moved toward probabilistic norms and degrees of belief.
+source:
+  repo: john1hsu/critical-thinking-graph
+  path: articles/heuristics-and-dual-process/psychology-of-reasoning.md
+  commit: 056e93e6d162ee7db3ccc17ed134edd12d6513be
+  blob: f8e0b5e4ace2f4d66d76809a361bf09e21121a8d
+concepts:
+- ct:psychology-of-reasoning
+- ct:jonathan-st-b-t-evans
+- ct:logic
+difficulty: 2
+created: '2026-11-30'
+status: active

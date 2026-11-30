@@ -1,0 +1,19 @@
+id: ct-000667
+area: argumentation
+kind: scenario
+topic: Dialectical relevance
+topic_type: Principle
+true_statement: Deciding whether to adopt a new expense app, a colleague spends ten minutes on how the app's founders started out in a garage. In Walton's terms the remark is topically relevant but probatively irrelevant.
+false_statement: Deciding whether to adopt a new expense app, a colleague spends ten minutes on how the app's founders started out in a garage. In Walton's terms the remark is probatively relevant but topically irrelevant.
+explanation: The story shares the subject, the app, so it is topically relevant, but it does nothing to show whether the app suits the team, so it lacks probative bearing. Shared subject matter is never enough on its own.
+source:
+  repo: john1hsu/critical-thinking-graph
+  path: articles/argumentation/dialectical-relevance.md
+  commit: 056e93e6d162ee7db3ccc17ed134edd12d6513be
+  blob: 6013f944d01ffdbd3d20b057306b8fd7f8a37165
+concepts:
+- ct:dialectical-relevance
+- ct:douglas-walton
+difficulty: 2
+created: '2026-11-30'
+status: active

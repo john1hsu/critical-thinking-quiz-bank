@@ -1,0 +1,19 @@
+id: ct-000712
+area: argumentation
+kind: scenario
+topic: Steelmanning
+topic_type: Technique
+true_statement: A colleague says the yearly offsite should go "because it's boring". A manager rebuilds the case with reasons the colleague never gave, its cost in staff days and goals a half-day session could meet, then answers that version. That is steelmanning.
+false_statement: A colleague says the yearly offsite should go "because it's boring". A manager rebuilds the case with reasons the colleague never gave, its cost in staff days and goals a half-day session could meet, then answers that version. That is just the principle of charity.
+explanation: Charity asks for the most reasonable reading of what was actually said. Adding stronger reasons that go beyond the speaker's own intent is the mark of a steelman.
+source:
+  repo: john1hsu/critical-thinking-graph
+  path: articles/argumentation/steelmanning.md
+  commit: 056e93e6d162ee7db3ccc17ed134edd12d6513be
+  blob: 6509c487ede7afc815f15dcca8dc3a609a3cd44e
+concepts:
+- ct:steelmanning
+- ct:principle-of-charity
+difficulty: 2
+created: '2026-11-30'
+status: active

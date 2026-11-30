@@ -1,0 +1,18 @@
+id: ct-000740
+area: foundations
+kind: counter
+topic: Logical consistency
+topic_type: Concept
+true_statement: When a team's planning assumptions turn out to be inconsistent, gather evidence on which one is false rather than dropping the least convenient, since logic alone says only that one must go.
+false_statement: When a team's planning assumptions turn out to be inconsistent, drop whichever one is least convenient, since logic itself shows which of them is the false one.
+explanation: 'An inconsistency is definite but limited information: at least one member is false, and logic doesn''t say which. Choosing by convenience rather than evidence turns a useful warning into a licence for wishful thinking.'
+source:
+  repo: john1hsu/critical-thinking-graph
+  path: articles/foundations/logical-consistency.md
+  commit: 056e93e6d162ee7db3ccc17ed134edd12d6513be
+  blob: e12c412d0382464132beb664ef0619bc95329cf3
+concepts:
+- ct:logical-consistency
+difficulty: 2
+created: '2026-11-30'
+status: active

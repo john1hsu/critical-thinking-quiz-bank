@@ -1,0 +1,19 @@
+id: ct-000661
+area: heuristics-and-dual-process
+kind: scenario
+topic: Anchoring-and-adjustment heuristic
+topic_type: Heuristic
+true_statement: Asked to budget a new office fit-out, an analyst recalls the last one cost 200,000, reasons this one is bigger, and stops at 230,000 once the figure no longer seems implausible, never pricing the items. That fits the anchoring-and-adjustment heuristic.
+false_statement: Asked to budget a new office fit-out, an analyst recalls the last one cost 200,000, reasons this one is bigger, and stops at 230,000 once the figure no longer seems implausible, never pricing the items. That fits the availability heuristic.
+explanation: The tell-tale is starting from a figure at hand and moving only until the answer first feels acceptable. The availability heuristic judges how common something is by how easily examples come to mind, which isn't what she is doing.
+source:
+  repo: john1hsu/critical-thinking-graph
+  path: articles/heuristics-and-dual-process/anchoring-and-adjustment-heuristic.md
+  commit: 056e93e6d162ee7db3ccc17ed134edd12d6513be
+  blob: 8853afed49dfef57f55e32e3520c9872c3ca57ab
+concepts:
+- ct:anchoring-and-adjustment-heuristic
+- ct:availability-heuristic
+difficulty: 2
+created: '2026-11-30'
+status: active

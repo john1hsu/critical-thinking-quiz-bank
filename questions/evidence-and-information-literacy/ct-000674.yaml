@@ -1,0 +1,19 @@
+id: ct-000674
+area: evidence-and-information-literacy
+kind: definition
+topic: Evaluating expert testimony
+topic_type: Technique
+true_statement: Goldman calls inferring which of two experts knows more from how each handles the other's arguments "indirect" argumentative justification, an inference about the people, not a check of the substance.
+false_statement: Goldman calls inferring which of two experts knows more from how each handles the other's arguments "direct" argumentative justification, a check of the substance rather than an inference about the people.
+explanation: 'The novice can''t assess the esoteric claim itself, but can see who rebuts and who is rebutted. That is indirect: an inference to the best explanation of who has more expertise, not a verification of the technical point.'
+source:
+  repo: john1hsu/critical-thinking-graph
+  path: articles/evidence-and-information-literacy/evaluating-expert-testimony.md
+  commit: 056e93e6d162ee7db3ccc17ed134edd12d6513be
+  blob: 9773d66a28676e842bf6a9455b77d7bab2364d5d
+concepts:
+- ct:evaluating-expert-testimony
+- ct:experts-which-ones-should-you-trust
+difficulty: 3
+created: '2026-11-30'
+status: active

@@ -1,0 +1,19 @@
+id: ct-000679
+area: debiasing-and-metacognition
+kind: scenario
+topic: Thinking dispositions
+topic_type: Concept
+true_statement: A buyer knows how to check a comparison group and is keen to be careful, but never notices that a single vendor-run pilot is a claim worth checking, so its 40% figure goes into her memo. In the triadic theory, she lacks sensitivity, not inclination.
+false_statement: A buyer knows how to check a comparison group and is keen to be careful, but never notices that a single vendor-run pilot is a claim worth checking, so its 40% figure goes into her memo. In the triadic theory, she lacks inclination, not sensitivity.
+explanation: She has the ability and the willingness; what fails is spotting the occasion that calls for the check, which is sensitivity. Lacking inclination would mean she noticed but chose not to bother.
+source:
+  repo: john1hsu/critical-thinking-graph
+  path: articles/debiasing-and-metacognition/thinking-dispositions.md
+  commit: 056e93e6d162ee7db3ccc17ed134edd12d6513be
+  blob: 0e30c9abf8e300074ca34177714d8f5e5940e38e
+concepts:
+- ct:thinking-dispositions
+- ct:triadic-theory-of-thinking-dispositions
+difficulty: 2
+created: '2026-11-30'
+status: active

@@ -1,0 +1,19 @@
+id: ct-000742
+area: philosophy-of-reasoning
+kind: mechanism
+topic: Cancellability test
+topic_type: Technique
+true_statement: Spelling out a suggested reading, as in "some trainees passed, but not all", adds information rather than repeating it, a sign that "not all" is implicated by "some", not entailed.
+false_statement: Spelling out a suggested reading, as in "some trainees passed, but not all", merely repeats what was said, a sign that "not all" is entailed by "some", not just implicated.
+explanation: 'Reinforcement mirrors cancellation: restating entailed content sounds like repetition, while spelling out an implicature tells the listener something new. That the clause adds information supports reading "not all" as an implicature.'
+source:
+  repo: john1hsu/critical-thinking-graph
+  path: articles/philosophy-of-reasoning/cancellability-test.md
+  commit: 056e93e6d162ee7db3ccc17ed134edd12d6513be
+  blob: 003b8190fa72f868769a447284f184ed9b636e78
+concepts:
+- ct:cancellability-test
+- ct:conversational-implicature
+difficulty: 2
+created: '2026-11-30'
+status: active

@@ -1,0 +1,19 @@
+id: ct-000743
+area: heuristics-and-dual-process
+kind: scenario
+topic: Psychology of reasoning
+topic_type: Field
+true_statement: To test the rule "if a purchase order is over 10,000, it needs two approvals", an auditor pulls the order over 10,000 and the order with only one approval. Those are exactly the cases that could break the rule.
+false_statement: To test the rule "if a purchase order is over 10,000, it needs two approvals", an auditor pulls the order over 10,000 and the order with two approvals. Those are exactly the cases that could break the rule.
+explanation: A violation needs a large order without two approvals, so check the large order and the one-approval order. An order that already has two approvals can't break the rule whatever its size, the classic selection-task trap.
+source:
+  repo: john1hsu/critical-thinking-graph
+  path: articles/heuristics-and-dual-process/psychology-of-reasoning.md
+  commit: 056e93e6d162ee7db3ccc17ed134edd12d6513be
+  blob: f8e0b5e4ace2f4d66d76809a361bf09e21121a8d
+concepts:
+- ct:psychology-of-reasoning
+- ct:peter-wason
+difficulty: 2
+created: '2026-11-30'
+status: active

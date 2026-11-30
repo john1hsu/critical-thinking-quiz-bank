@@ -1,0 +1,19 @@
+id: ct-000728
+area: formal-logic
+kind: origin
+topic: Propositional logic
+topic_type: Field
+true_statement: Emil Post's 1921 dissertation used truth tables systematically and proved that the propositional calculus of Principia Mathematica is both consistent and complete.
+false_statement: Gerhard Gentzen's 1921 dissertation used truth tables systematically and proved that the propositional calculus of Principia Mathematica is both consistent and complete.
+explanation: The 1921 consistency and completeness proof is Post's, counted among the first decisive results of metamathematics. Gentzen's contribution came in the mid-1930s, with the natural deduction systems most textbooks now use.
+source:
+  repo: john1hsu/critical-thinking-graph
+  path: articles/formal-logic/propositional-logic.md
+  commit: 056e93e6d162ee7db3ccc17ed134edd12d6513be
+  blob: 534069b2a1eb560877dff013b64df1bdb5173915
+concepts:
+- ct:propositional-logic
+- ct:emil-post
+difficulty: 3
+created: '2026-11-30'
+status: active

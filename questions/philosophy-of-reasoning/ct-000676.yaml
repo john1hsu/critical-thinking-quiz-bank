@@ -1,0 +1,20 @@
+id: ct-000676
+area: philosophy-of-reasoning
+kind: scenario
+topic: Paul–Elder critical thinking framework
+topic_type: Framework
+true_statement: After a reasoning course, a planner uses her fallacy-spotting skills to pick apart rival teams' proposals but never turns them on her own favoured plan. Richard Paul would call this weak-sense critical thinking.
+false_statement: After a reasoning course, a planner uses her fallacy-spotting skills to pick apart rival teams' proposals but never turns them on her own favoured plan. Richard Paul would call this strong-sense critical thinking.
+explanation: Paul's weak sense is argument-parsing skill that can be turned to defending one's own prejudices. The strong sense would require weighing her own plan against its rivals and confronting her self-deception.
+source:
+  repo: john1hsu/critical-thinking-graph
+  path: articles/philosophy-of-reasoning/paul-elder-critical-thinking-framework.md
+  commit: 056e93e6d162ee7db3ccc17ed134edd12d6513be
+  blob: e53ca9e519750aea3d340c256e34eae3794631e9
+concepts:
+- ct:paul-elder-critical-thinking-framework
+- ct:richard-paul
+- ct:myside-bias
+difficulty: 2
+created: '2026-11-30'
+status: active

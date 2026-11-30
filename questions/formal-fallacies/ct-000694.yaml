@@ -1,0 +1,20 @@
+id: ct-000694
+area: formal-fallacies
+kind: scenario
+topic: Illicit contraposition
+topic_type: FormalFallacy
+true_statement: 'A security lead reasons: "No interns have production access, so anyone without production access must be an intern." Negating and swapping the terms of a "no" statement like this is illicit contraposition.'
+false_statement: 'A security lead reasons: "No interns have production access, so anyone without production access must be an intern." Negating and swapping the terms of a "no" statement like this is illicit conversion.'
+explanation: '"Anyone who isn''t Y must be X" is the contrapositive of an E statement restated, and E statements don''t support it. Illicit conversion would just swap the terms of an A or O statement without negating them.'
+source:
+  repo: john1hsu/critical-thinking-graph
+  path: articles/formal-fallacies/illicit-contraposition.md
+  commit: 056e93e6d162ee7db3ccc17ed134edd12d6513be
+  blob: ba0773983d4abd5ca548b9216656052d3848839d
+concepts:
+- ct:illicit-contraposition
+- ct:illicit-conversion
+- ct:contraposition
+difficulty: 2
+created: '2026-11-30'
+status: active

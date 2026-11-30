@@ -1,0 +1,19 @@
+id: ct-000714
+area: argumentation
+kind: counter
+topic: Steelmanning
+topic_type: Technique
+true_statement: Don't spend hours building the strongest version of a forum poster's deliberately provocative claims, since Aikin and Casey count iron manning as fallacious when it rewards bad-faith contributions.
+false_statement: Do spend hours building the strongest version of a forum poster's deliberately provocative claims, since Aikin and Casey hold that iron manning is worthwhile whatever the contribution's good faith.
+explanation: Strengthening a case is a virtue only when it's apt; it goes wrong when the argument is hopeless, costs more attention than it deserves, or rewards trolling. Knowing when to stop is part of the skill.
+source:
+  repo: john1hsu/critical-thinking-graph
+  path: articles/argumentation/steelmanning.md
+  commit: 056e93e6d162ee7db3ccc17ed134edd12d6513be
+  blob: 6509c487ede7afc815f15dcca8dc3a609a3cd44e
+concepts:
+- ct:steelmanning
+- ct:iron-man-fallacy
+difficulty: 3
+created: '2026-11-30'
+status: active
