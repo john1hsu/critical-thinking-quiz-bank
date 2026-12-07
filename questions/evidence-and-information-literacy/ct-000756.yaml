@@ -1,0 +1,18 @@
+id: ct-000756
+area: evidence-and-information-literacy
+kind: scenario
+topic: GRADE approach
+topic_type: Framework
+true_statement: A review of three small trials of a new rota tool reports a confidence interval running from a large cut in overtime to no effect at all. Under GRADE, that is a reason to rate certainty down for imprecision.
+false_statement: A review of three small trials of a new rota tool reports a confidence interval running from a large cut in overtime to no effect at all. Under GRADE, that is a reason to rate certainty down for inconsistency.
+explanation: An interval wide enough to include both a meaningful benefit and no benefit is what GRADE calls imprecision. Inconsistency would mean the trials' results disagree with one another, which nothing in the situation describes.
+source:
+  repo: john1hsu/critical-thinking-graph
+  path: articles/evidence-and-information-literacy/grade-approach.md
+  commit: 141d4bf7ee29748fafe9913ee19f1e29b1c5ca36
+  blob: c29ee6252c4a6d24f03310bd7973ff73ed2d5a67
+concepts:
+- ct:grade-approach
+difficulty: 2
+created: '2026-12-07'
+status: active

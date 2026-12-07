@@ -1,0 +1,19 @@
+id: ct-000786
+area: heuristics-and-dual-process
+kind: scenario
+topic: Processing fluency
+topic_type: Phenomenon
+true_statement: In a retro, a team finds the slogan 'Small and steady keeps us ready' more convincing than the plain claim that small releases cut risk, though each was heard once. Taking the rhyme's ease as a sign of accuracy is processing fluency.
+false_statement: In a retro, a team finds the slogan 'Small and steady keeps us ready' more convincing than the plain claim that small releases cut risk, though each was heard once. Taking the rhyme's ease as a sign of accuracy is the illusory truth effect.
+explanation: 'Rhyme makes a claim easier to process, and that ease gets read as accuracy: processing fluency. The illusory truth effect needs repetition, and here each version was heard only once.'
+source:
+  repo: john1hsu/critical-thinking-graph
+  path: articles/heuristics-and-dual-process/processing-fluency.md
+  commit: 141d4bf7ee29748fafe9913ee19f1e29b1c5ca36
+  blob: f04dbde6a7f1ea9227f3b545219a137bc383a5be
+concepts:
+- ct:processing-fluency
+- ct:illusory-truth-effect
+difficulty: 2
+created: '2026-12-07'
+status: active

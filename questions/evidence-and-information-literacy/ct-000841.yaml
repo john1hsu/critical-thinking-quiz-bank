@@ -1,0 +1,19 @@
+id: ct-000841
+area: evidence-and-information-literacy
+kind: counter
+topic: Peer review
+topic_type: Method
+true_statement: Before giving a study extra weight as peer reviewed, confirm it appeared in a recognised journal that reviews submissions, since preprints, conference abstracts and press releases usually have not been reviewed.
+false_statement: Before giving a study extra weight as peer reviewed, it is enough that it appeared as a conference abstract or a university press release, since both usually pass the same refereeing as journal papers.
+explanation: The first check is whether review happened at all. Preprints, conference abstracts and press releases usually skip refereeing, so calling them peer reviewed borrows credibility they haven't earned.
+source:
+  repo: john1hsu/critical-thinking-graph
+  path: articles/evidence-and-information-literacy/peer-review.md
+  commit: 141d4bf7ee29748fafe9913ee19f1e29b1c5ca36
+  blob: 72c1b380453726414976ba67cb762633faeefabf
+concepts:
+- ct:peer-review
+- ct:source-evaluation
+difficulty: 2
+created: '2026-12-07'
+status: active

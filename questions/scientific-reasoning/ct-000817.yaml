@@ -1,0 +1,20 @@
+id: ct-000817
+area: scientific-reasoning
+kind: counter
+topic: Epidemiology
+topic_type: Field
+true_statement: Don't tick through Hill's viewpoints, such as strength, consistency and dose-response, as a checklist that proves causation; each has exceptions, so use them to frame tests that could rule out rival explanations.
+false_statement: 'Tick through Hill''s viewpoints, such as strength, consistency and dose-response, as a checklist: an association that meets most of them can safely be taken as causal.'
+explanation: Rothman and Greenland note that none of Hill's viewpoints is necessary or sufficient for causation, so a checklist score is unreliable. Using them to derive tests that could refute rival hypotheses is the more defensible approach.
+source:
+  repo: john1hsu/critical-thinking-graph
+  path: articles/scientific-reasoning/epidemiology.md
+  commit: 141d4bf7ee29748fafe9913ee19f1e29b1c5ca36
+  blob: 62ed134623247c8c6a2e33cbb7340b4303e5aef7
+concepts:
+- ct:epidemiology
+- ct:austin-bradford-hill
+- ct:causal-inference
+difficulty: 3
+created: '2026-12-07'
+status: active

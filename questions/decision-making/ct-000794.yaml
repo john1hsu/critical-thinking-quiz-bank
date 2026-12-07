@@ -1,0 +1,19 @@
+id: ct-000794
+area: decision-making
+kind: origin
+topic: Weighted additive rule
+topic_type: Technique
+true_statement: Benjamin Franklin described an informal weighted pro-and-con method, his "moral or prudential algebra", in a 1772 letter advising Joseph Priestley on a job offer.
+false_statement: Joseph Priestley described an informal weighted pro-and-con method, his "moral or prudential algebra", in a 1772 letter advising Benjamin Franklin on a job offer.
+explanation: It was Franklin who advised Priestley, then weighing a post as Lord Shelburne's librarian, to list reasons in two columns, weigh them and strike out equal ones. The false version reverses who gave and who received the advice.
+source:
+  repo: john1hsu/critical-thinking-graph
+  path: articles/decision-making/weighted-additive-rule.md
+  commit: 141d4bf7ee29748fafe9913ee19f1e29b1c5ca36
+  blob: 26d75beb40c291a71ba9d5feadd505b540510b68
+concepts:
+- ct:weighted-additive-rule
+- ct:benjamin-franklin
+difficulty: 1
+created: '2026-12-07'
+status: active

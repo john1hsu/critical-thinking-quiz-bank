@@ -1,0 +1,19 @@
+id: ct-000755
+area: argumentation
+kind: definition
+topic: Argument reconstruction
+topic_type: Technique
+true_statement: A standardized list of numbered premises and a conclusion doesn't show how the premises support it, such as whether they are linked or independent, so it is often paired with a diagram.
+false_statement: A standardized list of numbered premises and a conclusion shows how the premises support it, including whether they are linked or independent, so a diagram adds nothing beyond layout.
+explanation: Standard form states an argument's components but not their inferential links; an argument map shows which premises work together and which stand alone. That is why the two are treated as complementary rather than interchangeable.
+source:
+  repo: john1hsu/critical-thinking-graph
+  path: articles/argumentation/argument-reconstruction.md
+  commit: 141d4bf7ee29748fafe9913ee19f1e29b1c5ca36
+  blob: c4e1154c76806241870497e2caf0d08ff4379dde
+concepts:
+- ct:argument-reconstruction
+- ct:argument-mapping
+difficulty: 2
+created: '2026-12-07'
+status: active

@@ -1,0 +1,18 @@
+id: ct-000826
+area: formal-fallacies
+kind: counter
+topic: Argument from fallacy
+topic_type: FormalFallacy
+true_statement: Before rejecting a proposal because the case made for it is flawed, check whether other arguments support it, since refuting the weakest case for a position leaves the strongest untouched.
+false_statement: Before rejecting a proposal because the case made for it is flawed, check that the flaw is a named fallacy, since refuting any one case for a position with a named fallacy refutes the position itself.
+explanation: A failed argument shows only that this route to the conclusion doesn't work; other, better arguments for the same proposal may still stand. Putting a fallacy label on one argument, however accurate, never settles the position it was offered for.
+source:
+  repo: john1hsu/critical-thinking-graph
+  path: articles/formal-fallacies/argument-from-fallacy.md
+  commit: 141d4bf7ee29748fafe9913ee19f1e29b1c5ca36
+  blob: 51e57a68370c1ad4b4cd0d5e579e571f6570254c
+concepts:
+- ct:argument-from-fallacy
+difficulty: 2
+created: '2026-12-07'
+status: active

@@ -1,0 +1,18 @@
+id: ct-000795
+area: argumentation
+kind: scenario
+topic: Argumentative theory of reasoning
+topic_type: Framework
+true_statement: To vet a risky pricing change, a director gathers three managers who already back it, and their discussion leaves all of them more confident. On the argumentative theory, that was a weak test, since no one was motivated to attack the plan.
+false_statement: To vet a risky pricing change, a director gathers three managers who already back it, and their discussion leaves all of them more confident. On the argumentative theory, that was a strong test, since several reasoners evaluating together catch flaws one would miss.
+explanation: The theory expects reasoning to work best among people who disagree but share an interest in the right answer. Among the like-minded, each builds a one-sided case and nobody challenges it, so discussion tends to strengthen the shared view rather than test it.
+source:
+  repo: john1hsu/critical-thinking-graph
+  path: articles/argumentation/argumentative-theory-of-reasoning.md
+  commit: 141d4bf7ee29748fafe9913ee19f1e29b1c5ca36
+  blob: c3a583ecea02192f07390598781bf9dce76965e0
+concepts:
+- ct:argumentative-theory-of-reasoning
+difficulty: 2
+created: '2026-12-07'
+status: active

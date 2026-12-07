@@ -1,0 +1,19 @@
+id: ct-000773
+area: formal-logic
+kind: mechanism
+topic: Truth tree
+topic_type: Technique
+true_statement: 'In predicate logic, truth trees are not a full decision procedure: a tree for "everyone trusts someone" can grow forever, even though a one-object model satisfies it.'
+false_statement: 'In predicate logic, truth trees are not a full decision procedure: a tree for "everyone trusts someone" can grow forever, because no finite model satisfies it.'
+explanation: Each fresh name the existential rule introduces triggers another universal instance, which demands another fresh name, so the tree never finishes. A single object that trusts itself already makes the sentence true, so the endless tree reflects the rules, not a lack of small models.
+source:
+  repo: john1hsu/critical-thinking-graph
+  path: articles/formal-logic/truth-tree.md
+  commit: 141d4bf7ee29748fafe9913ee19f1e29b1c5ca36
+  blob: 46f4a8acd107f89eaf2751f742f0b47d178ac802
+concepts:
+- ct:truth-tree
+- ct:predicate-logic
+difficulty: 3
+created: '2026-12-07'
+status: active

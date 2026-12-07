@@ -1,0 +1,19 @@
+id: ct-000822
+area: probabilistic-reasoning
+kind: scenario
+topic: Confusion of the inverse
+topic_type: ProbabilisticFallacy
+true_statement: A recruiter reads that 70% of the firm's top performers studied at one of three universities, and tells the panel a graduate of those universities has a 70% chance of becoming a top performer. She has read P(those universities | top performer) as P(top performer | those universities).
+false_statement: A recruiter reads that 70% of the firm's top performers studied at one of three universities, and tells the panel a graduate of those universities has a 70% chance of becoming a top performer. She has read P(top performer | those universities) as P(those universities | top performer).
+explanation: 'The 70% describes top performers: of those people, how many went to the three universities. She needed the reverse, of the graduates, how many become top performers, which also depends on how many graduates the firm hires. The false version gets the direction of her swap backwards.'
+source:
+  repo: john1hsu/critical-thinking-graph
+  path: articles/probabilistic-reasoning/inverse-fallacy.md
+  commit: 141d4bf7ee29748fafe9913ee19f1e29b1c5ca36
+  blob: e6403a25e66e676ed1a4a6a147a9f552426b7ca8
+concepts:
+- ct:inverse-fallacy
+- ct:conditional-probability
+difficulty: 2
+created: '2026-12-07'
+status: active

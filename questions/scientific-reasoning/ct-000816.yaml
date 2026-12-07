@@ -1,0 +1,18 @@
+id: ct-000816
+area: scientific-reasoning
+kind: scenario
+topic: Epidemiology
+topic_type: Field
+true_statement: An office manager compares headache rates between staff on floors with new LED lighting and staff on floors without it, to find what explains the difference. That is analytic epidemiology.
+false_statement: An office manager compares headache rates between staff on floors with new LED lighting and staff on floors without it, to find what explains the difference. That is descriptive epidemiology.
+explanation: Comparing rates between groups with different exposures to find a risk factor is the analytic step. Descriptive epidemiology would only chart the cases by time, place and person, such as who reported headaches, when and on which floor.
+source:
+  repo: john1hsu/critical-thinking-graph
+  path: articles/scientific-reasoning/epidemiology.md
+  commit: 141d4bf7ee29748fafe9913ee19f1e29b1c5ca36
+  blob: 62ed134623247c8c6a2e33cbb7340b4303e5aef7
+concepts:
+- ct:epidemiology
+difficulty: 2
+created: '2026-12-07'
+status: active

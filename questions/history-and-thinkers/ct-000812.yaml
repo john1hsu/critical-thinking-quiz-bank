@@ -1,0 +1,20 @@
+id: ct-000812
+area: history-and-thinkers
+kind: evidence
+topic: Peter Wason
+topic_type: Person
+true_statement: Oaksford and Chater recast the usual card choices in Wason's selection task as a sensible Bayesian strategy for gathering information, rather than a failure of logic.
+false_statement: Stenning and van Lambalgen recast the usual card choices in Wason's selection task as a sensible Bayesian strategy for gathering information, rather than a failure of logic.
+explanation: 'The Bayesian reading is Oaksford and Chater''s optimal data selection model. Stenning and van Lambalgen made a different challenge: many ''errors'' reflect reasonable interpretations of an ambiguous conditional rule.'
+source:
+  repo: john1hsu/critical-thinking-graph
+  path: articles/history-and-thinkers/peter-wason.md
+  commit: 141d4bf7ee29748fafe9913ee19f1e29b1c5ca36
+  blob: bae8ea0338f174f9a17e6edfe7142d4d65225f0a
+concepts:
+- ct:peter-wason
+- ct:wason-selection-task
+- ct:optimal-data-selection-model
+difficulty: 3
+created: '2026-12-07'
+status: active

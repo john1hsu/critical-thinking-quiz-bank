@@ -1,0 +1,19 @@
+id: ct-000838
+area: decision-making
+kind: counter
+topic: Day reconstruction method
+topic_type: Method
+true_statement: When judging whether a new schedule made workdays more pleasant, weight each episode's rating by how long it lasted, since a long, mildly irritating stretch can count for more than a brief, intense spike.
+false_statement: When judging whether a new schedule made workdays more pleasant, weight each episode's rating by how intense it was, since a brief, intense spike should count for more than a long, mildly irritating stretch.
+explanation: Time-weighting, as in the U-index, restores the duration information that remembered summaries neglect. Weighting by intensity repeats the distortion of memory, which leans on peaks and endings.
+source:
+  repo: john1hsu/critical-thinking-graph
+  path: articles/decision-making/day-reconstruction-method.md
+  commit: 141d4bf7ee29748fafe9913ee19f1e29b1c5ca36
+  blob: 645f2b654247ce8d428273b7044edef207b224ea
+concepts:
+- ct:day-reconstruction-method
+- ct:duration-neglect
+difficulty: 2
+created: '2026-12-07'
+status: active

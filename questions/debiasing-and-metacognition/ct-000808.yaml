@@ -1,0 +1,19 @@
+id: ct-000808
+area: debiasing-and-metacognition
+kind: counter
+topic: Calibration training
+topic_type: Technique
+true_statement: To make trainees' predictions of their own scores more realistic, give them concrete feedback on past predictions; in classroom studies, an extra-credit reward for accuracy with minimal feedback did not help.
+false_statement: To make trainees' predictions of their own scores more realistic, offer an extra-credit reward for accuracy; in classroom studies, that incentive helped even with minimal feedback.
+explanation: In the semester-long studies the incentive alone did nothing, while more concrete feedback improved the predictions of low performers, who had overestimated most. The false version credits the incentive with what the feedback did.
+source:
+  repo: john1hsu/critical-thinking-graph
+  path: articles/debiasing-and-metacognition/calibration-training.md
+  commit: 141d4bf7ee29748fafe9913ee19f1e29b1c5ca36
+  blob: 6f20b6cb2a0a5cff2bf5ceb4a7c4cf9946027902
+concepts:
+- ct:calibration-training
+- ct:metacognition
+difficulty: 2
+created: '2026-12-07'
+status: active

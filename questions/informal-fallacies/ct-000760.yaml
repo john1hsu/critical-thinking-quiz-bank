@@ -1,0 +1,19 @@
+id: ct-000760
+area: informal-fallacies
+kind: counter
+topic: Fallacy of ambiguity
+topic_type: InformalFallacy
+true_statement: Before charging a colleague's argument with a fallacy of ambiguity, look for a single fair reading under which it holds, since whoever alleges a fallacy carries the burden of showing it.
+false_statement: Before charging a colleague's argument with a fallacy of ambiguity, ask them to prove none of their key terms has a second reading, since the arguer carries the burden once a fallacy is alleged.
+explanation: 'The burden sits with the critic: attaching a fallacy name is no substitute for examining the passage, and charity means first seeking one sensible reading that makes the case work. Demanding that the arguer rule out every second reading turns the burden the wrong way round.'
+source:
+  repo: john1hsu/critical-thinking-graph
+  path: articles/informal-fallacies/fallacy-of-ambiguity.md
+  commit: 141d4bf7ee29748fafe9913ee19f1e29b1c5ca36
+  blob: 8504f752c2df6e6892b1d8483d937f3e8b33fb33
+concepts:
+- ct:fallacy-of-ambiguity
+- ct:principle-of-charity
+difficulty: 2
+created: '2026-12-07'
+status: active

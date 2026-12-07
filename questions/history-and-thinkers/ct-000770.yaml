@@ -1,0 +1,20 @@
+id: ct-000770
+area: history-and-thinkers
+kind: origin
+topic: Minna Cheves Wilkins
+topic_type: Person
+true_statement: Wilkins's monograph is the earliest study usually cited for belief bias, but the term and the controlled design crossing validity with believability came later, from Evans, Barston and Pollard.
+false_statement: Wilkins's monograph is the earliest study usually cited for belief bias, and it also introduced the term and the controlled design crossing validity with believability.
+explanation: Wilkins showed belief-conflicting content lowered performance, but later reviewers saw her generation's work as a precursor with weak controls. Evans, Barston and Pollard's 1983 experiments supplied the controlled paradigm that established belief bias.
+source:
+  repo: john1hsu/critical-thinking-graph
+  path: articles/history-and-thinkers/minna-cheves-wilkins.md
+  commit: 141d4bf7ee29748fafe9913ee19f1e29b1c5ca36
+  blob: 405a48f72c61ebedd82594debfe85e52748e20e0
+concepts:
+- ct:minna-cheves-wilkins
+- ct:belief-bias
+- ct:evans-barston-pollard-1983-belief-bias-experiments
+difficulty: 2
+created: '2026-12-07'
+status: active

@@ -1,0 +1,20 @@
+id: ct-000845
+area: informal-fallacies
+kind: figure
+topic: Fallacy of division
+topic_type: InformalFallacy
+true_statement: Robinson's 1950 study found that across US states in 1930, the share of foreign-born residents correlated about 0.53 with literacy, while the individual-level correlation was about -0.11.
+false_statement: Robinson's 1950 study found that across US states in 1930, the share of foreign-born residents correlated about -0.11 with literacy, while the individual-level correlation was about 0.53.
+explanation: 'The state-level correlation was clearly positive, yet among individuals it was slightly negative, so the group pattern did not hold for the people in the groups. This ecological fallacy is a statistical cousin of division: aggregate data support claims about individuals only weakly.'
+as_of: '1930'
+source:
+  repo: john1hsu/critical-thinking-graph
+  path: articles/informal-fallacies/fallacy-of-division.md
+  commit: 141d4bf7ee29748fafe9913ee19f1e29b1c5ca36
+  blob: 3bf6ee927259f984d691050bd5e5b15b610e1152
+concepts:
+- ct:fallacy-of-division
+- ct:ecological-fallacy
+difficulty: 3
+created: '2026-12-07'
+status: active

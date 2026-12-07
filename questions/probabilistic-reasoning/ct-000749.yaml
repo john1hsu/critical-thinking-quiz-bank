@@ -1,0 +1,20 @@
+id: ct-000749
+area: probabilistic-reasoning
+kind: evidence
+topic: Probabilistic fallacy
+topic_type: Concept
+true_statement: Gigerenzer argued that many so-called probabilistic fallacies are judged against a narrow Bayesian norm for single events, a norm that frequentist statisticians would reject.
+false_statement: Gigerenzer argued that many so-called probabilistic fallacies are judged against a narrow frequentist norm for long runs, a norm that Bayesian statisticians would reject.
+explanation: 'His critique was that the yardstick itself is disputed: a probability for a single event is a Bayesian notion that frequentists would not accept, and he reported the errors shrinking when questions were put in frequency terms. The false version reverses which school supplies the norm and which rejects it.'
+source:
+  repo: john1hsu/critical-thinking-graph
+  path: articles/probabilistic-reasoning/probabilistic-fallacy.md
+  commit: 141d4bf7ee29748fafe9913ee19f1e29b1c5ca36
+  blob: bd6ff510d9a08bb108d9113834e8e9e5a2d8483b
+concepts:
+- ct:probabilistic-fallacy
+- ct:gerd-gigerenzer
+- ct:bayesian-reasoning
+difficulty: 3
+created: '2026-12-07'
+status: active

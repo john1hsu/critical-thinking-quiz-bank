@@ -1,0 +1,19 @@
+id: ct-000806
+area: philosophy-of-reasoning
+kind: evidence
+topic: Conditional perfection
+topic_type: Phenomenon
+true_statement: Evcen, Bale and Barner found that listeners perfected conditionals far less often when the speaker was known to lack full knowledge of the alternatives.
+false_statement: Evcen, Bale and Barner found that listeners perfected conditionals far more often when the speaker was known to lack full knowledge of the alternatives.
+explanation: If the speaker can't know whether other conditions also bring the result about, naming one of them can't signal that it is the only one, so the "only route" reading drops sharply. The result supports treating perfection as a context-sensitive inference about the speaker's complete answer.
+source:
+  repo: john1hsu/critical-thinking-graph
+  path: articles/philosophy-of-reasoning/conditional-perfection.md
+  commit: 141d4bf7ee29748fafe9913ee19f1e29b1c5ca36
+  blob: c01ae0ab678da167bc430406c39805c5f9ca293d
+concepts:
+- ct:conditional-perfection
+- ct:exhaustification
+difficulty: 3
+created: '2026-12-07'
+status: active

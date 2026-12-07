@@ -1,0 +1,19 @@
+id: ct-000752
+area: decision-making
+kind: origin
+topic: Decision theory
+topic_type: Field
+true_statement: Leonard Savage's The Foundations of Statistics (1954) derived both a probability function and a utility function from preferences over acts, treated as functions from states of the world to outcomes.
+false_statement: John von Neumann and Oskar Morgenstern's 1944 theorem derived both a probability function and a utility function from preferences over acts, treated as functions from states of the world to outcomes.
+explanation: Von Neumann and Morgenstern's 1944 theorem represented preferences over lotteries by an expected utility function. Savage's 1954 book went further, recovering a probability function as well as utilities from preferences over acts.
+source:
+  repo: john1hsu/critical-thinking-graph
+  path: articles/decision-making/decision-theory.md
+  commit: 141d4bf7ee29748fafe9913ee19f1e29b1c5ca36
+  blob: c0b949c820322df718b15ea8b6fef5ec0e1b0a8e
+concepts:
+- ct:decision-theory
+- ct:theory-of-games-and-economic-behavior
+difficulty: 3
+created: '2026-12-07'
+status: active

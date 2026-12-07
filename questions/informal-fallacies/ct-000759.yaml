@@ -1,0 +1,20 @@
+id: ct-000759
+area: informal-fallacies
+kind: scenario
+topic: Fallacy of ambiguity
+topic_type: InformalFallacy
+true_statement: A director's email says, "We shouldn't cut the training budget this quarter." Reading it aloud with heavy stress on "this quarter", a colleague tells the team the director plans cuts next quarter. That is the fallacy of accent.
+false_statement: A director's email says, "We shouldn't cut the training budget this quarter." Reading it aloud with heavy stress on "this quarter", a colleague tells the team the director plans cuts next quarter. That is amphiboly.
+explanation: The words and their grammar are unchanged; the new meaning comes only from where the stress falls, which is the mark of accent. Amphiboly would need the sentence's structure itself to allow two readings, such as a phrase that can be grouped two ways.
+source:
+  repo: john1hsu/critical-thinking-graph
+  path: articles/informal-fallacies/fallacy-of-ambiguity.md
+  commit: 141d4bf7ee29748fafe9913ee19f1e29b1c5ca36
+  blob: 8504f752c2df6e6892b1d8483d937f3e8b33fb33
+concepts:
+- ct:fallacy-of-ambiguity
+- ct:fallacy-of-accent
+- ct:amphiboly
+difficulty: 2
+created: '2026-12-07'
+status: active

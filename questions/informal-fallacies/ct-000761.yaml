@@ -1,0 +1,20 @@
+id: ct-000761
+area: informal-fallacies
+kind: origin
+topic: Fallacy of ambiguity
+topic_type: InformalFallacy
+true_statement: 'Aristotle traced the fallacies that depend on language to a mismatch between words and things: names are finite while things are unlimited, so one name must cover several meanings.'
+false_statement: 'Aristotle traced the fallacies that depend on language to a mismatch between words and things: things are finite while names are unlimited, so one thing must go by several names.'
+explanation: 'In the Sophistical Refutations the shortage is on the side of words: a limited stock of names has to stretch over unlimited things, so some names carry several senses and mislead people who treat names as stand-ins for things. The reversed version describes synonyms, which create no ambiguity.'
+source:
+  repo: john1hsu/critical-thinking-graph
+  path: articles/informal-fallacies/fallacy-of-ambiguity.md
+  commit: 141d4bf7ee29748fafe9913ee19f1e29b1c5ca36
+  blob: 8504f752c2df6e6892b1d8483d937f3e8b33fb33
+concepts:
+- ct:fallacy-of-ambiguity
+- ct:aristotle
+- ct:sophistical-refutations
+difficulty: 2
+created: '2026-12-07'
+status: active

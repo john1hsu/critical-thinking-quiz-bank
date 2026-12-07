@@ -1,0 +1,19 @@
+id: ct-000818
+area: scientific-reasoning
+kind: mechanism
+topic: Epidemiology
+topic_type: Field
+true_statement: In the sufficient-component cause model, a risk factor can be neither necessary nor sufficient for a disease, yet removing it still prevents the cases whose causal mechanism includes it.
+false_statement: In the sufficient-component cause model, removing a risk factor prevents cases only if that factor is necessary for the disease, appearing in every causal mechanism that produces it.
+explanation: Most diseases have several sufficient causes, each a set of component causes. Taking away one component disables every mechanism it belongs to, so it prevents those cases even though other mechanisms still produce the disease.
+source:
+  repo: john1hsu/critical-thinking-graph
+  path: articles/scientific-reasoning/epidemiology.md
+  commit: 141d4bf7ee29748fafe9913ee19f1e29b1c5ca36
+  blob: 62ed134623247c8c6a2e33cbb7340b4303e5aef7
+concepts:
+- ct:epidemiology
+- ct:necessary-and-sufficient-conditions
+difficulty: 3
+created: '2026-12-07'
+status: active

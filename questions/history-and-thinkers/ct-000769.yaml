@@ -1,0 +1,20 @@
+id: ct-000769
+area: history-and-thinkers
+kind: evidence
+topic: Minna Cheves Wilkins
+topic_type: Person
+true_statement: In Wilkins's 1928 study, people handled syllogisms best in familiar terms, less well in letters such as 'all A are B', and worst when the content clashed with their beliefs.
+false_statement: In Wilkins's 1928 study, people handled syllogisms best in letters such as 'all A are B', less well in familiar terms, and worst when the content clashed with their beliefs.
+explanation: Holding the logical form fixed, familiar content made the relations concrete and easiest to judge, symbolic letters came next, and belief-conflicting content was hardest. The two effects pull in opposite directions, which is why the study still matters.
+source:
+  repo: john1hsu/critical-thinking-graph
+  path: articles/history-and-thinkers/minna-cheves-wilkins.md
+  commit: 141d4bf7ee29748fafe9913ee19f1e29b1c5ca36
+  blob: 405a48f72c61ebedd82594debfe85e52748e20e0
+concepts:
+- ct:minna-cheves-wilkins
+- ct:wilkins-1928-changed-material-monograph
+- ct:syllogism
+difficulty: 2
+created: '2026-12-07'
+status: active

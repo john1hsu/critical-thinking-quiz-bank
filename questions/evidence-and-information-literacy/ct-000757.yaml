@@ -1,0 +1,18 @@
+id: ct-000757
+area: evidence-and-information-literacy
+kind: counter
+topic: GRADE approach
+topic_type: Framework
+true_statement: 'Don''t read a GRADE recommendation''s strength straight off the certainty rating: high-certainty evidence can still yield a conditional recommendation when costs are high or informed people would choose differently.'
+false_statement: 'Read a GRADE recommendation''s strength straight off the certainty rating: high-certainty evidence always yields a strong recommendation, whatever the costs or the preferences of the people affected.'
+explanation: GRADE keeps certainty and recommendation strength apart. A panel also weighs benefits against harms, values, costs and feasibility, so solid evidence for a small, expensive benefit that people value differently can justify only a conditional recommendation.
+source:
+  repo: john1hsu/critical-thinking-graph
+  path: articles/evidence-and-information-literacy/grade-approach.md
+  commit: 141d4bf7ee29748fafe9913ee19f1e29b1c5ca36
+  blob: c29ee6252c4a6d24f03310bd7973ff73ed2d5a67
+concepts:
+- ct:grade-approach
+difficulty: 2
+created: '2026-12-07'
+status: active

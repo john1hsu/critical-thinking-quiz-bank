@@ -1,0 +1,19 @@
+id: ct-000796
+area: argumentation
+kind: counter
+topic: Argumentative theory of reasoning
+topic_type: Framework
+true_statement: Rather than asking authors to critique their own proposals, have someone else review them or make the author defend them to a sceptic, since people are laxer with their own arguments than with others'.
+false_statement: Rather than having someone else review a proposal, ask its author to critique it, since people are stricter with their own arguments than with others'.
+explanation: In choice-blindness experiments many people rejected their own earlier argument once it appeared to be someone else's, a pattern called selective laziness. Self-review is the weak spot; outside critics are the remedy.
+source:
+  repo: john1hsu/critical-thinking-graph
+  path: articles/argumentation/argumentative-theory-of-reasoning.md
+  commit: 141d4bf7ee29748fafe9913ee19f1e29b1c5ca36
+  blob: c3a583ecea02192f07390598781bf9dce76965e0
+concepts:
+- ct:argumentative-theory-of-reasoning
+- ct:trouche-2016-selective-laziness-study
+difficulty: 2
+created: '2026-12-07'
+status: active

@@ -1,0 +1,21 @@
+id: ct-000809
+area: debiasing-and-metacognition
+kind: figure
+topic: Calibration training
+topic_type: Technique
+true_statement: A 2017 analysis of a multiyear geopolitical forecasting tournament found a one-hour training module cut forecasters' overconfidence from about 4.3 to 2.0 percentage points.
+false_statement: A 2017 analysis of a multiyear geopolitical forecasting tournament found a one-hour training module cut forecasters' overconfidence from about 14 to 12 percentage points.
+explanation: Moore and colleagues found the brief module roughly halved overconfidence, from about 4.3 to 2.0 points, with no sign of fading over the year. The forecasters started fairly well calibrated, so their overconfidence was a few points, not double digits.
+as_of: '2017'
+source:
+  repo: john1hsu/critical-thinking-graph
+  path: articles/debiasing-and-metacognition/calibration-training.md
+  commit: 141d4bf7ee29748fafe9913ee19f1e29b1c5ca36
+  blob: 6f20b6cb2a0a5cff2bf5ceb4a7c4cf9946027902
+concepts:
+- ct:calibration-training
+- ct:geopolitical-forecasting
+- ct:overconfidence-effect
+difficulty: 3
+created: '2026-12-07'
+status: active

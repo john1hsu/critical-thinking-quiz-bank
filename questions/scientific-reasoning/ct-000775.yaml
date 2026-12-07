@@ -1,0 +1,18 @@
+id: ct-000775
+area: scientific-reasoning
+kind: counter
+topic: Ad hoc hypothesis
+topic_type: Concept
+true_statement: When someone adds an assumption to rescue a forecast that just failed, ask whether anything besides that failure supports it; if the anomaly is its only evidence, the rescue is ad hoc.
+false_statement: When someone adds an assumption to rescue a forecast that just failed, ask only whether it makes the failed result fit; if it does, the rescue is legitimate.
+explanation: Any invented assumption can make a failed result fit, so fit proves nothing. The tell-tale feature of an ad hoc hypothesis is that its sole support is the very anomaly it was brought in to explain away.
+source:
+  repo: john1hsu/critical-thinking-graph
+  path: articles/scientific-reasoning/ad-hoc-hypothesis.md
+  commit: 141d4bf7ee29748fafe9913ee19f1e29b1c5ca36
+  blob: 1d6460573fd9675a09d807f84149795671b13409
+concepts:
+- ct:ad-hoc-hypothesis
+difficulty: 2
+created: '2026-12-07'
+status: active

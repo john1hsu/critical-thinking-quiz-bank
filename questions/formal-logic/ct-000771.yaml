@@ -1,0 +1,19 @@
+id: ct-000771
+area: formal-logic
+kind: scenario
+topic: Truth tree
+topic_type: Technique
+true_statement: Testing "the delay came from the supplier or the courier, so it came from both", a reviewer builds a truth tree and finds a finished open branch where the supplier is at fault and the courier isn't. That branch is a counterexample, so the argument is invalid.
+false_statement: Testing "the delay came from the supplier or the courier, so it came from both", a reviewer builds a truth tree and finds a finished open branch where the supplier is at fault and the courier isn't. That branch is a contradiction, so the argument is valid.
+explanation: A branch closes only when it holds a sentence and its negation; a finished open branch describes a case where the premise is true and the conclusion false. Validity needs every branch to close, so one open branch is enough to show invalidity.
+source:
+  repo: john1hsu/critical-thinking-graph
+  path: articles/formal-logic/truth-tree.md
+  commit: 141d4bf7ee29748fafe9913ee19f1e29b1c5ca36
+  blob: 46f4a8acd107f89eaf2751f742f0b47d178ac802
+concepts:
+- ct:truth-tree
+- ct:validity
+difficulty: 2
+created: '2026-12-07'
+status: active

@@ -1,0 +1,18 @@
+id: ct-000787
+area: heuristics-and-dual-process
+kind: counter
+topic: Processing fluency
+topic_type: Phenomenon
+true_statement: Before a panel compares rival bids, have them put into one common format, so that whichever is easier to read doesn't come across as more credible or its vendor as more competent.
+false_statement: Before a panel compares rival bids, let each vendor keep its own format, since a polished, easy-to-read bid is a fair signal of which vendor will deliver.
+explanation: Fluent material and its source tend to be judged more favourably, but layout and plain wording say little about delivery. A common format stops presentation from deciding the outcome.
+source:
+  repo: john1hsu/critical-thinking-graph
+  path: articles/heuristics-and-dual-process/processing-fluency.md
+  commit: 141d4bf7ee29748fafe9913ee19f1e29b1c5ca36
+  blob: f04dbde6a7f1ea9227f3b545219a137bc383a5be
+concepts:
+- ct:processing-fluency
+difficulty: 2
+created: '2026-12-07'
+status: active

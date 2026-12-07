@@ -1,0 +1,21 @@
+id: ct-000810
+area: history-and-thinkers
+kind: counter
+topic: Peter Wason
+topic_type: Person
+true_statement: When testing your guess at the rule behind a pattern, try cases your guess forbids, not just ones it allows; Wason, drawing on Popper, argued this eliminative habit can be taught.
+false_statement: When testing your guess at the rule behind a pattern, try only cases your guess allows; Wason, drawing on Popper, argued that piling up confirming cases is what eliminates rival rules.
+explanation: Wason's 2-4-6 participants mostly proposed triples that fitted their own guess, so they never met evidence that it was too narrow. Following Popper, he argued for deliberately trying what the hypothesis rules out, since confirming cases cannot eliminate rivals.
+source:
+  repo: john1hsu/critical-thinking-graph
+  path: articles/history-and-thinkers/peter-wason.md
+  commit: 141d4bf7ee29748fafe9913ee19f1e29b1c5ca36
+  blob: bae8ea0338f174f9a17e6edfe7142d4d65225f0a
+concepts:
+- ct:peter-wason
+- ct:karl-popper
+- ct:hypothesis-testing
+- ct:wason-1960-rule-discovery-study
+difficulty: 2
+created: '2026-12-07'
+status: active

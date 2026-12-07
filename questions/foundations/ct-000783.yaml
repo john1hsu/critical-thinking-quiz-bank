@@ -1,0 +1,19 @@
+id: ct-000783
+area: foundations
+kind: scenario
+topic: Conductive argument
+topic_type: ReasoningMode
+true_statement: Weighing two job offers, a designer notes that offer A pays more and has a shorter commute, admits offer B has the better title, and judges that pay and commute outweigh it. Her reasoning is a conductive argument.
+false_statement: Weighing two job offers, a designer notes that offer A pays more and has a shorter commute, admits offer B has the better title, and judges that pay and commute outweigh it. Her reasoning is an inductive argument.
+explanation: Several separately relevant reasons about one case, with a counter-consideration stated openly and judged outweighed, is the pro-and-con form of conduction. Induction would project from other cases or a general pattern, and she appeals to neither.
+source:
+  repo: john1hsu/critical-thinking-graph
+  path: articles/foundations/conductive-argument.md
+  commit: 141d4bf7ee29748fafe9913ee19f1e29b1c5ca36
+  blob: 7c79e9b4824c0906944e92c372df68a87449a902
+concepts:
+- ct:conductive-argument
+- ct:inductive-reasoning
+difficulty: 2
+created: '2026-12-07'
+status: active

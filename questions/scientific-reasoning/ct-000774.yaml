@@ -1,0 +1,19 @@
+id: ct-000774
+area: scientific-reasoning
+kind: scenario
+topic: Ad hoc hypothesis
+topic_type: Concept
+true_statement: A forecasting lead predicted a loyalty scheme would raise repeat purchases. When it didn't, she said that quarter's customers were unusually disloyal, offered no way to check this, and kept her model. That is an ad hoc hypothesis.
+false_statement: A forecasting lead predicted a loyalty scheme would raise repeat purchases. When it didn't, she said that quarter's customers were unusually disloyal, offered no way to check this, and kept her model. That is a no true Scotsman.
+explanation: The disloyal-customers claim was invented after the failure, has no support beyond it and predicts nothing checkable, the marks of an ad hoc rescue. A no true Scotsman would instead redefine a category, such as 'real customers', to exclude the counterexample.
+source:
+  repo: john1hsu/critical-thinking-graph
+  path: articles/scientific-reasoning/ad-hoc-hypothesis.md
+  commit: 141d4bf7ee29748fafe9913ee19f1e29b1c5ca36
+  blob: 1d6460573fd9675a09d807f84149795671b13409
+concepts:
+- ct:ad-hoc-hypothesis
+- ct:no-true-scotsman
+difficulty: 2
+created: '2026-12-07'
+status: active

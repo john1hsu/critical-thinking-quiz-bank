@@ -1,0 +1,20 @@
+id: ct-000842
+area: evidence-and-information-literacy
+kind: figure
+topic: Peer review
+topic_type: Method
+true_statement: In a 2008 BMJ trial, peer reviewers given papers seeded with nine major methodological errors found fewer than three of them on average.
+false_statement: In a 2008 BMJ trial, peer reviewers given papers seeded with nine major methodological errors found about seven of them on average.
+explanation: Reviewers caught only a minority of the planted errors, and short training packages improved detection only slightly. Reviewers see a write-up rather than the raw data, so peer review is a weak error filter, not a guarantee.
+as_of: '2008'
+source:
+  repo: john1hsu/critical-thinking-graph
+  path: articles/evidence-and-information-literacy/peer-review.md
+  commit: 141d4bf7ee29748fafe9913ee19f1e29b1c5ca36
+  blob: 72c1b380453726414976ba67cb762633faeefabf
+concepts:
+- ct:peer-review
+- ct:schroter-2008-reviewer-error-detection-trial
+difficulty: 3
+created: '2026-12-07'
+status: active

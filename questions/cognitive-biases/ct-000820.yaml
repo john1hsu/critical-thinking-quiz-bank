@@ -1,0 +1,18 @@
+id: ct-000820
+area: cognitive-biases
+kind: counter
+topic: Dunning-Kruger effect
+topic_type: CognitiveBias
+true_statement: Before concluding from a chart that low scorers "don't know what they don't know", check whether it just sorts people by score and plots their error, since that format can show the pattern from random noise.
+false_statement: Before concluding from a chart that low scorers "don't know what they don't know", check that it sorts people by score and plots their error, since that format filters random noise out of the pattern.
+explanation: Random-number simulations showed that quartile charts and plots of error against score can produce a Dunning-Kruger-like picture from noise alone. That format is a reason for caution, not a guarantee of a real effect.
+source:
+  repo: john1hsu/critical-thinking-graph
+  path: articles/cognitive-biases/dunning-kruger-effect.md
+  commit: 141d4bf7ee29748fafe9913ee19f1e29b1c5ca36
+  blob: a6b36a43686d118e9fa062c2fe62029b58843c51
+concepts:
+- ct:dunning-kruger-effect
+difficulty: 3
+created: '2026-12-07'
+status: active

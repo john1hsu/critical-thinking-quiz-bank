@@ -1,0 +1,19 @@
+id: ct-000837
+area: decision-making
+kind: scenario
+topic: Day reconstruction method
+topic_type: Method
+true_statement: To compare two office layouts, HR asks staff to write out yesterday's workday as episodes with start and end times, then rate how they felt in each one. That is the day reconstruction method.
+false_statement: To compare two office layouts, HR asks staff to write out yesterday's workday as episodes with start and end times, then rate how they felt in each one. That is the experience sampling method.
+explanation: Rebuilding the previous day episode by episode and rating each afterwards is the DRM. Experience sampling instead prompts people several times during the day for real-time ratings, the costlier benchmark the DRM approximates.
+source:
+  repo: john1hsu/critical-thinking-graph
+  path: articles/decision-making/day-reconstruction-method.md
+  commit: 141d4bf7ee29748fafe9913ee19f1e29b1c5ca36
+  blob: 645f2b654247ce8d428273b7044edef207b224ea
+concepts:
+- ct:day-reconstruction-method
+- ct:experience-sampling-method
+difficulty: 2
+created: '2026-12-07'
+status: active

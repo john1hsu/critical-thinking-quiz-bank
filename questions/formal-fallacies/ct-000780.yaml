@@ -1,0 +1,19 @@
+id: ct-000780
+area: formal-fallacies
+kind: scenario
+topic: Commutation of conditionals
+topic_type: FormalFallacy
+true_statement: The office rule says, "If a meeting room is booked, its screen is switched on." A facilities manager concludes, "So if a room's screen is on, it's booked." That inference commutes the conditional.
+false_statement: The office rule says, "If a meeting room is booked, its screen is switched on." A facilities manager concludes, "So if a room's screen is on, it's booked." That inference affirms the consequent.
+explanation: The tell is that the conclusion is itself an if-then that reuses the premise's clauses in reverse order. Affirming the consequent would need an extra premise that some room's screen is on and would conclude outright that the room is booked.
+source:
+  repo: john1hsu/critical-thinking-graph
+  path: articles/formal-fallacies/commutation-of-conditionals.md
+  commit: 141d4bf7ee29748fafe9913ee19f1e29b1c5ca36
+  blob: 3ce3ca968aae6b7056cf0db459916b691ec90db1
+concepts:
+- ct:commutation-of-conditionals
+- ct:affirming-the-consequent
+difficulty: 2
+created: '2026-12-07'
+status: active

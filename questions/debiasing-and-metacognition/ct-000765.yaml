@@ -1,0 +1,19 @@
+id: ct-000765
+area: debiasing-and-metacognition
+kind: scenario
+topic: Trading experience
+topic_type: Technique
+true_statement: Before selling the firm's surplus vans, a fleet manager first runs several small, real sales and swaps of minor equipment so that letting go of assets becomes routine. That is trading experience used as a debiasing step.
+false_statement: Before selling the firm's surplus vans, a fleet manager first runs several small, real sales and swaps of minor equipment so that letting go of assets becomes routine. That is broad bracketing used as a debiasing step.
+explanation: The defining feature is repeated, real practice at giving things up before the high-stakes exchange, as in the forced-trade design. Broad bracketing concerns how choices are grouped and evaluated together, not practice at trading.
+source:
+  repo: john1hsu/critical-thinking-graph
+  path: articles/debiasing-and-metacognition/trading-experience.md
+  commit: 141d4bf7ee29748fafe9913ee19f1e29b1c5ca36
+  blob: ddcaa16e1c8e975ac4c72e7bef655516b3801ae1
+concepts:
+- ct:trading-experience
+- ct:broad-bracketing
+difficulty: 2
+created: '2026-12-07'
+status: active

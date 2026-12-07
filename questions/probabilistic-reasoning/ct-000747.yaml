@@ -1,0 +1,20 @@
+id: ct-000747
+area: probabilistic-reasoning
+kind: definition
+topic: Probabilistic fallacy
+topic_type: Concept
+true_statement: A probabilistic fallacy is not an invalid deductive form, unlike a formal fallacy, and unlike most informal fallacies it has a precise yardstick, since the right answer can usually be calculated.
+false_statement: 'A probabilistic fallacy is a kind of formal fallacy: its error is an invalid deductive form, which is why the right answer can usually be calculated.'
+explanation: The error is breaking the rules of probability, not using an invalid deductive pattern, so it isn't a formal fallacy. What sets it apart from most informal fallacies is that probability theory gives a calculable correct answer to measure the judgment against.
+source:
+  repo: john1hsu/critical-thinking-graph
+  path: articles/probabilistic-reasoning/probabilistic-fallacy.md
+  commit: 141d4bf7ee29748fafe9913ee19f1e29b1c5ca36
+  blob: bd6ff510d9a08bb108d9113834e8e9e5a2d8483b
+concepts:
+- ct:probabilistic-fallacy
+- ct:formal-fallacy
+- ct:informal-fallacy
+difficulty: 2
+created: '2026-12-07'
+status: active

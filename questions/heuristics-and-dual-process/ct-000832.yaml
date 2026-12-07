@@ -1,0 +1,20 @@
+id: ct-000832
+area: heuristics-and-dual-process
+kind: mechanism
+topic: Ease-of-retrieval effect
+topic_type: Phenomenon
+true_statement: On Schwarz's account, hard recall weakens a judgment only when people read the difficulty as a sign that examples are scarce; in his 1991 studies, giving them another reason for the difficulty made the effect vanish.
+false_statement: On Schwarz's account, hard recall weakens a judgment simply because fewer examples get retrieved; in his 1991 studies, giving people another reason for the difficulty left the effect unchanged.
+explanation: The proposed mechanism is an inference from the felt experience, filtered through a naive theory of memory. When a misattribution manipulation offered another cause for the difficulty, the effect disappeared, which the amount-recalled account cannot explain.
+source:
+  repo: john1hsu/critical-thinking-graph
+  path: articles/heuristics-and-dual-process/ease-of-retrieval-effect.md
+  commit: 141d4bf7ee29748fafe9913ee19f1e29b1c5ca36
+  blob: 67c288ae62a8c92611abbadb5468396d44c0eb54
+concepts:
+- ct:ease-of-retrieval-effect
+- ct:norbert-schwarz
+- ct:schwarz-1991-assertiveness-recall-experiments
+difficulty: 3
+created: '2026-12-07'
+status: active

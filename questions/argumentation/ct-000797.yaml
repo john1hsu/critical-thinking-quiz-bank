@@ -1,0 +1,20 @@
+id: ct-000797
+area: argumentation
+kind: evidence
+topic: Argumentative theory of reasoning
+topic_type: Framework
+true_statement: The philosopher Sinan Dogramaci argued in 2020 that the argumentative theory's key premise, that getting others to adopt your beliefs is an evolutionary advantage, was never established, and he doubted myside bias supports it.
+false_statement: The philosopher Sinan Dogramaci argued in 2020 that the argumentative theory's key premise, that getting others to adopt your beliefs is an evolutionary advantage, was well established, and he took myside bias as strong support.
+explanation: 'Dogramaci is a critic: he disputed the evolutionary premise and the weight put on myside bias. Together with much of the supporting experimental work coming from the theory''s proponents, that is why its status is contested.'
+source:
+  repo: john1hsu/critical-thinking-graph
+  path: articles/argumentation/argumentative-theory-of-reasoning.md
+  commit: 141d4bf7ee29748fafe9913ee19f1e29b1c5ca36
+  blob: c3a583ecea02192f07390598781bf9dce76965e0
+concepts:
+- ct:argumentative-theory-of-reasoning
+- ct:dogramaci-2020-function-of-reasoning
+- ct:myside-bias
+difficulty: 3
+created: '2026-12-07'
+status: active

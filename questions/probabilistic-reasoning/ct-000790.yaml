@@ -1,0 +1,19 @@
+id: ct-000790
+area: probabilistic-reasoning
+kind: counter
+topic: Contingency table
+topic_type: Technique
+true_statement: 'To weaken a causal illusion when presenting pilot results, show a contingency table''s counts as icons rather than bare numbers: in a 2025 study, icon tables reduced the illusion while numeric tables did not.'
+false_statement: 'To weaken a causal illusion when presenting pilot results, show a contingency table''s counts as bare numbers rather than icons: in a 2025 study, numeric tables reduced the illusion while icon tables did not.'
+explanation: Barreiro and colleagues found icon-based tables and frequency trees weakened causal illusions compared with trial-by-trial data, but numeric tables did not. So the table's layout alone isn't enough; how the counts are shown matters, and the false version reverses which format helped.
+source:
+  repo: john1hsu/critical-thinking-graph
+  path: articles/probabilistic-reasoning/contingency-table.md
+  commit: 141d4bf7ee29748fafe9913ee19f1e29b1c5ca36
+  blob: 4d3dc37d59ff031b42316a7f6b97e2fcd9acb6c2
+concepts:
+- ct:contingency-table
+- ct:causal-illusion
+difficulty: 2
+created: '2026-12-07'
+status: active

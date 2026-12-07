@@ -1,0 +1,20 @@
+id: ct-000833
+area: heuristics-and-dual-process
+kind: figure
+topic: Ease-of-retrieval effect
+topic_type: Phenomenon
+true_statement: Weingarten and Hutchinson's 2018 meta-analysis of 263 studies found a medium ease-of-retrieval effect, a correlation of about .25, which shrank after correcting for publication bias but stayed above zero.
+false_statement: Weingarten and Hutchinson's 2018 meta-analysis of 263 studies found a large ease-of-retrieval effect, a correlation of about .55, which kept its full size after correcting for publication bias.
+explanation: The pooled effect was medium and fell by roughly a quarter to a third once publication bias was corrected. Direct replications of the flagship study have since failed, so the effect remains contested.
+as_of: '2018'
+source:
+  repo: john1hsu/critical-thinking-graph
+  path: articles/heuristics-and-dual-process/ease-of-retrieval-effect.md
+  commit: 141d4bf7ee29748fafe9913ee19f1e29b1c5ca36
+  blob: 67c288ae62a8c92611abbadb5468396d44c0eb54
+concepts:
+- ct:ease-of-retrieval-effect
+- ct:weingarten-hutchinson-2018-ease-of-retrieval-meta-analysis
+difficulty: 3
+created: '2026-12-07'
+status: active

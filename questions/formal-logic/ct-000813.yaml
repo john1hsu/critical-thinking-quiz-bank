@@ -1,0 +1,19 @@
+id: ct-000813
+area: formal-logic
+kind: scenario
+topic: De re/de dicto distinction
+topic_type: Technique
+true_statement: An auditor says, "I believe someone in accounts payable is skimming," meaning only that the totals don't add up. Her manager asks which colleague she suspects. The manager has read her de dicto remark as de re.
+false_statement: An auditor says, "I believe someone in accounts payable is skimming," meaning only that the totals don't add up. Her manager asks which colleague she suspects. The manager has read her de re remark as de dicto.
+explanation: Meant narrowly, the remark reports only her belief that some skimming is going on, which is the de dicto reading. Asking which person she suspects assumes the wide, de re reading, that there is a particular colleague she believes is skimming.
+source:
+  repo: john1hsu/critical-thinking-graph
+  path: articles/formal-logic/de-re-de-dicto-distinction.md
+  commit: 141d4bf7ee29748fafe9913ee19f1e29b1c5ca36
+  blob: 150637315af640ad47c640f8bacab1a30794edae
+concepts:
+- ct:de-re-de-dicto-distinction
+- ct:quantifier-scope
+difficulty: 2
+created: '2026-12-07'
+status: active

@@ -1,0 +1,19 @@
+id: ct-000778
+area: cognitive-biases
+kind: counter
+topic: Myside bias
+topic_type: CognitiveBias
+true_statement: To check a verdict for myside bias, keep the evidence identical but make it about the other side's proposal, and see whether your verdict changes.
+false_statement: To check a verdict for myside bias, keep the proposal identical but reverse what the evidence found, and see whether your verdict changes.
+explanation: Swapping whose side the same evidence concerns, as in the car-ban study, isolates the pull of allegiance. Reversing the evidence should change any fair verdict, so a change there shows nothing about bias.
+source:
+  repo: john1hsu/critical-thinking-graph
+  path: articles/cognitive-biases/myside-bias.md
+  commit: 141d4bf7ee29748fafe9913ee19f1e29b1c5ca36
+  blob: 698d3de3c6f800d9fd1cd972691cd1180a245db5
+concepts:
+- ct:myside-bias
+- ct:stanovich-west-2008-dangerous-car-study
+difficulty: 2
+created: '2026-12-07'
+status: active

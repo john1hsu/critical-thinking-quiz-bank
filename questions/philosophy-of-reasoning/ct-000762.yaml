@@ -1,0 +1,18 @@
+id: ct-000762
+area: philosophy-of-reasoning
+kind: scenario
+topic: Testimony
+topic_type: Concept
+true_statement: On her first day, a new hire is told by a colleague that expense claims go through the travel portal, and she believes it without knowing his track record. An anti-reductionist would count her belief as justified, since nothing gives her reason to doubt him.
+false_statement: On her first day, a new hire is told by a colleague that expense claims go through the travel portal, and she believes it without knowing his track record. A local reductionist would count her belief as justified, since nothing gives her reason to doubt him.
+explanation: Anti-reductionism grants a default entitlement to believe what we are told unless something counts against it. Local reductionism demands positive reasons to trust this speaker on this occasion, which she lacks, so on that view the belief is unjustified.
+source:
+  repo: john1hsu/critical-thinking-graph
+  path: articles/philosophy-of-reasoning/testimony.md
+  commit: 141d4bf7ee29748fafe9913ee19f1e29b1c5ca36
+  blob: 201e610311608b315a9298a97008dfaf7eb97974
+concepts:
+- ct:testimony
+difficulty: 2
+created: '2026-12-07'
+status: active

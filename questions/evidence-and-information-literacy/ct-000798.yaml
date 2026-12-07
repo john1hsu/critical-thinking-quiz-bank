@@ -1,0 +1,18 @@
+id: ct-000798
+area: evidence-and-information-literacy
+kind: scenario
+topic: Technique rebuttal
+topic_type: Technique
+true_statement: In a planning meeting, someone opposes a new scheduling tool because nobody can promise it will never cause a missed shift. A colleague replies that no option, including the current rota, could meet that bar. That is a technique rebuttal.
+false_statement: In a planning meeting, someone opposes a new scheduling tool because nobody can promise it will never cause a missed shift. A colleague replies that no option, including the current rota, could meet that bar. That is a topic rebuttal.
+explanation: The reply cites no facts about the tool; it exposes the move itself, an impossible standard that cannot tell any option apart. A topic rebuttal would instead correct the claim with evidence, such as the tool's record of missed shifts elsewhere.
+source:
+  repo: john1hsu/critical-thinking-graph
+  path: articles/evidence-and-information-literacy/technique-rebuttal.md
+  commit: 141d4bf7ee29748fafe9913ee19f1e29b1c5ca36
+  blob: 32c67eb3dfd20b16e99824063d8750a3a2872054
+concepts:
+- ct:technique-rebuttal
+difficulty: 2
+created: '2026-12-07'
+status: active

@@ -1,0 +1,19 @@
+id: ct-000846
+area: philosophy-of-reasoning
+kind: scenario
+topic: Conversational implicature
+topic_type: Concept
+true_statement: A reference letter calls a candidate "new to the field but eager to learn". The contrast signalled by "but" is a conventional implicature, since it rides on the word's meaning whatever the context.
+false_statement: A reference letter calls a candidate "new to the field but eager to learn". The contrast signalled by "but" is a conversational implicature, since the reader works it out by assuming the writer is cooperating.
+explanation: 'Grice separated contrasts carried by words like "but" from conversational implicatures: "but" signals contrast in any setting, so no reasoning about the maxims is needed. Conversational implicatures, such as "some" suggesting "not all", come from assuming cooperation in context.'
+source:
+  repo: john1hsu/critical-thinking-graph
+  path: articles/philosophy-of-reasoning/conversational-implicature.md
+  commit: 141d4bf7ee29748fafe9913ee19f1e29b1c5ca36
+  blob: a5c2c6fe57913b2cb077228c1fb7a55187e32262
+concepts:
+- ct:conversational-implicature
+- ct:implicature
+difficulty: 2
+created: '2026-12-07'
+status: active

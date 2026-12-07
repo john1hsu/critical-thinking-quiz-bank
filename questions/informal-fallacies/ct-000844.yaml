@@ -1,0 +1,19 @@
+id: ct-000844
+area: informal-fallacies
+kind: counter
+topic: Fallacy of division
+topic_type: InformalFallacy
+true_statement: When a department is blamed for a failed project, say whether the blame is meant for the department as a unit or for each member, since collective responsibility doesn't automatically pass to every individual.
+false_statement: When a department is blamed for a failed project, give each member an equal share of the blame, since collective responsibility automatically passes to every individual who belongs to it.
+explanation: Govier's remedy is to make the intended reading of a collective claim explicit, because a group can be responsible as a unit without every member sharing the fault. Splitting the blame equally assumes exactly the whole-to-part transfer that the fallacy of division warns against.
+source:
+  repo: john1hsu/critical-thinking-graph
+  path: articles/informal-fallacies/fallacy-of-division.md
+  commit: 141d4bf7ee29748fafe9913ee19f1e29b1c5ca36
+  blob: 3bf6ee927259f984d691050bd5e5b15b610e1152
+concepts:
+- ct:fallacy-of-division
+- ct:distributive-collective-distinction
+difficulty: 2
+created: '2026-12-07'
+status: active

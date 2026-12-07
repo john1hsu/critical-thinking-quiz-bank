@@ -1,0 +1,18 @@
+id: ct-000753
+area: argumentation
+kind: scenario
+topic: Argument reconstruction
+topic_type: Technique
+true_statement: 'A colleague writes, "The vendor missed three deadlines this year. Who would renew with a supplier like that?" In standard form, the question becomes the conclusion: we should not renew with this vendor.'
+false_statement: A colleague writes, "The vendor missed three deadlines this year. Who would renew with a supplier like that?" In standard form, the question is cut as noise, leaving the missed deadlines as the whole argument.
+explanation: 'Reconstruction restates rhetorical questions as the claims they make, and the conclusion is fixed by its logical role: the missed deadlines are offered in support of not renewing. Cutting the question as noise would throw away the very point the argument exists to make.'
+source:
+  repo: john1hsu/critical-thinking-graph
+  path: articles/argumentation/argument-reconstruction.md
+  commit: 141d4bf7ee29748fafe9913ee19f1e29b1c5ca36
+  blob: c4e1154c76806241870497e2caf0d08ff4379dde
+concepts:
+- ct:argument-reconstruction
+difficulty: 2
+created: '2026-12-07'
+status: active

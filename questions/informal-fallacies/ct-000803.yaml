@@ -1,0 +1,19 @@
+id: ct-000803
+area: informal-fallacies
+kind: mechanism
+topic: Fallacy of composition
+topic_type: InformalFallacy
+true_statement: In the paradox of thrift, if every household cuts spending to save more at the same time, total saving may not rise, because each household's lower spending is another household's lower income.
+false_statement: In the paradox of thrift, if every household cuts spending to save more at the same time, total saving rises by the sum of their extra savings, because each household's saving adds to the total independently.
+explanation: Saving more works for one household, but when all do it at once their spending cuts become each other's lost income, so aggregate saving can stall. Treating the whole economy like one big household, as the false version does, is exactly the fallacy of composition.
+source:
+  repo: john1hsu/critical-thinking-graph
+  path: articles/informal-fallacies/fallacy-of-composition.md
+  commit: 141d4bf7ee29748fafe9913ee19f1e29b1c5ca36
+  blob: 799ccb26332f3ea328d4e1709a7fb7a3b9980184
+concepts:
+- ct:fallacy-of-composition
+- ct:paradox-of-thrift
+difficulty: 2
+created: '2026-12-07'
+status: active

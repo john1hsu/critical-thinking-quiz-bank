@@ -1,0 +1,20 @@
+id: ct-000768
+area: history-and-thinkers
+kind: counter
+topic: Minna Cheves Wilkins
+topic_type: Person
+true_statement: To check a deduction whose conclusion you care about, restate it with letters in place of its terms, as in Wilkins's symbolic condition, and judge the form before the topic.
+false_statement: To check a deduction whose conclusion you care about, restate it in familiar everyday terms, as in Wilkins's study, since familiar content strips out the pull of belief.
+explanation: Letters remove the topic, so belief can't tip the verdict. Familiar terms helped Wilkins's participants only when the content agreed with what they believed; content that clashed with belief made performance worse.
+source:
+  repo: john1hsu/critical-thinking-graph
+  path: articles/history-and-thinkers/minna-cheves-wilkins.md
+  commit: 141d4bf7ee29748fafe9913ee19f1e29b1c5ca36
+  blob: 405a48f72c61ebedd82594debfe85e52748e20e0
+concepts:
+- ct:minna-cheves-wilkins
+- ct:belief-bias
+- ct:validity
+difficulty: 2
+created: '2026-12-07'
+status: active

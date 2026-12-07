@@ -1,0 +1,19 @@
+id: ct-000777
+area: cognitive-biases
+kind: scenario
+topic: Myside bias
+topic_type: CognitiveBias
+true_statement: Asked to list arguments for and against keeping the four-day week she proposed, a manager writes nine for and two against. That lopsided list is myside bias.
+false_statement: Asked to list arguments for and against keeping the four-day week she proposed, a manager writes nine for and two against. That lopsided list is belief bias.
+explanation: Generating far more arguments for one's own stance than against it is the asymmetry Perkins first measured as myside bias. Belief bias is judging whether an argument is logically valid by how believable its conclusion is, which this task never asks.
+source:
+  repo: john1hsu/critical-thinking-graph
+  path: articles/cognitive-biases/myside-bias.md
+  commit: 141d4bf7ee29748fafe9913ee19f1e29b1c5ca36
+  blob: 698d3de3c6f800d9fd1cd972691cd1180a245db5
+concepts:
+- ct:myside-bias
+- ct:belief-bias
+difficulty: 2
+created: '2026-12-07'
+status: active

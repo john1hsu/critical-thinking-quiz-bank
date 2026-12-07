@@ -1,0 +1,20 @@
+id: ct-000767
+area: debiasing-and-metacognition
+kind: mechanism
+topic: Trading experience
+topic_type: Technique
+true_statement: Engelmann and Hollard explain the effect of trading practice mainly by reduced uncertainty about the act of trading itself, rather than about which of two goods one prefers.
+false_statement: Engelmann and Hollard explain the effect of trading practice mainly by reduced uncertainty about which of two goods one prefers, rather than about the act of trading itself.
+explanation: They separated choice uncertainty from trade uncertainty, such as doubts about whether a deal is fair or will be regretted, and found that practice at giving goods away removed the asymmetry. The false version swaps the two kinds of uncertainty.
+source:
+  repo: john1hsu/critical-thinking-graph
+  path: articles/debiasing-and-metacognition/trading-experience.md
+  commit: 141d4bf7ee29748fafe9913ee19f1e29b1c5ca36
+  blob: ddcaa16e1c8e975ac4c72e7bef655516b3801ae1
+concepts:
+- ct:trading-experience
+- ct:trade-uncertainty
+- ct:engelmann-hollard-2010-forced-trade-experiment
+difficulty: 3
+created: '2026-12-07'
+status: active

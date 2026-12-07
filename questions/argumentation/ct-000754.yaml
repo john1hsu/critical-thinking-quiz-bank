@@ -1,0 +1,19 @@
+id: ct-000754
+area: argumentation
+kind: counter
+topic: Argument reconstruction
+topic_type: Technique
+true_statement: If a passage supports more than one reasonable reconstruction, record the alternatives instead of forcing one, since readers' reconstructions differ where the text leaves room for interpretation.
+false_statement: If a passage supports more than one reasonable reconstruction, keep only the one giving the strongest argument, since readers' reconstructions should converge on the most charitable reading.
+explanation: Reconstruction is interpretation, so when the text genuinely allows several structures the honest move is to lay them out and evaluate each. Quietly keeping only the strongest risks building a better argument than the arguer made, the over-charitable error.
+source:
+  repo: john1hsu/critical-thinking-graph
+  path: articles/argumentation/argument-reconstruction.md
+  commit: 141d4bf7ee29748fafe9913ee19f1e29b1c5ca36
+  blob: c4e1154c76806241870497e2caf0d08ff4379dde
+concepts:
+- ct:argument-reconstruction
+- ct:principle-of-charity
+difficulty: 2
+created: '2026-12-07'
+status: active

@@ -1,0 +1,19 @@
+id: ct-000772
+area: formal-logic
+kind: counter
+topic: Truth tree
+topic_type: Technique
+true_statement: When a truth tree reaches "some approver signed this", give that approver a name not yet on the branch, since the one who signed may be someone new.
+false_statement: When a truth tree reaches "some approver signed this", give that approver a name already on the branch, since the one who signed is most likely someone mentioned before.
+explanation: An existential sentence must be instantiated with a fresh name, because reusing an existing one assumes, without warrant, that the object is one already discussed. It is universal sentences that are applied to every name already on the branch.
+source:
+  repo: john1hsu/critical-thinking-graph
+  path: articles/formal-logic/truth-tree.md
+  commit: 141d4bf7ee29748fafe9913ee19f1e29b1c5ca36
+  blob: 46f4a8acd107f89eaf2751f742f0b47d178ac802
+concepts:
+- ct:truth-tree
+- ct:predicate-logic
+difficulty: 3
+created: '2026-12-07'
+status: active

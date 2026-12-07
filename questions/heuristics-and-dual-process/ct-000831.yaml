@@ -1,0 +1,18 @@
+id: ct-000831
+area: heuristics-and-dual-process
+kind: counter
+topic: Ease-of-retrieval effect
+topic_type: Phenomenon
+true_statement: When a staff survey asks people to list examples before rating something, check how many it asks for, since the number of examples requested can itself shift the ratings.
+false_statement: When a staff survey asks people to list examples before rating something, ask for as many as possible, since more examples give people more evidence and so make the ratings more reliable.
+explanation: Being asked for many examples can feel hard, and that difficulty may be read as a sign the examples are scarce. The effect is contested in replications, but survey reviewers are still advised to notice the number requested.
+source:
+  repo: john1hsu/critical-thinking-graph
+  path: articles/heuristics-and-dual-process/ease-of-retrieval-effect.md
+  commit: 141d4bf7ee29748fafe9913ee19f1e29b1c5ca36
+  blob: 67c288ae62a8c92611abbadb5468396d44c0eb54
+concepts:
+- ct:ease-of-retrieval-effect
+difficulty: 2
+created: '2026-12-07'
+status: active

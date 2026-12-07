@@ -1,0 +1,19 @@
+id: ct-000789
+area: probabilistic-reasoning
+kind: scenario
+topic: Contingency table
+topic_type: Technique
+true_statement: A lead credits a time-management course because 24 of the 30 staff who took it hit their targets. A 2 × 2 table shows 48 of the 60 who skipped it hit target too, so the data show no link between the course and hitting targets.
+false_statement: A lead credits a time-management course because 24 of the 30 staff who took it hit their targets. A 2 × 2 table shows 48 of the 60 who skipped it hit target too, so the data show a strong link between the course and hitting targets.
+explanation: Both rows give the same rate, 80%, so the difference in outcome rates with and without the course is zero. The lead looked only at the striking cell of course-takers who succeeded; the table puts the comparison row beside it.
+source:
+  repo: john1hsu/critical-thinking-graph
+  path: articles/probabilistic-reasoning/contingency-table.md
+  commit: 141d4bf7ee29748fafe9913ee19f1e29b1c5ca36
+  blob: 4d3dc37d59ff031b42316a7f6b97e2fcd9acb6c2
+concepts:
+- ct:contingency-table
+- ct:causal-illusion
+difficulty: 2
+created: '2026-12-07'
+status: active

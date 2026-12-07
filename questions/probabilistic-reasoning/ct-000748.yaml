@@ -1,0 +1,19 @@
+id: ct-000748
+area: probabilistic-reasoning
+kind: counter
+topic: Probabilistic fallacy
+topic_type: Concept
+true_statement: When an expert reports what a forensic match shows, the recommended discipline is to state how probable the match is under each competing proposition and leave the probability of the propositions to the fact finder.
+false_statement: When an expert reports what a forensic match shows, the recommended discipline is to state how probable each competing proposition is given the match and leave the probability of the match to the fact finder.
+explanation: Reporting the evidence's probability under each proposition is the likelihood-ratio approach, and it keeps the expert from transposing the conditional. Stating how probable the propositions themselves are is exactly the judgment the fact finder should make, and it invites the swap the discipline is meant to prevent.
+source:
+  repo: john1hsu/critical-thinking-graph
+  path: articles/probabilistic-reasoning/probabilistic-fallacy.md
+  commit: 141d4bf7ee29748fafe9913ee19f1e29b1c5ca36
+  blob: bd6ff510d9a08bb108d9113834e8e9e5a2d8483b
+concepts:
+- ct:probabilistic-fallacy
+- ct:likelihood-ratio
+difficulty: 2
+created: '2026-12-07'
+status: active

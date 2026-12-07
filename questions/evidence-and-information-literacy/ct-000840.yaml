@@ -1,0 +1,19 @@
+id: ct-000840
+area: evidence-and-information-literacy
+kind: scenario
+topic: Peer review
+topic_type: Method
+true_statement: A manager waves away a study a colleague cites because one journal rejected it before another published it. Treating that rejection as strong evidence the study is flawed overrates peer review, since reviewers' verdicts can be inconsistent.
+false_statement: A manager waves away a study a colleague cites because one journal rejected it before another published it. Treating that rejection as strong evidence the study is flawed is sound, since reviewers' verdicts on a paper are highly consistent.
+explanation: When Peters and Ceci resubmitted published papers under invented names, eight of the nine that went unrecognised were rejected, often for serious flaws. Acceptance or rejection is weak evidence on its own; the question to ask is what the study's methods actually show.
+source:
+  repo: john1hsu/critical-thinking-graph
+  path: articles/evidence-and-information-literacy/peer-review.md
+  commit: 141d4bf7ee29748fafe9913ee19f1e29b1c5ca36
+  blob: 72c1b380453726414976ba67cb762633faeefabf
+concepts:
+- ct:peer-review
+- ct:peters-ceci-1982-resubmission-study
+difficulty: 2
+created: '2026-12-07'
+status: active

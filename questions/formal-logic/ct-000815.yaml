@@ -1,0 +1,19 @@
+id: ct-000815
+area: formal-logic
+kind: origin
+topic: De re/de dicto distinction
+topic_type: Technique
+true_statement: The de re/de dicto distinction is usually credited to Peter Abelard, who used de sensu and de rebus readings of modal sentences in the early twelfth century.
+false_statement: The de re/de dicto distinction is usually credited to William of Champeaux, who used de sensu and de rebus readings of modal sentences in the early twelfth century.
+explanation: Binini reports that credit usually goes to Abelard, whose Dialectica is the only systematic treatment. Earlier masters, possibly including William of Champeaux, argued over the problems behind it but are not usually credited with the distinction.
+source:
+  repo: john1hsu/critical-thinking-graph
+  path: articles/formal-logic/de-re-de-dicto-distinction.md
+  commit: 141d4bf7ee29748fafe9913ee19f1e29b1c5ca36
+  blob: 150637315af640ad47c640f8bacab1a30794edae
+concepts:
+- ct:de-re-de-dicto-distinction
+- ct:peter-abelard
+difficulty: 2
+created: '2026-12-07'
+status: active

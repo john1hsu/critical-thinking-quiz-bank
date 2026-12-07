@@ -1,0 +1,18 @@
+id: ct-000799
+area: evidence-and-information-literacy
+kind: counter
+topic: Technique rebuttal
+topic_type: Technique
+true_statement: If you must answer misleading claims in a field you don't know well, learn the handful of tactics that recur across topics, since exposing a tactic doesn't require keeping up with the subject's research.
+false_statement: If you must answer misleading claims in a field you don't know well, stick to correcting the facts, since exposing a tactic demands deeper subject expertise than a topic rebuttal does.
+explanation: Tactics such as cherry-picking, fake experts and impossible standards repeat across subjects, so naming them transfers to fields where you lack expertise. Topic rebuttals are the ones that need you to track a large, changing literature.
+source:
+  repo: john1hsu/critical-thinking-graph
+  path: articles/evidence-and-information-literacy/technique-rebuttal.md
+  commit: 141d4bf7ee29748fafe9913ee19f1e29b1c5ca36
+  blob: 32c67eb3dfd20b16e99824063d8750a3a2872054
+concepts:
+- ct:technique-rebuttal
+difficulty: 2
+created: '2026-12-07'
+status: active

@@ -1,0 +1,19 @@
+id: ct-000793
+area: decision-making
+kind: counter
+topic: Weighted additive rule
+topic_type: Technique
+true_statement: If you have no sound basis for setting fine weights, put equal weights on standardised scores; Dawes found such improper linear models usually predict nearly as well as optimised weights and better than expert judges.
+false_statement: If you have no sound basis for setting fine weights, rely on an expert's overall judgment instead; Dawes found improper equal-weight models usually predict worse than expert judges.
+explanation: Dawes showed that once the right attributes and their directions are chosen, a simple equal-weight sum beats people integrating the same cues in their heads. The hard part is picking the attributes, not fine-tuning the weights.
+source:
+  repo: john1hsu/critical-thinking-graph
+  path: articles/decision-making/weighted-additive-rule.md
+  commit: 141d4bf7ee29748fafe9913ee19f1e29b1c5ca36
+  blob: 26d75beb40c291a71ba9d5feadd505b540510b68
+concepts:
+- ct:weighted-additive-rule
+- ct:the-robust-beauty-of-improper-linear-models
+difficulty: 2
+created: '2026-12-07'
+status: active

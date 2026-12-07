@@ -1,0 +1,19 @@
+id: ct-000801
+area: informal-fallacies
+kind: scenario
+topic: Fallacy of composition
+topic_type: InformalFallacy
+true_statement: Each item on an office refit list costs under $200, so the facilities lead tells finance the whole refit is a small purchase that needs no sign-off. That is the fallacy of composition.
+false_statement: Each item on an office refit list costs under $200, so the facilities lead tells finance the whole refit is a small purchase that needs no sign-off. That is a hasty generalization.
+explanation: Being a small purchase is true of each item but not of the refit, because the costs add up; moving from every part to the whole they form is composition. Hasty generalization would infer from a few sampled cases to all members of a class, but here every item was checked and the conclusion is about the total.
+source:
+  repo: john1hsu/critical-thinking-graph
+  path: articles/informal-fallacies/fallacy-of-composition.md
+  commit: 141d4bf7ee29748fafe9913ee19f1e29b1c5ca36
+  blob: 799ccb26332f3ea328d4e1709a7fb7a3b9980184
+concepts:
+- ct:fallacy-of-composition
+- ct:hasty-generalization
+difficulty: 2
+created: '2026-12-07'
+status: active

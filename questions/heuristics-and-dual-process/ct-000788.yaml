@@ -1,0 +1,20 @@
+id: ct-000788
+area: heuristics-and-dual-process
+kind: evidence
+topic: Processing fluency
+topic_type: Phenomenon
+true_statement: Pooled replications found that printing tricky maths problems in hard-to-read fonts slowed answers slightly but left solution rates unchanged, so deliberate disfluency isn't a supported debiasing trick.
+false_statement: Pooled replications found that printing tricky maths problems in hard-to-read fonts raised solution rates, most of all for people of higher cognitive ability, making disfluency a useful debiasing trick.
+explanation: When the original disfluent-font study was pooled with 16 replications, response times rose a little but accuracy did not, and no moderator, cognitive ability included, revealed a benefit. Fluency affects judgment, but adding disfluency doesn't make reasoning better.
+source:
+  repo: john1hsu/critical-thinking-graph
+  path: articles/heuristics-and-dual-process/processing-fluency.md
+  commit: 141d4bf7ee29748fafe9913ee19f1e29b1c5ca36
+  blob: f04dbde6a7f1ea9227f3b545219a137bc383a5be
+concepts:
+- ct:processing-fluency
+- ct:meyer-2015-disfluent-fonts-replication
+- ct:cognitive-reflection-test
+difficulty: 3
+created: '2026-12-07'
+status: active

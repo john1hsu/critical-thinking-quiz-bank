@@ -1,0 +1,18 @@
+id: ct-000805
+area: philosophy-of-reasoning
+kind: counter
+topic: Conditional perfection
+topic_type: Phenomenon
+true_statement: When a requirement names one of several ways to qualify, add "this is one way, not the only way", because readers tend to hear a bare "if" as naming the only route.
+false_statement: When a requirement names one of several ways to qualify, write it with "only if", because readers tend to hear a bare "if" as naming one route among several.
+explanation: Listeners often perfect "if" into "if and only if", so a one-of-several condition needs an explicit cancellation. "Only if" is for when the condition really is the only route, and the false version also gets the usual misreading the wrong way round.
+source:
+  repo: john1hsu/critical-thinking-graph
+  path: articles/philosophy-of-reasoning/conditional-perfection.md
+  commit: 141d4bf7ee29748fafe9913ee19f1e29b1c5ca36
+  blob: c01ae0ab678da167bc430406c39805c5f9ca293d
+concepts:
+- ct:conditional-perfection
+difficulty: 2
+created: '2026-12-07'
+status: active

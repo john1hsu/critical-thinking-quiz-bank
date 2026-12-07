@@ -1,0 +1,20 @@
+id: ct-000825
+area: formal-fallacies
+kind: scenario
+topic: Argument from fallacy
+topic_type: FormalFallacy
+true_statement: In a design review, an engineer argues the old database should be replaced, mainly by calling its original architect careless. A colleague rightly calls this an ad hominem, then concludes the database should be kept. That last step is the argument from fallacy.
+false_statement: In a design review, an engineer argues the old database should be replaced, mainly by calling its original architect careless. A colleague rightly calls this an ad hominem, then concludes the database should be kept. That last step is an argument from ignorance.
+explanation: The colleague found a real flaw in the case offered, but a bad argument for replacing the database is no reason to keep it; inferring that a conclusion is false from a flaw in the argument for it is the argument from fallacy. An argument from ignorance rests on an absence of evidence, whereas here an actual argument was made and found faulty.
+source:
+  repo: john1hsu/critical-thinking-graph
+  path: articles/formal-fallacies/argument-from-fallacy.md
+  commit: 141d4bf7ee29748fafe9913ee19f1e29b1c5ca36
+  blob: 51e57a68370c1ad4b4cd0d5e579e571f6570254c
+concepts:
+- ct:argument-from-fallacy
+- ct:ad-hominem
+- ct:argument-from-ignorance
+difficulty: 2
+created: '2026-12-07'
+status: active

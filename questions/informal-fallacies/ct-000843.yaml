@@ -1,0 +1,19 @@
+id: ct-000843
+area: informal-fallacies
+kind: scenario
+topic: Fallacy of division
+topic_type: InformalFallacy
+true_statement: A school is ranked the best in its district, so a parent concludes that their child's new teacher there must be one of the district's best teachers. That is the fallacy of division.
+false_statement: A school is ranked the best in its district, so a parent concludes that their child's new teacher there must be one of the district's best teachers. That is the fallacy of composition.
+explanation: The inference runs from the school as a whole down to one of its members, the direction of division; a top ranking can come from some staff and strengths while other teachers are average. Composition runs the other way, from the parts to the whole they form.
+source:
+  repo: john1hsu/critical-thinking-graph
+  path: articles/informal-fallacies/fallacy-of-division.md
+  commit: 141d4bf7ee29748fafe9913ee19f1e29b1c5ca36
+  blob: 3bf6ee927259f984d691050bd5e5b15b610e1152
+concepts:
+- ct:fallacy-of-division
+- ct:fallacy-of-composition
+difficulty: 2
+created: '2026-12-07'
+status: active

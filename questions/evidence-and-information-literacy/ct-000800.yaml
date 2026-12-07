@@ -1,0 +1,19 @@
+id: ct-000800
+area: evidence-and-information-literacy
+kind: evidence
+topic: Technique rebuttal
+topic_type: Technique
+true_statement: In Schmid and Betsch's six experiments, topic and technique rebuttals each cut a science denier's influence by similar amounts, and combining the two added nothing measurable.
+false_statement: In Schmid and Betsch's six experiments, topic and technique rebuttals each cut a science denier's influence by similar amounts, and combining the two roughly doubled the benefit of either alone.
+explanation: Both rebuttal types helped about equally and using both gave no measurable extra gain. The results were also weaker for climate than vaccination and rest on self-reported attitudes in online samples, which is why the evidence is rated mixed.
+source:
+  repo: john1hsu/critical-thinking-graph
+  path: articles/evidence-and-information-literacy/technique-rebuttal.md
+  commit: 141d4bf7ee29748fafe9913ee19f1e29b1c5ca36
+  blob: 32c67eb3dfd20b16e99824063d8750a3a2872054
+concepts:
+- ct:technique-rebuttal
+- ct:schmid-betsch-2019-rebutting-science-denialism
+difficulty: 3
+created: '2026-12-07'
+status: active

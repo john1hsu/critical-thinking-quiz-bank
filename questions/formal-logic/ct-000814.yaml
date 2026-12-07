@@ -1,0 +1,18 @@
+id: ct-000814
+area: formal-logic
+kind: counter
+topic: De re/de dicto distinction
+topic_type: Technique
+true_statement: From "the recruiter wants to hire the best-qualified applicant", infer that there is someone she wants to hire only if the report is read de re; on the de dicto reading that step fails.
+false_statement: From "the recruiter wants to hire the best-qualified applicant", infer that there is someone she wants to hire only if the report is read de dicto; on the de re reading that step fails.
+explanation: Existential generalisation is safe only on the de re reading, which is about a particular person. Read de dicto, the report is about how she describes her goal, and she may have no particular applicant in mind.
+source:
+  repo: john1hsu/critical-thinking-graph
+  path: articles/formal-logic/de-re-de-dicto-distinction.md
+  commit: 141d4bf7ee29748fafe9913ee19f1e29b1c5ca36
+  blob: 150637315af640ad47c640f8bacab1a30794edae
+concepts:
+- ct:de-re-de-dicto-distinction
+difficulty: 3
+created: '2026-12-07'
+status: active

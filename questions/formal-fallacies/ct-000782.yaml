@@ -1,0 +1,19 @@
+id: ct-000782
+area: formal-fallacies
+kind: figure
+topic: Commutation of conditionals
+topic_type: FormalFallacy
+true_statement: In Klauer, Stahl and Erdfelder's 2007 model of the selection task, reading a rule in reverse was estimated at about 10-18% for "if" rules in control groups but over half for "only if" rules.
+false_statement: In Klauer, Stahl and Erdfelder's 2007 model of the selection task, reading a rule in reverse was estimated at over half for "if" rules in control groups but about 10-18% for "only if" rules.
+explanation: Reverse readings were far more common when a rule was worded with "only if", showing that treating a conditional as running backwards is sensitive to wording. These are model estimates for one task, not head counts of people committing the fallacy.
+as_of: '2007'
+source:
+  repo: john1hsu/critical-thinking-graph
+  path: articles/formal-fallacies/commutation-of-conditionals.md
+  commit: 141d4bf7ee29748fafe9913ee19f1e29b1c5ca36
+  blob: 3ce3ca968aae6b7056cf0db459916b691ec90db1
+concepts:
+- ct:commutation-of-conditionals
+difficulty: 3
+created: '2026-12-07'
+status: active

@@ -1,7 +1,7 @@
 {
  "version": 1,
- "count": 742,
- "active": 742,
+ "count": 842,
+ "active": 842,
  "questions": [
   {
    "id": "ct-000001",
@@ -12034,6 +12034,1611 @@
    "difficulty": 2,
    "status": "active",
    "source": "https://john1hsu.github.io/critical-thinking-graph/a/motte-and-bailey.html"
+  },
+  {
+   "id": "ct-000747",
+   "area": "probabilistic-reasoning",
+   "kind": "definition",
+   "topic": "Probabilistic fallacy",
+   "t": "A probabilistic fallacy is not an invalid deductive form, unlike a formal fallacy, and unlike most informal fallacies it has a precise yardstick, since the right answer can usually be calculated.",
+   "f": "A probabilistic fallacy is a kind of formal fallacy: its error is an invalid deductive form, which is why the right answer can usually be calculated.",
+   "x": "The error is breaking the rules of probability, not using an invalid deductive pattern, so it isn't a formal fallacy. What sets it apart from most informal fallacies is that probability theory gives a calculable correct answer to measure the judgment against.",
+   "concepts": [
+    "ct:probabilistic-fallacy",
+    "ct:formal-fallacy",
+    "ct:informal-fallacy"
+   ],
+   "difficulty": 2,
+   "status": "active",
+   "source": "https://john1hsu.github.io/critical-thinking-graph/a/probabilistic-fallacy.html"
+  },
+  {
+   "id": "ct-000748",
+   "area": "probabilistic-reasoning",
+   "kind": "counter",
+   "topic": "Probabilistic fallacy",
+   "t": "When an expert reports what a forensic match shows, the recommended discipline is to state how probable the match is under each competing proposition and leave the probability of the propositions to the fact finder.",
+   "f": "When an expert reports what a forensic match shows, the recommended discipline is to state how probable each competing proposition is given the match and leave the probability of the match to the fact finder.",
+   "x": "Reporting the evidence's probability under each proposition is the likelihood-ratio approach, and it keeps the expert from transposing the conditional. Stating how probable the propositions themselves are is exactly the judgment the fact finder should make, and it invites the swap the discipline is meant to prevent.",
+   "concepts": [
+    "ct:probabilistic-fallacy",
+    "ct:likelihood-ratio"
+   ],
+   "difficulty": 2,
+   "status": "active",
+   "source": "https://john1hsu.github.io/critical-thinking-graph/a/probabilistic-fallacy.html"
+  },
+  {
+   "id": "ct-000749",
+   "area": "probabilistic-reasoning",
+   "kind": "evidence",
+   "topic": "Probabilistic fallacy",
+   "t": "Gigerenzer argued that many so-called probabilistic fallacies are judged against a narrow Bayesian norm for single events, a norm that frequentist statisticians would reject.",
+   "f": "Gigerenzer argued that many so-called probabilistic fallacies are judged against a narrow frequentist norm for long runs, a norm that Bayesian statisticians would reject.",
+   "x": "His critique was that the yardstick itself is disputed: a probability for a single event is a Bayesian notion that frequentists would not accept, and he reported the errors shrinking when questions were put in frequency terms. The false version reverses which school supplies the norm and which rejects it.",
+   "concepts": [
+    "ct:probabilistic-fallacy",
+    "ct:gerd-gigerenzer",
+    "ct:bayesian-reasoning"
+   ],
+   "difficulty": 3,
+   "status": "active",
+   "source": "https://john1hsu.github.io/critical-thinking-graph/a/probabilistic-fallacy.html"
+  },
+  {
+   "id": "ct-000750",
+   "area": "decision-making",
+   "kind": "scenario",
+   "topic": "Decision theory",
+   "t": "A procurement lead ranks supplier A above B and B above C, yet also prefers C to A. Her preferences break transitivity, and the money-pump argument says she could be led through trades that lose money for certain.",
+   "f": "A procurement lead ranks supplier A above B and B above C, yet also prefers C to A. Her preferences break the independence axiom, and the money-pump argument says she could be led through trades that lose money for certain.",
+   "x": "A preference cycle across three options is the mark of intransitivity, and the money pump exploits exactly that cycle. Independence is the axiom Allais-style choices between gambles violate; nothing here involves gambles or shared outcomes.",
+   "concepts": [
+    "ct:decision-theory"
+   ],
+   "difficulty": 2,
+   "status": "active",
+   "source": "https://john1hsu.github.io/critical-thinking-graph/a/decision-theory.html"
+  },
+  {
+   "id": "ct-000751",
+   "area": "decision-making",
+   "kind": "counter",
+   "topic": "Decision theory",
+   "t": "If your beliefs about a supplier's reliability are too vague for one probability, imprecise probabilism lets you hold a set of probability functions and pick the option whose worst expected utility is highest.",
+   "f": "If your beliefs about a supplier's reliability are too vague for one probability, imprecise probabilism lets you hold a set of probability functions and pick the option whose best expected utility is highest.",
+   "x": "Maximin expected utility, one response to ambiguity, judges each option by its worst-case expected utility across the set of probability functions. Choosing by the best case would ignore the very uncertainty the set is meant to capture.",
+   "concepts": [
+    "ct:decision-theory",
+    "ct:expected-utility-theory"
+   ],
+   "difficulty": 3,
+   "status": "active",
+   "source": "https://john1hsu.github.io/critical-thinking-graph/a/decision-theory.html"
+  },
+  {
+   "id": "ct-000752",
+   "area": "decision-making",
+   "kind": "origin",
+   "topic": "Decision theory",
+   "t": "Leonard Savage's The Foundations of Statistics (1954) derived both a probability function and a utility function from preferences over acts, treated as functions from states of the world to outcomes.",
+   "f": "John von Neumann and Oskar Morgenstern's 1944 theorem derived both a probability function and a utility function from preferences over acts, treated as functions from states of the world to outcomes.",
+   "x": "Von Neumann and Morgenstern's 1944 theorem represented preferences over lotteries by an expected utility function. Savage's 1954 book went further, recovering a probability function as well as utilities from preferences over acts.",
+   "concepts": [
+    "ct:decision-theory",
+    "ct:theory-of-games-and-economic-behavior"
+   ],
+   "difficulty": 3,
+   "status": "active",
+   "source": "https://john1hsu.github.io/critical-thinking-graph/a/decision-theory.html"
+  },
+  {
+   "id": "ct-000753",
+   "area": "argumentation",
+   "kind": "scenario",
+   "topic": "Argument reconstruction",
+   "t": "A colleague writes, \"The vendor missed three deadlines this year. Who would renew with a supplier like that?\" In standard form, the question becomes the conclusion: we should not renew with this vendor.",
+   "f": "A colleague writes, \"The vendor missed three deadlines this year. Who would renew with a supplier like that?\" In standard form, the question is cut as noise, leaving the missed deadlines as the whole argument.",
+   "x": "Reconstruction restates rhetorical questions as the claims they make, and the conclusion is fixed by its logical role: the missed deadlines are offered in support of not renewing. Cutting the question as noise would throw away the very point the argument exists to make.",
+   "concepts": [
+    "ct:argument-reconstruction"
+   ],
+   "difficulty": 2,
+   "status": "active",
+   "source": "https://john1hsu.github.io/critical-thinking-graph/a/argument-reconstruction.html"
+  },
+  {
+   "id": "ct-000754",
+   "area": "argumentation",
+   "kind": "counter",
+   "topic": "Argument reconstruction",
+   "t": "If a passage supports more than one reasonable reconstruction, record the alternatives instead of forcing one, since readers' reconstructions differ where the text leaves room for interpretation.",
+   "f": "If a passage supports more than one reasonable reconstruction, keep only the one giving the strongest argument, since readers' reconstructions should converge on the most charitable reading.",
+   "x": "Reconstruction is interpretation, so when the text genuinely allows several structures the honest move is to lay them out and evaluate each. Quietly keeping only the strongest risks building a better argument than the arguer made, the over-charitable error.",
+   "concepts": [
+    "ct:argument-reconstruction",
+    "ct:principle-of-charity"
+   ],
+   "difficulty": 2,
+   "status": "active",
+   "source": "https://john1hsu.github.io/critical-thinking-graph/a/argument-reconstruction.html"
+  },
+  {
+   "id": "ct-000755",
+   "area": "argumentation",
+   "kind": "definition",
+   "topic": "Argument reconstruction",
+   "t": "A standardized list of numbered premises and a conclusion doesn't show how the premises support it, such as whether they are linked or independent, so it is often paired with a diagram.",
+   "f": "A standardized list of numbered premises and a conclusion shows how the premises support it, including whether they are linked or independent, so a diagram adds nothing beyond layout.",
+   "x": "Standard form states an argument's components but not their inferential links; an argument map shows which premises work together and which stand alone. That is why the two are treated as complementary rather than interchangeable.",
+   "concepts": [
+    "ct:argument-reconstruction",
+    "ct:argument-mapping"
+   ],
+   "difficulty": 2,
+   "status": "active",
+   "source": "https://john1hsu.github.io/critical-thinking-graph/a/argument-reconstruction.html"
+  },
+  {
+   "id": "ct-000756",
+   "area": "evidence-and-information-literacy",
+   "kind": "scenario",
+   "topic": "GRADE approach",
+   "t": "A review of three small trials of a new rota tool reports a confidence interval running from a large cut in overtime to no effect at all. Under GRADE, that is a reason to rate certainty down for imprecision.",
+   "f": "A review of three small trials of a new rota tool reports a confidence interval running from a large cut in overtime to no effect at all. Under GRADE, that is a reason to rate certainty down for inconsistency.",
+   "x": "An interval wide enough to include both a meaningful benefit and no benefit is what GRADE calls imprecision. Inconsistency would mean the trials' results disagree with one another, which nothing in the situation describes.",
+   "concepts": [
+    "ct:grade-approach"
+   ],
+   "difficulty": 2,
+   "status": "active",
+   "source": "https://john1hsu.github.io/critical-thinking-graph/a/grade-approach.html"
+  },
+  {
+   "id": "ct-000757",
+   "area": "evidence-and-information-literacy",
+   "kind": "counter",
+   "topic": "GRADE approach",
+   "t": "Don't read a GRADE recommendation's strength straight off the certainty rating: high-certainty evidence can still yield a conditional recommendation when costs are high or informed people would choose differently.",
+   "f": "Read a GRADE recommendation's strength straight off the certainty rating: high-certainty evidence always yields a strong recommendation, whatever the costs or the preferences of the people affected.",
+   "x": "GRADE keeps certainty and recommendation strength apart. A panel also weighs benefits against harms, values, costs and feasibility, so solid evidence for a small, expensive benefit that people value differently can justify only a conditional recommendation.",
+   "concepts": [
+    "ct:grade-approach"
+   ],
+   "difficulty": 2,
+   "status": "active",
+   "source": "https://john1hsu.github.io/critical-thinking-graph/a/grade-approach.html"
+  },
+  {
+   "id": "ct-000758",
+   "area": "evidence-and-information-literacy",
+   "kind": "evidence",
+   "topic": "GRADE approach",
+   "t": "The 2013 study finding that raters using GRADE agree far more than raters judging by intuition used trained raters on prepared materials, so agreement in everyday guideline panels may be lower.",
+   "f": "The 2013 study finding that raters using GRADE agree far more than raters judging by intuition used ordinary guideline panels on live questions, so its agreement levels carry over directly to everyday practice.",
+   "x": "The reproducibility evidence for GRADE comes from trained raters working on prepared materials. That setting is kinder than a typical panel's, so it supports GRADE's reliability without showing that real panels agree as well.",
+   "concepts": [
+    "ct:grade-approach",
+    "ct:mustafa-2013-grade-reliability-study"
+   ],
+   "difficulty": 3,
+   "status": "active",
+   "source": "https://john1hsu.github.io/critical-thinking-graph/a/grade-approach.html"
+  },
+  {
+   "id": "ct-000759",
+   "area": "informal-fallacies",
+   "kind": "scenario",
+   "topic": "Fallacy of ambiguity",
+   "t": "A director's email says, \"We shouldn't cut the training budget this quarter.\" Reading it aloud with heavy stress on \"this quarter\", a colleague tells the team the director plans cuts next quarter. That is the fallacy of accent.",
+   "f": "A director's email says, \"We shouldn't cut the training budget this quarter.\" Reading it aloud with heavy stress on \"this quarter\", a colleague tells the team the director plans cuts next quarter. That is amphiboly.",
+   "x": "The words and their grammar are unchanged; the new meaning comes only from where the stress falls, which is the mark of accent. Amphiboly would need the sentence's structure itself to allow two readings, such as a phrase that can be grouped two ways.",
+   "concepts": [
+    "ct:fallacy-of-ambiguity",
+    "ct:fallacy-of-accent",
+    "ct:amphiboly"
+   ],
+   "difficulty": 2,
+   "status": "active",
+   "source": "https://john1hsu.github.io/critical-thinking-graph/a/fallacy-of-ambiguity.html"
+  },
+  {
+   "id": "ct-000760",
+   "area": "informal-fallacies",
+   "kind": "counter",
+   "topic": "Fallacy of ambiguity",
+   "t": "Before charging a colleague's argument with a fallacy of ambiguity, look for a single fair reading under which it holds, since whoever alleges a fallacy carries the burden of showing it.",
+   "f": "Before charging a colleague's argument with a fallacy of ambiguity, ask them to prove none of their key terms has a second reading, since the arguer carries the burden once a fallacy is alleged.",
+   "x": "The burden sits with the critic: attaching a fallacy name is no substitute for examining the passage, and charity means first seeking one sensible reading that makes the case work. Demanding that the arguer rule out every second reading turns the burden the wrong way round.",
+   "concepts": [
+    "ct:fallacy-of-ambiguity",
+    "ct:principle-of-charity"
+   ],
+   "difficulty": 2,
+   "status": "active",
+   "source": "https://john1hsu.github.io/critical-thinking-graph/a/fallacy-of-ambiguity.html"
+  },
+  {
+   "id": "ct-000761",
+   "area": "informal-fallacies",
+   "kind": "origin",
+   "topic": "Fallacy of ambiguity",
+   "t": "Aristotle traced the fallacies that depend on language to a mismatch between words and things: names are finite while things are unlimited, so one name must cover several meanings.",
+   "f": "Aristotle traced the fallacies that depend on language to a mismatch between words and things: things are finite while names are unlimited, so one thing must go by several names.",
+   "x": "In the Sophistical Refutations the shortage is on the side of words: a limited stock of names has to stretch over unlimited things, so some names carry several senses and mislead people who treat names as stand-ins for things. The reversed version describes synonyms, which create no ambiguity.",
+   "concepts": [
+    "ct:fallacy-of-ambiguity",
+    "ct:aristotle",
+    "ct:sophistical-refutations"
+   ],
+   "difficulty": 2,
+   "status": "active",
+   "source": "https://john1hsu.github.io/critical-thinking-graph/a/fallacy-of-ambiguity.html"
+  },
+  {
+   "id": "ct-000762",
+   "area": "philosophy-of-reasoning",
+   "kind": "scenario",
+   "topic": "Testimony",
+   "t": "On her first day, a new hire is told by a colleague that expense claims go through the travel portal, and she believes it without knowing his track record. An anti-reductionist would count her belief as justified, since nothing gives her reason to doubt him.",
+   "f": "On her first day, a new hire is told by a colleague that expense claims go through the travel portal, and she believes it without knowing his track record. A local reductionist would count her belief as justified, since nothing gives her reason to doubt him.",
+   "x": "Anti-reductionism grants a default entitlement to believe what we are told unless something counts against it. Local reductionism demands positive reasons to trust this speaker on this occasion, which she lacks, so on that view the belief is unjustified.",
+   "concepts": [
+    "ct:testimony"
+   ],
+   "difficulty": 2,
+   "status": "active",
+   "source": "https://john1hsu.github.io/critical-thinking-graph/a/testimony.html"
+  },
+  {
+   "id": "ct-000763",
+   "area": "philosophy-of-reasoning",
+   "kind": "counter",
+   "topic": "Testimony",
+   "t": "When a trusted colleague passes on a surprising claim, still check whether it is plausible and fits what you already know, since vigilance toward testimony works on the content as well as the speaker.",
+   "f": "When a trusted colleague passes on a surprising claim, checking her reliability is enough, since vigilance toward testimony works on who is speaking rather than on what is said.",
+   "x": "Epistemic vigilance, as Sperber and colleagues describe it, checks both the source and the message. A reliable speaker can still pass on something implausible, so coherence with what you know is a separate check.",
+   "concepts": [
+    "ct:testimony",
+    "ct:epistemic-vigilance"
+   ],
+   "difficulty": 2,
+   "status": "active",
+   "source": "https://john1hsu.github.io/critical-thinking-graph/a/testimony.html"
+  },
+  {
+   "id": "ct-000764",
+   "area": "philosophy-of-reasoning",
+   "kind": "origin",
+   "topic": "Testimony",
+   "t": "Against Hume, Thomas Reid argued that trust in what others say is a natural endowment rather than a lesson from experience, which is why young children rightly believe caregivers before checking anyone's record.",
+   "f": "Against Reid, David Hume argued that trust in what others say is a natural endowment rather than a lesson from experience, which is why young children rightly believe caregivers before checking anyone's record.",
+   "x": "Reid (1764) is the source of the anti-reductionist view. Hume held the opposite: we may rely on testimony only because experience shows reports tend to match the facts, so testimonial justification reduces to perception, memory and induction.",
+   "concepts": [
+    "ct:testimony",
+    "ct:thomas-reid",
+    "ct:david-hume"
+   ],
+   "difficulty": 2,
+   "status": "active",
+   "source": "https://john1hsu.github.io/critical-thinking-graph/a/testimony.html"
+  },
+  {
+   "id": "ct-000765",
+   "area": "debiasing-and-metacognition",
+   "kind": "scenario",
+   "topic": "Trading experience",
+   "t": "Before selling the firm's surplus vans, a fleet manager first runs several small, real sales and swaps of minor equipment so that letting go of assets becomes routine. That is trading experience used as a debiasing step.",
+   "f": "Before selling the firm's surplus vans, a fleet manager first runs several small, real sales and swaps of minor equipment so that letting go of assets becomes routine. That is broad bracketing used as a debiasing step.",
+   "x": "The defining feature is repeated, real practice at giving things up before the high-stakes exchange, as in the forced-trade design. Broad bracketing concerns how choices are grouped and evaluated together, not practice at trading.",
+   "concepts": [
+    "ct:trading-experience",
+    "ct:broad-bracketing"
+   ],
+   "difficulty": 2,
+   "status": "active",
+   "source": "https://john1hsu.github.io/critical-thinking-graph/a/trading-experience.html"
+  },
+  {
+   "id": "ct-000766",
+   "area": "debiasing-and-metacognition",
+   "kind": "counter",
+   "topic": "Trading experience",
+   "t": "Finding that frequent traders show no gap between buying and selling prices doesn't by itself show trading removed it, since frequent traders may differ; List later assigned market experience at random to test this.",
+   "f": "Finding that frequent traders show no gap between buying and selling prices doesn't by itself show trading removed it, since frequent traders may differ; List later restricted his sample to professional dealers to test this.",
+   "x": "People who trade a lot may simply be people who never had much endowment effect, so the causal question needs experience assigned from outside. Studying only dealers would deepen the selection problem rather than solve it.",
+   "concepts": [
+    "ct:trading-experience",
+    "ct:list-2011-exogenous-market-experience",
+    "ct:john-a-list"
+   ],
+   "difficulty": 3,
+   "status": "active",
+   "source": "https://john1hsu.github.io/critical-thinking-graph/a/trading-experience.html"
+  },
+  {
+   "id": "ct-000767",
+   "area": "debiasing-and-metacognition",
+   "kind": "mechanism",
+   "topic": "Trading experience",
+   "t": "Engelmann and Hollard explain the effect of trading practice mainly by reduced uncertainty about the act of trading itself, rather than about which of two goods one prefers.",
+   "f": "Engelmann and Hollard explain the effect of trading practice mainly by reduced uncertainty about which of two goods one prefers, rather than about the act of trading itself.",
+   "x": "They separated choice uncertainty from trade uncertainty, such as doubts about whether a deal is fair or will be regretted, and found that practice at giving goods away removed the asymmetry. The false version swaps the two kinds of uncertainty.",
+   "concepts": [
+    "ct:trading-experience",
+    "ct:trade-uncertainty",
+    "ct:engelmann-hollard-2010-forced-trade-experiment"
+   ],
+   "difficulty": 3,
+   "status": "active",
+   "source": "https://john1hsu.github.io/critical-thinking-graph/a/trading-experience.html"
+  },
+  {
+   "id": "ct-000768",
+   "area": "history-and-thinkers",
+   "kind": "counter",
+   "topic": "Minna Cheves Wilkins",
+   "t": "To check a deduction whose conclusion you care about, restate it with letters in place of its terms, as in Wilkins's symbolic condition, and judge the form before the topic.",
+   "f": "To check a deduction whose conclusion you care about, restate it in familiar everyday terms, as in Wilkins's study, since familiar content strips out the pull of belief.",
+   "x": "Letters remove the topic, so belief can't tip the verdict. Familiar terms helped Wilkins's participants only when the content agreed with what they believed; content that clashed with belief made performance worse.",
+   "concepts": [
+    "ct:minna-cheves-wilkins",
+    "ct:belief-bias",
+    "ct:validity"
+   ],
+   "difficulty": 2,
+   "status": "active",
+   "source": "https://john1hsu.github.io/critical-thinking-graph/a/minna-cheves-wilkins.html"
+  },
+  {
+   "id": "ct-000769",
+   "area": "history-and-thinkers",
+   "kind": "evidence",
+   "topic": "Minna Cheves Wilkins",
+   "t": "In Wilkins's 1928 study, people handled syllogisms best in familiar terms, less well in letters such as 'all A are B', and worst when the content clashed with their beliefs.",
+   "f": "In Wilkins's 1928 study, people handled syllogisms best in letters such as 'all A are B', less well in familiar terms, and worst when the content clashed with their beliefs.",
+   "x": "Holding the logical form fixed, familiar content made the relations concrete and easiest to judge, symbolic letters came next, and belief-conflicting content was hardest. The two effects pull in opposite directions, which is why the study still matters.",
+   "concepts": [
+    "ct:minna-cheves-wilkins",
+    "ct:wilkins-1928-changed-material-monograph",
+    "ct:syllogism"
+   ],
+   "difficulty": 2,
+   "status": "active",
+   "source": "https://john1hsu.github.io/critical-thinking-graph/a/minna-cheves-wilkins.html"
+  },
+  {
+   "id": "ct-000770",
+   "area": "history-and-thinkers",
+   "kind": "origin",
+   "topic": "Minna Cheves Wilkins",
+   "t": "Wilkins's monograph is the earliest study usually cited for belief bias, but the term and the controlled design crossing validity with believability came later, from Evans, Barston and Pollard.",
+   "f": "Wilkins's monograph is the earliest study usually cited for belief bias, and it also introduced the term and the controlled design crossing validity with believability.",
+   "x": "Wilkins showed belief-conflicting content lowered performance, but later reviewers saw her generation's work as a precursor with weak controls. Evans, Barston and Pollard's 1983 experiments supplied the controlled paradigm that established belief bias.",
+   "concepts": [
+    "ct:minna-cheves-wilkins",
+    "ct:belief-bias",
+    "ct:evans-barston-pollard-1983-belief-bias-experiments"
+   ],
+   "difficulty": 2,
+   "status": "active",
+   "source": "https://john1hsu.github.io/critical-thinking-graph/a/minna-cheves-wilkins.html"
+  },
+  {
+   "id": "ct-000771",
+   "area": "formal-logic",
+   "kind": "scenario",
+   "topic": "Truth tree",
+   "t": "Testing \"the delay came from the supplier or the courier, so it came from both\", a reviewer builds a truth tree and finds a finished open branch where the supplier is at fault and the courier isn't. That branch is a counterexample, so the argument is invalid.",
+   "f": "Testing \"the delay came from the supplier or the courier, so it came from both\", a reviewer builds a truth tree and finds a finished open branch where the supplier is at fault and the courier isn't. That branch is a contradiction, so the argument is valid.",
+   "x": "A branch closes only when it holds a sentence and its negation; a finished open branch describes a case where the premise is true and the conclusion false. Validity needs every branch to close, so one open branch is enough to show invalidity.",
+   "concepts": [
+    "ct:truth-tree",
+    "ct:validity"
+   ],
+   "difficulty": 2,
+   "status": "active",
+   "source": "https://john1hsu.github.io/critical-thinking-graph/a/truth-tree.html"
+  },
+  {
+   "id": "ct-000772",
+   "area": "formal-logic",
+   "kind": "counter",
+   "topic": "Truth tree",
+   "t": "When a truth tree reaches \"some approver signed this\", give that approver a name not yet on the branch, since the one who signed may be someone new.",
+   "f": "When a truth tree reaches \"some approver signed this\", give that approver a name already on the branch, since the one who signed is most likely someone mentioned before.",
+   "x": "An existential sentence must be instantiated with a fresh name, because reusing an existing one assumes, without warrant, that the object is one already discussed. It is universal sentences that are applied to every name already on the branch.",
+   "concepts": [
+    "ct:truth-tree",
+    "ct:predicate-logic"
+   ],
+   "difficulty": 3,
+   "status": "active",
+   "source": "https://john1hsu.github.io/critical-thinking-graph/a/truth-tree.html"
+  },
+  {
+   "id": "ct-000773",
+   "area": "formal-logic",
+   "kind": "mechanism",
+   "topic": "Truth tree",
+   "t": "In predicate logic, truth trees are not a full decision procedure: a tree for \"everyone trusts someone\" can grow forever, even though a one-object model satisfies it.",
+   "f": "In predicate logic, truth trees are not a full decision procedure: a tree for \"everyone trusts someone\" can grow forever, because no finite model satisfies it.",
+   "x": "Each fresh name the existential rule introduces triggers another universal instance, which demands another fresh name, so the tree never finishes. A single object that trusts itself already makes the sentence true, so the endless tree reflects the rules, not a lack of small models.",
+   "concepts": [
+    "ct:truth-tree",
+    "ct:predicate-logic"
+   ],
+   "difficulty": 3,
+   "status": "active",
+   "source": "https://john1hsu.github.io/critical-thinking-graph/a/truth-tree.html"
+  },
+  {
+   "id": "ct-000774",
+   "area": "scientific-reasoning",
+   "kind": "scenario",
+   "topic": "Ad hoc hypothesis",
+   "t": "A forecasting lead predicted a loyalty scheme would raise repeat purchases. When it didn't, she said that quarter's customers were unusually disloyal, offered no way to check this, and kept her model. That is an ad hoc hypothesis.",
+   "f": "A forecasting lead predicted a loyalty scheme would raise repeat purchases. When it didn't, she said that quarter's customers were unusually disloyal, offered no way to check this, and kept her model. That is a no true Scotsman.",
+   "x": "The disloyal-customers claim was invented after the failure, has no support beyond it and predicts nothing checkable, the marks of an ad hoc rescue. A no true Scotsman would instead redefine a category, such as 'real customers', to exclude the counterexample.",
+   "concepts": [
+    "ct:ad-hoc-hypothesis",
+    "ct:no-true-scotsman"
+   ],
+   "difficulty": 2,
+   "status": "active",
+   "source": "https://john1hsu.github.io/critical-thinking-graph/a/ad-hoc-hypothesis.html"
+  },
+  {
+   "id": "ct-000775",
+   "area": "scientific-reasoning",
+   "kind": "counter",
+   "topic": "Ad hoc hypothesis",
+   "t": "When someone adds an assumption to rescue a forecast that just failed, ask whether anything besides that failure supports it; if the anomaly is its only evidence, the rescue is ad hoc.",
+   "f": "When someone adds an assumption to rescue a forecast that just failed, ask only whether it makes the failed result fit; if it does, the rescue is legitimate.",
+   "x": "Any invented assumption can make a failed result fit, so fit proves nothing. The tell-tale feature of an ad hoc hypothesis is that its sole support is the very anomaly it was brought in to explain away.",
+   "concepts": [
+    "ct:ad-hoc-hypothesis"
+   ],
+   "difficulty": 2,
+   "status": "active",
+   "source": "https://john1hsu.github.io/critical-thinking-graph/a/ad-hoc-hypothesis.html"
+  },
+  {
+   "id": "ct-000776",
+   "area": "scientific-reasoning",
+   "kind": "evidence",
+   "topic": "Ad hoc hypothesis",
+   "t": "Smid (2023) argues testability is the wrong test of ad hocness, since the Lorentz-FitzGerald contraction had testable consequences; he locates its flaw in removing a problem without explaining it.",
+   "f": "Smid (2023) argues testability is the right test of ad hocness, since the Lorentz-FitzGerald contraction had no testable consequences; he locates its flaw in that lack of testable content.",
+   "x": "Smid challenges Popper's criterion: the contraction, a standard ad hoc example, did yield testable consequences. On his account, an ad hoc fix makes a problem go away where an explanation could reasonably be demanded.",
+   "concepts": [
+    "ct:ad-hoc-hypothesis",
+    "ct:falsifiability"
+   ],
+   "difficulty": 3,
+   "status": "active",
+   "source": "https://john1hsu.github.io/critical-thinking-graph/a/ad-hoc-hypothesis.html"
+  },
+  {
+   "id": "ct-000777",
+   "area": "cognitive-biases",
+   "kind": "scenario",
+   "topic": "Myside bias",
+   "t": "Asked to list arguments for and against keeping the four-day week she proposed, a manager writes nine for and two against. That lopsided list is myside bias.",
+   "f": "Asked to list arguments for and against keeping the four-day week she proposed, a manager writes nine for and two against. That lopsided list is belief bias.",
+   "x": "Generating far more arguments for one's own stance than against it is the asymmetry Perkins first measured as myside bias. Belief bias is judging whether an argument is logically valid by how believable its conclusion is, which this task never asks.",
+   "concepts": [
+    "ct:myside-bias",
+    "ct:belief-bias"
+   ],
+   "difficulty": 2,
+   "status": "active",
+   "source": "https://john1hsu.github.io/critical-thinking-graph/a/myside-bias.html"
+  },
+  {
+   "id": "ct-000778",
+   "area": "cognitive-biases",
+   "kind": "counter",
+   "topic": "Myside bias",
+   "t": "To check a verdict for myside bias, keep the evidence identical but make it about the other side's proposal, and see whether your verdict changes.",
+   "f": "To check a verdict for myside bias, keep the proposal identical but reverse what the evidence found, and see whether your verdict changes.",
+   "x": "Swapping whose side the same evidence concerns, as in the car-ban study, isolates the pull of allegiance. Reversing the evidence should change any fair verdict, so a change there shows nothing about bias.",
+   "concepts": [
+    "ct:myside-bias",
+    "ct:stanovich-west-2008-dangerous-car-study"
+   ],
+   "difficulty": 2,
+   "status": "active",
+   "source": "https://john1hsu.github.io/critical-thinking-graph/a/myside-bias.html"
+  },
+  {
+   "id": "ct-000779",
+   "area": "cognitive-biases",
+   "kind": "evidence",
+   "topic": "Myside bias",
+   "t": "On informal reasoning tasks, myside bias shows correlations with intelligence near zero, while belief bias on formal syllogism tasks declines as ability rises.",
+   "f": "On informal reasoning tasks, myside bias declines as intelligence rises, while belief bias on formal syllogism tasks shows correlations with ability near zero.",
+   "x": "Stanovich, West and Toplak suggest formal tasks tell people to set beliefs aside, which abler people can do, while everyday tasks give no such cue. That is why the remedies for myside bias are procedural rather than simply thinking harder.",
+   "concepts": [
+    "ct:myside-bias",
+    "ct:belief-bias"
+   ],
+   "difficulty": 3,
+   "status": "active",
+   "source": "https://john1hsu.github.io/critical-thinking-graph/a/myside-bias.html"
+  },
+  {
+   "id": "ct-000780",
+   "area": "formal-fallacies",
+   "kind": "scenario",
+   "topic": "Commutation of conditionals",
+   "t": "The office rule says, \"If a meeting room is booked, its screen is switched on.\" A facilities manager concludes, \"So if a room's screen is on, it's booked.\" That inference commutes the conditional.",
+   "f": "The office rule says, \"If a meeting room is booked, its screen is switched on.\" A facilities manager concludes, \"So if a room's screen is on, it's booked.\" That inference affirms the consequent.",
+   "x": "The tell is that the conclusion is itself an if-then that reuses the premise's clauses in reverse order. Affirming the consequent would need an extra premise that some room's screen is on and would conclude outright that the room is booked.",
+   "concepts": [
+    "ct:commutation-of-conditionals",
+    "ct:affirming-the-consequent"
+   ],
+   "difficulty": 2,
+   "status": "active",
+   "source": "https://john1hsu.github.io/critical-thinking-graph/a/commutation-of-conditionals.html"
+  },
+  {
+   "id": "ct-000781",
+   "area": "formal-fallacies",
+   "kind": "counter",
+   "topic": "Commutation of conditionals",
+   "t": "If the only supported rule is \"if an order ships express, it arrives within two days\", the reversed conclusion you can validly offer is that an order taking longer than two days didn't ship express.",
+   "f": "If the only supported rule is \"if an order ships express, it arrives within two days\", the reversed conclusion you can validly offer is that an order not shipped express takes longer than two days.",
+   "x": "The contrapositive swaps the two clauses and negates both, and it is equivalent to the original rule. The false version negates both clauses without swapping them, the inverse, which the rule doesn't support because standard orders can also arrive fast.",
+   "concepts": [
+    "ct:commutation-of-conditionals",
+    "ct:contraposition"
+   ],
+   "difficulty": 2,
+   "status": "active",
+   "source": "https://john1hsu.github.io/critical-thinking-graph/a/commutation-of-conditionals.html"
+  },
+  {
+   "id": "ct-000782",
+   "area": "formal-fallacies",
+   "kind": "figure",
+   "topic": "Commutation of conditionals",
+   "t": "In Klauer, Stahl and Erdfelder's 2007 model of the selection task, reading a rule in reverse was estimated at about 10-18% for \"if\" rules in control groups but over half for \"only if\" rules.",
+   "f": "In Klauer, Stahl and Erdfelder's 2007 model of the selection task, reading a rule in reverse was estimated at over half for \"if\" rules in control groups but about 10-18% for \"only if\" rules.",
+   "x": "Reverse readings were far more common when a rule was worded with \"only if\", showing that treating a conditional as running backwards is sensitive to wording. These are model estimates for one task, not head counts of people committing the fallacy.",
+   "concepts": [
+    "ct:commutation-of-conditionals"
+   ],
+   "difficulty": 3,
+   "status": "active",
+   "source": "https://john1hsu.github.io/critical-thinking-graph/a/commutation-of-conditionals.html",
+   "asOf": "2007"
+  },
+  {
+   "id": "ct-000783",
+   "area": "foundations",
+   "kind": "scenario",
+   "topic": "Conductive argument",
+   "t": "Weighing two job offers, a designer notes that offer A pays more and has a shorter commute, admits offer B has the better title, and judges that pay and commute outweigh it. Her reasoning is a conductive argument.",
+   "f": "Weighing two job offers, a designer notes that offer A pays more and has a shorter commute, admits offer B has the better title, and judges that pay and commute outweigh it. Her reasoning is an inductive argument.",
+   "x": "Several separately relevant reasons about one case, with a counter-consideration stated openly and judged outweighed, is the pro-and-con form of conduction. Induction would project from other cases or a general pattern, and she appeals to neither.",
+   "concepts": [
+    "ct:conductive-argument",
+    "ct:inductive-reasoning"
+   ],
+   "difficulty": 2,
+   "status": "active",
+   "source": "https://john1hsu.github.io/critical-thinking-graph/a/conductive-argument.html"
+  },
+  {
+   "id": "ct-000784",
+   "area": "foundations",
+   "kind": "counter",
+   "topic": "Conductive argument",
+   "t": "When diagramming a pros-and-cons argument, make the \"on balance\" premise explicit, since the judgment that the pros outweigh the cons carries the real weight and is usually where people disagree.",
+   "f": "When diagramming a pros-and-cons argument, make the single strongest pro reason explicit, since the best reason for the conclusion carries the real weight and is usually where people disagree.",
+   "x": "Yu and Zenker point out that the outweighing judgment, not any one reason, decides a conductive argument, and two people can accept every stated reason yet weigh them differently. Highlighting only the strongest pro hides the balancing step that is actually in dispute.",
+   "concepts": [
+    "ct:conductive-argument"
+   ],
+   "difficulty": 2,
+   "status": "active",
+   "source": "https://john1hsu.github.io/critical-thinking-graph/a/conductive-argument.html"
+  },
+  {
+   "id": "ct-000785",
+   "area": "foundations",
+   "kind": "evidence",
+   "topic": "Conductive argument",
+   "t": "Whether conduction is a genuine third type of argument is disputed: Kevin Possin argues some supposed examples are really inductive, while J. Anthony Blair has defended the category.",
+   "f": "Whether conduction is a genuine third type of argument is disputed: J. Anthony Blair argues some supposed examples are really inductive, while Kevin Possin has defended the category.",
+   "x": "Possin's 2016 critique doubts conduction is a useful separate category, reading some cases as induction and others as parts of an ordinary position paper; Blair has defended the category against objections like his and Adler's. The false version reverses who attacks and who defends.",
+   "concepts": [
+    "ct:conductive-argument",
+    "ct:possin-2016-conductive-arguments-critique"
+   ],
+   "difficulty": 3,
+   "status": "active",
+   "source": "https://john1hsu.github.io/critical-thinking-graph/a/conductive-argument.html"
+  },
+  {
+   "id": "ct-000786",
+   "area": "heuristics-and-dual-process",
+   "kind": "scenario",
+   "topic": "Processing fluency",
+   "t": "In a retro, a team finds the slogan 'Small and steady keeps us ready' more convincing than the plain claim that small releases cut risk, though each was heard once. Taking the rhyme's ease as a sign of accuracy is processing fluency.",
+   "f": "In a retro, a team finds the slogan 'Small and steady keeps us ready' more convincing than the plain claim that small releases cut risk, though each was heard once. Taking the rhyme's ease as a sign of accuracy is the illusory truth effect.",
+   "x": "Rhyme makes a claim easier to process, and that ease gets read as accuracy: processing fluency. The illusory truth effect needs repetition, and here each version was heard only once.",
+   "concepts": [
+    "ct:processing-fluency",
+    "ct:illusory-truth-effect"
+   ],
+   "difficulty": 2,
+   "status": "active",
+   "source": "https://john1hsu.github.io/critical-thinking-graph/a/processing-fluency.html"
+  },
+  {
+   "id": "ct-000787",
+   "area": "heuristics-and-dual-process",
+   "kind": "counter",
+   "topic": "Processing fluency",
+   "t": "Before a panel compares rival bids, have them put into one common format, so that whichever is easier to read doesn't come across as more credible or its vendor as more competent.",
+   "f": "Before a panel compares rival bids, let each vendor keep its own format, since a polished, easy-to-read bid is a fair signal of which vendor will deliver.",
+   "x": "Fluent material and its source tend to be judged more favourably, but layout and plain wording say little about delivery. A common format stops presentation from deciding the outcome.",
+   "concepts": [
+    "ct:processing-fluency"
+   ],
+   "difficulty": 2,
+   "status": "active",
+   "source": "https://john1hsu.github.io/critical-thinking-graph/a/processing-fluency.html"
+  },
+  {
+   "id": "ct-000788",
+   "area": "heuristics-and-dual-process",
+   "kind": "evidence",
+   "topic": "Processing fluency",
+   "t": "Pooled replications found that printing tricky maths problems in hard-to-read fonts slowed answers slightly but left solution rates unchanged, so deliberate disfluency isn't a supported debiasing trick.",
+   "f": "Pooled replications found that printing tricky maths problems in hard-to-read fonts raised solution rates, most of all for people of higher cognitive ability, making disfluency a useful debiasing trick.",
+   "x": "When the original disfluent-font study was pooled with 16 replications, response times rose a little but accuracy did not, and no moderator, cognitive ability included, revealed a benefit. Fluency affects judgment, but adding disfluency doesn't make reasoning better.",
+   "concepts": [
+    "ct:processing-fluency",
+    "ct:meyer-2015-disfluent-fonts-replication",
+    "ct:cognitive-reflection-test"
+   ],
+   "difficulty": 3,
+   "status": "active",
+   "source": "https://john1hsu.github.io/critical-thinking-graph/a/processing-fluency.html"
+  },
+  {
+   "id": "ct-000789",
+   "area": "probabilistic-reasoning",
+   "kind": "scenario",
+   "topic": "Contingency table",
+   "t": "A lead credits a time-management course because 24 of the 30 staff who took it hit their targets. A 2 × 2 table shows 48 of the 60 who skipped it hit target too, so the data show no link between the course and hitting targets.",
+   "f": "A lead credits a time-management course because 24 of the 30 staff who took it hit their targets. A 2 × 2 table shows 48 of the 60 who skipped it hit target too, so the data show a strong link between the course and hitting targets.",
+   "x": "Both rows give the same rate, 80%, so the difference in outcome rates with and without the course is zero. The lead looked only at the striking cell of course-takers who succeeded; the table puts the comparison row beside it.",
+   "concepts": [
+    "ct:contingency-table",
+    "ct:causal-illusion"
+   ],
+   "difficulty": 2,
+   "status": "active",
+   "source": "https://john1hsu.github.io/critical-thinking-graph/a/contingency-table.html"
+  },
+  {
+   "id": "ct-000790",
+   "area": "probabilistic-reasoning",
+   "kind": "counter",
+   "topic": "Contingency table",
+   "t": "To weaken a causal illusion when presenting pilot results, show a contingency table's counts as icons rather than bare numbers: in a 2025 study, icon tables reduced the illusion while numeric tables did not.",
+   "f": "To weaken a causal illusion when presenting pilot results, show a contingency table's counts as bare numbers rather than icons: in a 2025 study, numeric tables reduced the illusion while icon tables did not.",
+   "x": "Barreiro and colleagues found icon-based tables and frequency trees weakened causal illusions compared with trial-by-trial data, but numeric tables did not. So the table's layout alone isn't enough; how the counts are shown matters, and the false version reverses which format helped.",
+   "concepts": [
+    "ct:contingency-table",
+    "ct:causal-illusion"
+   ],
+   "difficulty": 2,
+   "status": "active",
+   "source": "https://john1hsu.github.io/critical-thinking-graph/a/contingency-table.html"
+  },
+  {
+   "id": "ct-000791",
+   "area": "probabilistic-reasoning",
+   "kind": "evidence",
+   "topic": "Contingency table",
+   "t": "Lipe's 1982 cross-study analysis concluded that people judging covariation weight the four cells of a 2 × 2 table unequally, leaning on cells a and b rather than using all four.",
+   "f": "Lipe's 1982 cross-study analysis concluded that people judging covariation weight the four cells of a 2 × 2 table unequally, leaning on cells c and d rather than using all four.",
+   "x": "Lipe found reliance on cells a and b, while the statistical model needs all four cells, which is one reason a table is an aid rather than a cure. The false version names the cells people tend to neglect, not the ones they lean on.",
+   "concepts": [
+    "ct:contingency-table"
+   ],
+   "difficulty": 3,
+   "status": "active",
+   "source": "https://john1hsu.github.io/critical-thinking-graph/a/contingency-table.html"
+  },
+  {
+   "id": "ct-000792",
+   "area": "decision-making",
+   "kind": "scenario",
+   "topic": "Weighted additive rule",
+   "t": "Choosing a warehouse site, a team weights cost, transport links, labour supply and expansion room, scores both sites on each, and sums. Site Y wins on the total though Site X is cheaper, the top-weighted criterion. That is the weighted additive rule.",
+   "f": "Choosing a warehouse site, a team weights cost, transport links, labour supply and expansion room, scores both sites on each, and sums. Site Y wins on the total though Site X is cheaper, the top-weighted criterion. That is a one-reason rule like take-the-best.",
+   "x": "Scoring every option on every weighted attribute and adding the products is WADD, and letting strengths elsewhere outweigh the top criterion is what makes it compensatory. Take-the-best would stop at the first criterion that separates the sites and pick the cheaper one.",
+   "concepts": [
+    "ct:weighted-additive-rule",
+    "ct:take-the-best"
+   ],
+   "difficulty": 2,
+   "status": "active",
+   "source": "https://john1hsu.github.io/critical-thinking-graph/a/weighted-additive-rule.html"
+  },
+  {
+   "id": "ct-000793",
+   "area": "decision-making",
+   "kind": "counter",
+   "topic": "Weighted additive rule",
+   "t": "If you have no sound basis for setting fine weights, put equal weights on standardised scores; Dawes found such improper linear models usually predict nearly as well as optimised weights and better than expert judges.",
+   "f": "If you have no sound basis for setting fine weights, rely on an expert's overall judgment instead; Dawes found improper equal-weight models usually predict worse than expert judges.",
+   "x": "Dawes showed that once the right attributes and their directions are chosen, a simple equal-weight sum beats people integrating the same cues in their heads. The hard part is picking the attributes, not fine-tuning the weights.",
+   "concepts": [
+    "ct:weighted-additive-rule",
+    "ct:the-robust-beauty-of-improper-linear-models"
+   ],
+   "difficulty": 2,
+   "status": "active",
+   "source": "https://john1hsu.github.io/critical-thinking-graph/a/weighted-additive-rule.html"
+  },
+  {
+   "id": "ct-000794",
+   "area": "decision-making",
+   "kind": "origin",
+   "topic": "Weighted additive rule",
+   "t": "Benjamin Franklin described an informal weighted pro-and-con method, his \"moral or prudential algebra\", in a 1772 letter advising Joseph Priestley on a job offer.",
+   "f": "Joseph Priestley described an informal weighted pro-and-con method, his \"moral or prudential algebra\", in a 1772 letter advising Benjamin Franklin on a job offer.",
+   "x": "It was Franklin who advised Priestley, then weighing a post as Lord Shelburne's librarian, to list reasons in two columns, weigh them and strike out equal ones. The false version reverses who gave and who received the advice.",
+   "concepts": [
+    "ct:weighted-additive-rule",
+    "ct:benjamin-franklin"
+   ],
+   "difficulty": 1,
+   "status": "active",
+   "source": "https://john1hsu.github.io/critical-thinking-graph/a/weighted-additive-rule.html"
+  },
+  {
+   "id": "ct-000795",
+   "area": "argumentation",
+   "kind": "scenario",
+   "topic": "Argumentative theory of reasoning",
+   "t": "To vet a risky pricing change, a director gathers three managers who already back it, and their discussion leaves all of them more confident. On the argumentative theory, that was a weak test, since no one was motivated to attack the plan.",
+   "f": "To vet a risky pricing change, a director gathers three managers who already back it, and their discussion leaves all of them more confident. On the argumentative theory, that was a strong test, since several reasoners evaluating together catch flaws one would miss.",
+   "x": "The theory expects reasoning to work best among people who disagree but share an interest in the right answer. Among the like-minded, each builds a one-sided case and nobody challenges it, so discussion tends to strengthen the shared view rather than test it.",
+   "concepts": [
+    "ct:argumentative-theory-of-reasoning"
+   ],
+   "difficulty": 2,
+   "status": "active",
+   "source": "https://john1hsu.github.io/critical-thinking-graph/a/argumentative-theory-of-reasoning.html"
+  },
+  {
+   "id": "ct-000796",
+   "area": "argumentation",
+   "kind": "counter",
+   "topic": "Argumentative theory of reasoning",
+   "t": "Rather than asking authors to critique their own proposals, have someone else review them or make the author defend them to a sceptic, since people are laxer with their own arguments than with others'.",
+   "f": "Rather than having someone else review a proposal, ask its author to critique it, since people are stricter with their own arguments than with others'.",
+   "x": "In choice-blindness experiments many people rejected their own earlier argument once it appeared to be someone else's, a pattern called selective laziness. Self-review is the weak spot; outside critics are the remedy.",
+   "concepts": [
+    "ct:argumentative-theory-of-reasoning",
+    "ct:trouche-2016-selective-laziness-study"
+   ],
+   "difficulty": 2,
+   "status": "active",
+   "source": "https://john1hsu.github.io/critical-thinking-graph/a/argumentative-theory-of-reasoning.html"
+  },
+  {
+   "id": "ct-000797",
+   "area": "argumentation",
+   "kind": "evidence",
+   "topic": "Argumentative theory of reasoning",
+   "t": "The philosopher Sinan Dogramaci argued in 2020 that the argumentative theory's key premise, that getting others to adopt your beliefs is an evolutionary advantage, was never established, and he doubted myside bias supports it.",
+   "f": "The philosopher Sinan Dogramaci argued in 2020 that the argumentative theory's key premise, that getting others to adopt your beliefs is an evolutionary advantage, was well established, and he took myside bias as strong support.",
+   "x": "Dogramaci is a critic: he disputed the evolutionary premise and the weight put on myside bias. Together with much of the supporting experimental work coming from the theory's proponents, that is why its status is contested.",
+   "concepts": [
+    "ct:argumentative-theory-of-reasoning",
+    "ct:dogramaci-2020-function-of-reasoning",
+    "ct:myside-bias"
+   ],
+   "difficulty": 3,
+   "status": "active",
+   "source": "https://john1hsu.github.io/critical-thinking-graph/a/argumentative-theory-of-reasoning.html"
+  },
+  {
+   "id": "ct-000798",
+   "area": "evidence-and-information-literacy",
+   "kind": "scenario",
+   "topic": "Technique rebuttal",
+   "t": "In a planning meeting, someone opposes a new scheduling tool because nobody can promise it will never cause a missed shift. A colleague replies that no option, including the current rota, could meet that bar. That is a technique rebuttal.",
+   "f": "In a planning meeting, someone opposes a new scheduling tool because nobody can promise it will never cause a missed shift. A colleague replies that no option, including the current rota, could meet that bar. That is a topic rebuttal.",
+   "x": "The reply cites no facts about the tool; it exposes the move itself, an impossible standard that cannot tell any option apart. A topic rebuttal would instead correct the claim with evidence, such as the tool's record of missed shifts elsewhere.",
+   "concepts": [
+    "ct:technique-rebuttal"
+   ],
+   "difficulty": 2,
+   "status": "active",
+   "source": "https://john1hsu.github.io/critical-thinking-graph/a/technique-rebuttal.html"
+  },
+  {
+   "id": "ct-000799",
+   "area": "evidence-and-information-literacy",
+   "kind": "counter",
+   "topic": "Technique rebuttal",
+   "t": "If you must answer misleading claims in a field you don't know well, learn the handful of tactics that recur across topics, since exposing a tactic doesn't require keeping up with the subject's research.",
+   "f": "If you must answer misleading claims in a field you don't know well, stick to correcting the facts, since exposing a tactic demands deeper subject expertise than a topic rebuttal does.",
+   "x": "Tactics such as cherry-picking, fake experts and impossible standards repeat across subjects, so naming them transfers to fields where you lack expertise. Topic rebuttals are the ones that need you to track a large, changing literature.",
+   "concepts": [
+    "ct:technique-rebuttal"
+   ],
+   "difficulty": 2,
+   "status": "active",
+   "source": "https://john1hsu.github.io/critical-thinking-graph/a/technique-rebuttal.html"
+  },
+  {
+   "id": "ct-000800",
+   "area": "evidence-and-information-literacy",
+   "kind": "evidence",
+   "topic": "Technique rebuttal",
+   "t": "In Schmid and Betsch's six experiments, topic and technique rebuttals each cut a science denier's influence by similar amounts, and combining the two added nothing measurable.",
+   "f": "In Schmid and Betsch's six experiments, topic and technique rebuttals each cut a science denier's influence by similar amounts, and combining the two roughly doubled the benefit of either alone.",
+   "x": "Both rebuttal types helped about equally and using both gave no measurable extra gain. The results were also weaker for climate than vaccination and rest on self-reported attitudes in online samples, which is why the evidence is rated mixed.",
+   "concepts": [
+    "ct:technique-rebuttal",
+    "ct:schmid-betsch-2019-rebutting-science-denialism"
+   ],
+   "difficulty": 3,
+   "status": "active",
+   "source": "https://john1hsu.github.io/critical-thinking-graph/a/technique-rebuttal.html"
+  },
+  {
+   "id": "ct-000801",
+   "area": "informal-fallacies",
+   "kind": "scenario",
+   "topic": "Fallacy of composition",
+   "t": "Each item on an office refit list costs under $200, so the facilities lead tells finance the whole refit is a small purchase that needs no sign-off. That is the fallacy of composition.",
+   "f": "Each item on an office refit list costs under $200, so the facilities lead tells finance the whole refit is a small purchase that needs no sign-off. That is a hasty generalization.",
+   "x": "Being a small purchase is true of each item but not of the refit, because the costs add up; moving from every part to the whole they form is composition. Hasty generalization would infer from a few sampled cases to all members of a class, but here every item was checked and the conclusion is about the total.",
+   "concepts": [
+    "ct:fallacy-of-composition",
+    "ct:hasty-generalization"
+   ],
+   "difficulty": 2,
+   "status": "active",
+   "source": "https://john1hsu.github.io/critical-thinking-graph/a/fallacy-of-composition.html"
+  },
+  {
+   "id": "ct-000802",
+   "area": "informal-fallacies",
+   "kind": "counter",
+   "topic": "Fallacy of composition",
+   "t": "To test whether a property of the parts carries over to the whole, look for interaction effects such as crowding, competition or offsetting flows of money, which can make what holds for each part fail for the whole.",
+   "f": "To test whether a property of the parts carries over to the whole, check whether enough of the parts were examined, since too small a sample is what makes what holds for each part fail for the whole.",
+   "x": "Composition goes wrong because parts interact once combined: crowding, competition and offsetting flows are what turn micro-level truths false at the macro level. Sample size is the check for hasty generalization; even with every part examined, an interaction effect can still block the transfer.",
+   "concepts": [
+    "ct:fallacy-of-composition",
+    "ct:hasty-generalization"
+   ],
+   "difficulty": 2,
+   "status": "active",
+   "source": "https://john1hsu.github.io/critical-thinking-graph/a/fallacy-of-composition.html"
+  },
+  {
+   "id": "ct-000803",
+   "area": "informal-fallacies",
+   "kind": "mechanism",
+   "topic": "Fallacy of composition",
+   "t": "In the paradox of thrift, if every household cuts spending to save more at the same time, total saving may not rise, because each household's lower spending is another household's lower income.",
+   "f": "In the paradox of thrift, if every household cuts spending to save more at the same time, total saving rises by the sum of their extra savings, because each household's saving adds to the total independently.",
+   "x": "Saving more works for one household, but when all do it at once their spending cuts become each other's lost income, so aggregate saving can stall. Treating the whole economy like one big household, as the false version does, is exactly the fallacy of composition.",
+   "concepts": [
+    "ct:fallacy-of-composition",
+    "ct:paradox-of-thrift"
+   ],
+   "difficulty": 2,
+   "status": "active",
+   "source": "https://john1hsu.github.io/critical-thinking-graph/a/fallacy-of-composition.html"
+  },
+  {
+   "id": "ct-000804",
+   "area": "philosophy-of-reasoning",
+   "kind": "scenario",
+   "topic": "Conditional perfection",
+   "t": "Asked what a supplier must do to join the approved list, a buyer replies, \"If you pass the safety audit, you're on it.\" A supplier that fails the audit assumes it's off the list. Hearing the condition as the only route is reasonable here.",
+   "f": "Asked what a supplier must do to join the approved list, a buyer replies, \"If you pass the safety audit, you're on it.\" A supplier that fails the audit assumes it's off the list. Hearing the condition as the only route is unwarranted here, since an \"if\" states only a sufficient condition.",
+   "x": "The buyer was answering a question about what membership depends on, so a cooperative speaker would have named any other route; that context licenses the perfected reading. It is true that the logic gives only a sufficient condition, but perfection is a pragmatic inference, and here the conversation supports it.",
+   "concepts": [
+    "ct:conditional-perfection",
+    "ct:conversational-implicature"
+   ],
+   "difficulty": 2,
+   "status": "active",
+   "source": "https://john1hsu.github.io/critical-thinking-graph/a/conditional-perfection.html"
+  },
+  {
+   "id": "ct-000805",
+   "area": "philosophy-of-reasoning",
+   "kind": "counter",
+   "topic": "Conditional perfection",
+   "t": "When a requirement names one of several ways to qualify, add \"this is one way, not the only way\", because readers tend to hear a bare \"if\" as naming the only route.",
+   "f": "When a requirement names one of several ways to qualify, write it with \"only if\", because readers tend to hear a bare \"if\" as naming one route among several.",
+   "x": "Listeners often perfect \"if\" into \"if and only if\", so a one-of-several condition needs an explicit cancellation. \"Only if\" is for when the condition really is the only route, and the false version also gets the usual misreading the wrong way round.",
+   "concepts": [
+    "ct:conditional-perfection"
+   ],
+   "difficulty": 2,
+   "status": "active",
+   "source": "https://john1hsu.github.io/critical-thinking-graph/a/conditional-perfection.html"
+  },
+  {
+   "id": "ct-000806",
+   "area": "philosophy-of-reasoning",
+   "kind": "evidence",
+   "topic": "Conditional perfection",
+   "t": "Evcen, Bale and Barner found that listeners perfected conditionals far less often when the speaker was known to lack full knowledge of the alternatives.",
+   "f": "Evcen, Bale and Barner found that listeners perfected conditionals far more often when the speaker was known to lack full knowledge of the alternatives.",
+   "x": "If the speaker can't know whether other conditions also bring the result about, naming one of them can't signal that it is the only one, so the \"only route\" reading drops sharply. The result supports treating perfection as a context-sensitive inference about the speaker's complete answer.",
+   "concepts": [
+    "ct:conditional-perfection",
+    "ct:exhaustification"
+   ],
+   "difficulty": 3,
+   "status": "active",
+   "source": "https://john1hsu.github.io/critical-thinking-graph/a/conditional-perfection.html"
+  },
+  {
+   "id": "ct-000807",
+   "area": "debiasing-and-metacognition",
+   "kind": "scenario",
+   "topic": "Calibration training",
+   "t": "After months of feedback charts, a claims adjuster's \"80% sure\" calls go from right 60% of the time to right 78% of the time, but she flags fraudulent claims no more accurately than before. Her calibration training has worked as expected.",
+   "f": "After months of feedback charts, a claims adjuster's \"80% sure\" calls go from right 60% of the time to right 78% of the time, but she flags fraudulent claims no more accurately than before. Her calibration training has failed.",
+   "x": "Calibration training aims to match confidence to hit rate, which is what improved. Telling fraudulent from genuine claims is discrimination, a separate skill that confidence feedback was found not to improve, so no gain there is no failure.",
+   "concepts": [
+    "ct:calibration-training",
+    "ct:calibration"
+   ],
+   "difficulty": 2,
+   "status": "active",
+   "source": "https://john1hsu.github.io/critical-thinking-graph/a/calibration-training.html"
+  },
+  {
+   "id": "ct-000808",
+   "area": "debiasing-and-metacognition",
+   "kind": "counter",
+   "topic": "Calibration training",
+   "t": "To make trainees' predictions of their own scores more realistic, give them concrete feedback on past predictions; in classroom studies, an extra-credit reward for accuracy with minimal feedback did not help.",
+   "f": "To make trainees' predictions of their own scores more realistic, offer an extra-credit reward for accuracy; in classroom studies, that incentive helped even with minimal feedback.",
+   "x": "In the semester-long studies the incentive alone did nothing, while more concrete feedback improved the predictions of low performers, who had overestimated most. The false version credits the incentive with what the feedback did.",
+   "concepts": [
+    "ct:calibration-training",
+    "ct:metacognition"
+   ],
+   "difficulty": 2,
+   "status": "active",
+   "source": "https://john1hsu.github.io/critical-thinking-graph/a/calibration-training.html"
+  },
+  {
+   "id": "ct-000809",
+   "area": "debiasing-and-metacognition",
+   "kind": "figure",
+   "topic": "Calibration training",
+   "t": "A 2017 analysis of a multiyear geopolitical forecasting tournament found a one-hour training module cut forecasters' overconfidence from about 4.3 to 2.0 percentage points.",
+   "f": "A 2017 analysis of a multiyear geopolitical forecasting tournament found a one-hour training module cut forecasters' overconfidence from about 14 to 12 percentage points.",
+   "x": "Moore and colleagues found the brief module roughly halved overconfidence, from about 4.3 to 2.0 points, with no sign of fading over the year. The forecasters started fairly well calibrated, so their overconfidence was a few points, not double digits.",
+   "concepts": [
+    "ct:calibration-training",
+    "ct:geopolitical-forecasting",
+    "ct:overconfidence-effect"
+   ],
+   "difficulty": 3,
+   "status": "active",
+   "source": "https://john1hsu.github.io/critical-thinking-graph/a/calibration-training.html",
+   "asOf": "2017"
+  },
+  {
+   "id": "ct-000810",
+   "area": "history-and-thinkers",
+   "kind": "counter",
+   "topic": "Peter Wason",
+   "t": "When testing your guess at the rule behind a pattern, try cases your guess forbids, not just ones it allows; Wason, drawing on Popper, argued this eliminative habit can be taught.",
+   "f": "When testing your guess at the rule behind a pattern, try only cases your guess allows; Wason, drawing on Popper, argued that piling up confirming cases is what eliminates rival rules.",
+   "x": "Wason's 2-4-6 participants mostly proposed triples that fitted their own guess, so they never met evidence that it was too narrow. Following Popper, he argued for deliberately trying what the hypothesis rules out, since confirming cases cannot eliminate rivals.",
+   "concepts": [
+    "ct:peter-wason",
+    "ct:karl-popper",
+    "ct:hypothesis-testing",
+    "ct:wason-1960-rule-discovery-study"
+   ],
+   "difficulty": 2,
+   "status": "active",
+   "source": "https://john1hsu.github.io/critical-thinking-graph/a/peter-wason.html"
+  },
+  {
+   "id": "ct-000811",
+   "area": "history-and-thinkers",
+   "kind": "origin",
+   "topic": "Peter Wason",
+   "t": "Peter Wason and Jonathan Evans coined the labels 'type 1' and 'type 2' processes in 1975, an early statement of dual-process theory.",
+   "f": "Peter Wason and Philip Johnson-Laird coined the labels 'type 1' and 'type 2' processes in 1975, an early statement of dual-process theory.",
+   "x": "The type 1 and type 2 labels came from Wason's work with Evans, which is why Evans places Wason at the origin of dual-process accounts. Johnson-Laird co-wrote Wason's obituary, but the labels are credited to Wason and Evans.",
+   "concepts": [
+    "ct:peter-wason",
+    "ct:dual-process-theory"
+   ],
+   "difficulty": 2,
+   "status": "active",
+   "source": "https://john1hsu.github.io/critical-thinking-graph/a/peter-wason.html"
+  },
+  {
+   "id": "ct-000812",
+   "area": "history-and-thinkers",
+   "kind": "evidence",
+   "topic": "Peter Wason",
+   "t": "Oaksford and Chater recast the usual card choices in Wason's selection task as a sensible Bayesian strategy for gathering information, rather than a failure of logic.",
+   "f": "Stenning and van Lambalgen recast the usual card choices in Wason's selection task as a sensible Bayesian strategy for gathering information, rather than a failure of logic.",
+   "x": "The Bayesian reading is Oaksford and Chater's optimal data selection model. Stenning and van Lambalgen made a different challenge: many 'errors' reflect reasonable interpretations of an ambiguous conditional rule.",
+   "concepts": [
+    "ct:peter-wason",
+    "ct:wason-selection-task",
+    "ct:optimal-data-selection-model"
+   ],
+   "difficulty": 3,
+   "status": "active",
+   "source": "https://john1hsu.github.io/critical-thinking-graph/a/peter-wason.html"
+  },
+  {
+   "id": "ct-000813",
+   "area": "formal-logic",
+   "kind": "scenario",
+   "topic": "De re/de dicto distinction",
+   "t": "An auditor says, \"I believe someone in accounts payable is skimming,\" meaning only that the totals don't add up. Her manager asks which colleague she suspects. The manager has read her de dicto remark as de re.",
+   "f": "An auditor says, \"I believe someone in accounts payable is skimming,\" meaning only that the totals don't add up. Her manager asks which colleague she suspects. The manager has read her de re remark as de dicto.",
+   "x": "Meant narrowly, the remark reports only her belief that some skimming is going on, which is the de dicto reading. Asking which person she suspects assumes the wide, de re reading, that there is a particular colleague she believes is skimming.",
+   "concepts": [
+    "ct:de-re-de-dicto-distinction",
+    "ct:quantifier-scope"
+   ],
+   "difficulty": 2,
+   "status": "active",
+   "source": "https://john1hsu.github.io/critical-thinking-graph/a/de-re-de-dicto-distinction.html"
+  },
+  {
+   "id": "ct-000814",
+   "area": "formal-logic",
+   "kind": "counter",
+   "topic": "De re/de dicto distinction",
+   "t": "From \"the recruiter wants to hire the best-qualified applicant\", infer that there is someone she wants to hire only if the report is read de re; on the de dicto reading that step fails.",
+   "f": "From \"the recruiter wants to hire the best-qualified applicant\", infer that there is someone she wants to hire only if the report is read de dicto; on the de re reading that step fails.",
+   "x": "Existential generalisation is safe only on the de re reading, which is about a particular person. Read de dicto, the report is about how she describes her goal, and she may have no particular applicant in mind.",
+   "concepts": [
+    "ct:de-re-de-dicto-distinction"
+   ],
+   "difficulty": 3,
+   "status": "active",
+   "source": "https://john1hsu.github.io/critical-thinking-graph/a/de-re-de-dicto-distinction.html"
+  },
+  {
+   "id": "ct-000815",
+   "area": "formal-logic",
+   "kind": "origin",
+   "topic": "De re/de dicto distinction",
+   "t": "The de re/de dicto distinction is usually credited to Peter Abelard, who used de sensu and de rebus readings of modal sentences in the early twelfth century.",
+   "f": "The de re/de dicto distinction is usually credited to William of Champeaux, who used de sensu and de rebus readings of modal sentences in the early twelfth century.",
+   "x": "Binini reports that credit usually goes to Abelard, whose Dialectica is the only systematic treatment. Earlier masters, possibly including William of Champeaux, argued over the problems behind it but are not usually credited with the distinction.",
+   "concepts": [
+    "ct:de-re-de-dicto-distinction",
+    "ct:peter-abelard"
+   ],
+   "difficulty": 2,
+   "status": "active",
+   "source": "https://john1hsu.github.io/critical-thinking-graph/a/de-re-de-dicto-distinction.html"
+  },
+  {
+   "id": "ct-000816",
+   "area": "scientific-reasoning",
+   "kind": "scenario",
+   "topic": "Epidemiology",
+   "t": "An office manager compares headache rates between staff on floors with new LED lighting and staff on floors without it, to find what explains the difference. That is analytic epidemiology.",
+   "f": "An office manager compares headache rates between staff on floors with new LED lighting and staff on floors without it, to find what explains the difference. That is descriptive epidemiology.",
+   "x": "Comparing rates between groups with different exposures to find a risk factor is the analytic step. Descriptive epidemiology would only chart the cases by time, place and person, such as who reported headaches, when and on which floor.",
+   "concepts": [
+    "ct:epidemiology"
+   ],
+   "difficulty": 2,
+   "status": "active",
+   "source": "https://john1hsu.github.io/critical-thinking-graph/a/epidemiology.html"
+  },
+  {
+   "id": "ct-000817",
+   "area": "scientific-reasoning",
+   "kind": "counter",
+   "topic": "Epidemiology",
+   "t": "Don't tick through Hill's viewpoints, such as strength, consistency and dose-response, as a checklist that proves causation; each has exceptions, so use them to frame tests that could rule out rival explanations.",
+   "f": "Tick through Hill's viewpoints, such as strength, consistency and dose-response, as a checklist: an association that meets most of them can safely be taken as causal.",
+   "x": "Rothman and Greenland note that none of Hill's viewpoints is necessary or sufficient for causation, so a checklist score is unreliable. Using them to derive tests that could refute rival hypotheses is the more defensible approach.",
+   "concepts": [
+    "ct:epidemiology",
+    "ct:austin-bradford-hill",
+    "ct:causal-inference"
+   ],
+   "difficulty": 3,
+   "status": "active",
+   "source": "https://john1hsu.github.io/critical-thinking-graph/a/epidemiology.html"
+  },
+  {
+   "id": "ct-000818",
+   "area": "scientific-reasoning",
+   "kind": "mechanism",
+   "topic": "Epidemiology",
+   "t": "In the sufficient-component cause model, a risk factor can be neither necessary nor sufficient for a disease, yet removing it still prevents the cases whose causal mechanism includes it.",
+   "f": "In the sufficient-component cause model, removing a risk factor prevents cases only if that factor is necessary for the disease, appearing in every causal mechanism that produces it.",
+   "x": "Most diseases have several sufficient causes, each a set of component causes. Taking away one component disables every mechanism it belongs to, so it prevents those cases even though other mechanisms still produce the disease.",
+   "concepts": [
+    "ct:epidemiology",
+    "ct:necessary-and-sufficient-conditions"
+   ],
+   "difficulty": 3,
+   "status": "active",
+   "source": "https://john1hsu.github.io/critical-thinking-graph/a/epidemiology.html"
+  },
+  {
+   "id": "ct-000819",
+   "area": "cognitive-biases",
+   "kind": "scenario",
+   "topic": "Dunning-Kruger effect",
+   "t": "The top scorer on a team's modelling test guesses she placed only around the 60th percentile, assuming colleagues found it as easy as she did. In Kruger and Dunning's account, that underestimate is a false-consensus error.",
+   "f": "The top scorer on a team's modelling test guesses she placed only around the 60th percentile, assuming colleagues found it as easy as she did. In Kruger and Dunning's account, that underestimate is the dual burden of incompetence.",
+   "x": "Kruger and Dunning traced top performers' underestimates to assuming others did as well as they did, which seeing peers' work corrected. The dual burden explains low performers' overestimates: lacking the skill hides one's own errors.",
+   "concepts": [
+    "ct:dunning-kruger-effect",
+    "ct:kruger-dunning-1999-unskilled-and-unaware-studies"
+   ],
+   "difficulty": 2,
+   "status": "active",
+   "source": "https://john1hsu.github.io/critical-thinking-graph/a/dunning-kruger-effect.html"
+  },
+  {
+   "id": "ct-000820",
+   "area": "cognitive-biases",
+   "kind": "counter",
+   "topic": "Dunning-Kruger effect",
+   "t": "Before concluding from a chart that low scorers \"don't know what they don't know\", check whether it just sorts people by score and plots their error, since that format can show the pattern from random noise.",
+   "f": "Before concluding from a chart that low scorers \"don't know what they don't know\", check that it sorts people by score and plots their error, since that format filters random noise out of the pattern.",
+   "x": "Random-number simulations showed that quartile charts and plots of error against score can produce a Dunning-Kruger-like picture from noise alone. That format is a reason for caution, not a guarantee of a real effect.",
+   "concepts": [
+    "ct:dunning-kruger-effect"
+   ],
+   "difficulty": 3,
+   "status": "active",
+   "source": "https://john1hsu.github.io/critical-thinking-graph/a/dunning-kruger-effect.html"
+  },
+  {
+   "id": "ct-000821",
+   "area": "cognitive-biases",
+   "kind": "evidence",
+   "topic": "Dunning-Kruger effect",
+   "t": "Burson, Larrick and Klayman found that on hard tasks the best performers misjudged their standing more than the worst, and a simple noise-plus-bias model accounted for their results.",
+   "f": "Burson, Larrick and Klayman found that on hard tasks the worst performers misjudged their standing by an even wider margin, and only a skill-specific blindness model accounted for their results.",
+   "x": "Their 12 tasks showed miscalibration tracking task difficulty, not just skill, which a noise-plus-bias model explained. This is one reason the effect is rated contested: low scorers' overestimates are reliable, but a special metacognitive deficit is disputed.",
+   "concepts": [
+    "ct:dunning-kruger-effect",
+    "ct:burson-larrick-klayman-2006-noise-plus-bias-study"
+   ],
+   "difficulty": 3,
+   "status": "active",
+   "source": "https://john1hsu.github.io/critical-thinking-graph/a/dunning-kruger-effect.html"
+  },
+  {
+   "id": "ct-000822",
+   "area": "probabilistic-reasoning",
+   "kind": "scenario",
+   "topic": "Confusion of the inverse",
+   "t": "A recruiter reads that 70% of the firm's top performers studied at one of three universities, and tells the panel a graduate of those universities has a 70% chance of becoming a top performer. She has read P(those universities | top performer) as P(top performer | those universities).",
+   "f": "A recruiter reads that 70% of the firm's top performers studied at one of three universities, and tells the panel a graduate of those universities has a 70% chance of becoming a top performer. She has read P(top performer | those universities) as P(those universities | top performer).",
+   "x": "The 70% describes top performers: of those people, how many went to the three universities. She needed the reverse, of the graduates, how many become top performers, which also depends on how many graduates the firm hires. The false version gets the direction of her swap backwards.",
+   "concepts": [
+    "ct:inverse-fallacy",
+    "ct:conditional-probability"
+   ],
+   "difficulty": 2,
+   "status": "active",
+   "source": "https://john1hsu.github.io/critical-thinking-graph/a/inverse-fallacy.html"
+  },
+  {
+   "id": "ct-000823",
+   "area": "probabilistic-reasoning",
+   "kind": "counter",
+   "topic": "Confusion of the inverse",
+   "t": "Told that a detector catches 90% of bad items, ask how often good items set it off too; the 10% it misses is just the other side of the 90% and says nothing about false alarms.",
+   "f": "Told that a detector catches 90% of bad items, ask how often bad items slip past it; that 10% miss rate is what shows how many of its alerts are false alarms.",
+   "x": "Whether an alert means a bad item depends on how rare bad items are and how often good ones trip the same alert, the two numbers a hit rate hides. The miss rate adds nothing, because it is simply 100% minus the hit rate you were already given.",
+   "concepts": [
+    "ct:inverse-fallacy",
+    "ct:bayesian-reasoning"
+   ],
+   "difficulty": 2,
+   "status": "active",
+   "source": "https://john1hsu.github.io/critical-thinking-graph/a/inverse-fallacy.html"
+  },
+  {
+   "id": "ct-000824",
+   "area": "probabilistic-reasoning",
+   "kind": "evidence",
+   "topic": "Confusion of the inverse",
+   "t": "Villejoubert and Mandel found that departures from Bayes' theorem tracked how far people's inverse probabilities strayed from the right answer, and argued the inverse fallacy should be kept apart from base-rate neglect.",
+   "f": "Villejoubert and Mandel found that departures from Bayes' theorem tracked how far people's inverse probabilities strayed from the right answer, and argued the inverse fallacy is best treated as one form of base-rate neglect.",
+   "x": "Because the errors were predicted by the inverse probabilities themselves, not just by ignored base rates, they argued for treating the two as distinct, even though they often occur together. Folding the inverse fallacy into base-rate neglect is the view their 2002 study pushed against.",
+   "concepts": [
+    "ct:inverse-fallacy",
+    "ct:villejoubert-mandel-2002-inverse-fallacy-study",
+    "ct:base-rate-neglect"
+   ],
+   "difficulty": 3,
+   "status": "active",
+   "source": "https://john1hsu.github.io/critical-thinking-graph/a/inverse-fallacy.html"
+  },
+  {
+   "id": "ct-000825",
+   "area": "formal-fallacies",
+   "kind": "scenario",
+   "topic": "Argument from fallacy",
+   "t": "In a design review, an engineer argues the old database should be replaced, mainly by calling its original architect careless. A colleague rightly calls this an ad hominem, then concludes the database should be kept. That last step is the argument from fallacy.",
+   "f": "In a design review, an engineer argues the old database should be replaced, mainly by calling its original architect careless. A colleague rightly calls this an ad hominem, then concludes the database should be kept. That last step is an argument from ignorance.",
+   "x": "The colleague found a real flaw in the case offered, but a bad argument for replacing the database is no reason to keep it; inferring that a conclusion is false from a flaw in the argument for it is the argument from fallacy. An argument from ignorance rests on an absence of evidence, whereas here an actual argument was made and found faulty.",
+   "concepts": [
+    "ct:argument-from-fallacy",
+    "ct:ad-hominem",
+    "ct:argument-from-ignorance"
+   ],
+   "difficulty": 2,
+   "status": "active",
+   "source": "https://john1hsu.github.io/critical-thinking-graph/a/argument-from-fallacy.html"
+  },
+  {
+   "id": "ct-000826",
+   "area": "formal-fallacies",
+   "kind": "counter",
+   "topic": "Argument from fallacy",
+   "t": "Before rejecting a proposal because the case made for it is flawed, check whether other arguments support it, since refuting the weakest case for a position leaves the strongest untouched.",
+   "f": "Before rejecting a proposal because the case made for it is flawed, check that the flaw is a named fallacy, since refuting any one case for a position with a named fallacy refutes the position itself.",
+   "x": "A failed argument shows only that this route to the conclusion doesn't work; other, better arguments for the same proposal may still stand. Putting a fallacy label on one argument, however accurate, never settles the position it was offered for.",
+   "concepts": [
+    "ct:argument-from-fallacy"
+   ],
+   "difficulty": 2,
+   "status": "active",
+   "source": "https://john1hsu.github.io/critical-thinking-graph/a/argument-from-fallacy.html"
+  },
+  {
+   "id": "ct-000827",
+   "area": "formal-fallacies",
+   "kind": "mechanism",
+   "topic": "Argument from fallacy",
+   "t": "Aberdein separates an undercutting fallacy charge, which says only that an inference fails, from a rebutting one, which also declares the conclusion false and so needs evidence beyond the flaw itself.",
+   "f": "Aberdein separates a rebutting fallacy charge, which says only that an inference fails, from an undercutting one, which also declares the conclusion false and so needs evidence beyond the flaw itself.",
+   "x": "Undercutting attacks the link between reasons and conclusion, a legitimate part of evaluating arguments; rebutting goes further and denies the conclusion, and that extra step is where the fallacy fallacy happens unless independent evidence backs it. The false version swaps the two labels.",
+   "concepts": [
+    "ct:argument-from-fallacy"
+   ],
+   "difficulty": 3,
+   "status": "active",
+   "source": "https://john1hsu.github.io/critical-thinking-graph/a/argument-from-fallacy.html"
+  },
+  {
+   "id": "ct-000828",
+   "area": "foundations",
+   "kind": "scenario",
+   "topic": "Assumption",
+   "t": "A director says, \"Since the courier has raised its rates yet again, we should look for a new one.\" That the courier had raised its rates before is a presupposition of the premise, not a needed assumption of the argument.",
+   "f": "A director says, \"Since the courier has raised its rates yet again, we should look for a new one.\" That the courier had raised its rates before is a needed assumption of the argument, not a presupposition of the premise.",
+   "x": "\"Yet again\" only makes sense if there were earlier rises, so that claim is a condition for the premise to be true at all, a presupposition. A needed assumption is what the reasoning requires to be strong, such as that a new courier would serve the team about as well for less.",
+   "concepts": [
+    "ct:assumption",
+    "ct:presupposition"
+   ],
+   "difficulty": 2,
+   "status": "active",
+   "source": "https://john1hsu.github.io/critical-thinking-graph/a/assumption.html"
+  },
+  {
+   "id": "ct-000829",
+   "area": "foundations",
+   "kind": "counter",
+   "topic": "Assumption",
+   "t": "When analysing a colleague's case, supply the assumptions the argument needs yourself, but treat claims about what the colleague actually relied on as hypotheses to check, for instance by asking.",
+   "f": "When analysing a colleague's case, treat the assumptions the argument needs as hypotheses about the colleague's beliefs, and confirm each one by asking them before you supply it.",
+   "x": "Needed assumptions are fixed by what the argument requires, so an analyst can supply them; used assumptions are facts about the arguer's thinking and can only be inferred, like a hypothesis, from what they said and did. The false version mixes up these two senses.",
+   "concepts": [
+    "ct:assumption"
+   ],
+   "difficulty": 2,
+   "status": "active",
+   "source": "https://john1hsu.github.io/critical-thinking-graph/a/assumption.html"
+  },
+  {
+   "id": "ct-000830",
+   "area": "foundations",
+   "kind": "definition",
+   "topic": "Assumption",
+   "t": "Saying \"you're just assuming that\" suggests a claim is doubtful, but that pejorative flavour isn't part of what makes something an assumption; a well-founded claim taken for granted is still an assumption.",
+   "f": "Saying \"you're just assuming that\" marks a claim as doubtful, and that doubt is part of what makes something an assumption; a well-founded claim taken for granted counts as a premise instead.",
+   "x": "An assumption is simply a claim the reasoning takes for granted rather than supports; Ennis notes the pejorative sense often rides along but doesn't define it. Whether an assumption is well founded is a separate question to ask once it has been identified.",
+   "concepts": [
+    "ct:assumption",
+    "ct:robert-ennis"
+   ],
+   "difficulty": 1,
+   "status": "active",
+   "source": "https://john1hsu.github.io/critical-thinking-graph/a/assumption.html"
+  },
+  {
+   "id": "ct-000831",
+   "area": "heuristics-and-dual-process",
+   "kind": "counter",
+   "topic": "Ease-of-retrieval effect",
+   "t": "When a staff survey asks people to list examples before rating something, check how many it asks for, since the number of examples requested can itself shift the ratings.",
+   "f": "When a staff survey asks people to list examples before rating something, ask for as many as possible, since more examples give people more evidence and so make the ratings more reliable.",
+   "x": "Being asked for many examples can feel hard, and that difficulty may be read as a sign the examples are scarce. The effect is contested in replications, but survey reviewers are still advised to notice the number requested.",
+   "concepts": [
+    "ct:ease-of-retrieval-effect"
+   ],
+   "difficulty": 2,
+   "status": "active",
+   "source": "https://john1hsu.github.io/critical-thinking-graph/a/ease-of-retrieval-effect.html"
+  },
+  {
+   "id": "ct-000832",
+   "area": "heuristics-and-dual-process",
+   "kind": "mechanism",
+   "topic": "Ease-of-retrieval effect",
+   "t": "On Schwarz's account, hard recall weakens a judgment only when people read the difficulty as a sign that examples are scarce; in his 1991 studies, giving them another reason for the difficulty made the effect vanish.",
+   "f": "On Schwarz's account, hard recall weakens a judgment simply because fewer examples get retrieved; in his 1991 studies, giving people another reason for the difficulty left the effect unchanged.",
+   "x": "The proposed mechanism is an inference from the felt experience, filtered through a naive theory of memory. When a misattribution manipulation offered another cause for the difficulty, the effect disappeared, which the amount-recalled account cannot explain.",
+   "concepts": [
+    "ct:ease-of-retrieval-effect",
+    "ct:norbert-schwarz",
+    "ct:schwarz-1991-assertiveness-recall-experiments"
+   ],
+   "difficulty": 3,
+   "status": "active",
+   "source": "https://john1hsu.github.io/critical-thinking-graph/a/ease-of-retrieval-effect.html"
+  },
+  {
+   "id": "ct-000833",
+   "area": "heuristics-and-dual-process",
+   "kind": "figure",
+   "topic": "Ease-of-retrieval effect",
+   "t": "Weingarten and Hutchinson's 2018 meta-analysis of 263 studies found a medium ease-of-retrieval effect, a correlation of about .25, which shrank after correcting for publication bias but stayed above zero.",
+   "f": "Weingarten and Hutchinson's 2018 meta-analysis of 263 studies found a large ease-of-retrieval effect, a correlation of about .55, which kept its full size after correcting for publication bias.",
+   "x": "The pooled effect was medium and fell by roughly a quarter to a third once publication bias was corrected. Direct replications of the flagship study have since failed, so the effect remains contested.",
+   "concepts": [
+    "ct:ease-of-retrieval-effect",
+    "ct:weingarten-hutchinson-2018-ease-of-retrieval-meta-analysis"
+   ],
+   "difficulty": 3,
+   "status": "active",
+   "source": "https://john1hsu.github.io/critical-thinking-graph/a/ease-of-retrieval-effect.html",
+   "asOf": "2018"
+  },
+  {
+   "id": "ct-000834",
+   "area": "argumentation",
+   "kind": "scenario",
+   "topic": "Distributive-collective distinction",
+   "t": "An analyst argues, \"Containers cost more to ship than pallets, so our container shipments cost us more than our pallet shipments.\" The premise is about each container and the conclusion about the totals, a distributive-to-collective slide.",
+   "f": "An analyst argues, \"Containers cost more to ship than pallets, so our container shipments cost us more than our pallet shipments.\" The premise is about each container and the conclusion about the totals, a collective-to-distributive slide.",
+   "x": "The premise compares one container with one pallet (distributive), while the conclusion compares the two groups' total cost (collective); if pallets far outnumber containers, the premise can be true and the conclusion false. A collective-to-distributive slide runs the other way, the pattern behind division.",
+   "concepts": [
+    "ct:distributive-collective-distinction",
+    "ct:fallacy-of-composition"
+   ],
+   "difficulty": 2,
+   "status": "active",
+   "source": "https://john1hsu.github.io/critical-thinking-graph/a/distributive-collective-distinction.html"
+  },
+  {
+   "id": "ct-000835",
+   "area": "argumentation",
+   "kind": "counter",
+   "topic": "Distributive-collective distinction",
+   "t": "When the distributive-collective check finds a term sliding from each member to the group, treat it as a warning sign rather than proof, and ask whether the property transfers anyway, as being made of steel does from every part to a box.",
+   "f": "When the distributive-collective check finds a term sliding from each member to the group, treat it as proof the argument fails, since a property true of every part never transfers to the whole, not even being made of steel.",
+   "x": "Some properties do carry over: a box whose every part is steel is a steel box, so a sense shift only flags where to look. The follow-up is whether this particular property transfers; van Eemeren and Grootendorst proposed it must be absolute and the whole unstructured, conditions Finocchiaro treats as necessary only.",
+   "concepts": [
+    "ct:distributive-collective-distinction",
+    "ct:fallacy-of-composition"
+   ],
+   "difficulty": 3,
+   "status": "active",
+   "source": "https://john1hsu.github.io/critical-thinking-graph/a/distributive-collective-distinction.html"
+  },
+  {
+   "id": "ct-000836",
+   "area": "argumentation",
+   "kind": "definition",
+   "topic": "Distributive-collective distinction",
+   "t": "In the logic of plurals, a predicate is distributive when it holds of some things just in case it holds of each of them, as \"is on the table\" does, while \"form a circle\" fails that test.",
+   "f": "In the logic of plurals, a predicate is distributive when it holds of some things just in case it holds of each of them, as \"form a circle\" does, while \"is on the table\" fails that test.",
+   "x": "Several cups are on the table exactly when each one is, so that predicate distributes; no single person can form a circle, so that predicate is collective and needs an extended plural logic to express. The false version swaps the two examples.",
+   "concepts": [
+    "ct:distributive-collective-distinction",
+    "ct:plural-logic"
+   ],
+   "difficulty": 2,
+   "status": "active",
+   "source": "https://john1hsu.github.io/critical-thinking-graph/a/distributive-collective-distinction.html"
+  },
+  {
+   "id": "ct-000837",
+   "area": "decision-making",
+   "kind": "scenario",
+   "topic": "Day reconstruction method",
+   "t": "To compare two office layouts, HR asks staff to write out yesterday's workday as episodes with start and end times, then rate how they felt in each one. That is the day reconstruction method.",
+   "f": "To compare two office layouts, HR asks staff to write out yesterday's workday as episodes with start and end times, then rate how they felt in each one. That is the experience sampling method.",
+   "x": "Rebuilding the previous day episode by episode and rating each afterwards is the DRM. Experience sampling instead prompts people several times during the day for real-time ratings, the costlier benchmark the DRM approximates.",
+   "concepts": [
+    "ct:day-reconstruction-method",
+    "ct:experience-sampling-method"
+   ],
+   "difficulty": 2,
+   "status": "active",
+   "source": "https://john1hsu.github.io/critical-thinking-graph/a/day-reconstruction-method.html"
+  },
+  {
+   "id": "ct-000838",
+   "area": "decision-making",
+   "kind": "counter",
+   "topic": "Day reconstruction method",
+   "t": "When judging whether a new schedule made workdays more pleasant, weight each episode's rating by how long it lasted, since a long, mildly irritating stretch can count for more than a brief, intense spike.",
+   "f": "When judging whether a new schedule made workdays more pleasant, weight each episode's rating by how intense it was, since a brief, intense spike should count for more than a long, mildly irritating stretch.",
+   "x": "Time-weighting, as in the U-index, restores the duration information that remembered summaries neglect. Weighting by intensity repeats the distortion of memory, which leans on peaks and endings.",
+   "concepts": [
+    "ct:day-reconstruction-method",
+    "ct:duration-neglect"
+   ],
+   "difficulty": 2,
+   "status": "active",
+   "source": "https://john1hsu.github.io/critical-thinking-graph/a/day-reconstruction-method.html"
+  },
+  {
+   "id": "ct-000839",
+   "area": "decision-making",
+   "kind": "figure",
+   "topic": "Day reconstruction method",
+   "t": "In a 2010 study of 94 working women, DRM ratings and momentary ratings of the same hours gave similar affect profiles, with corrected correlations from 0.58 to 0.90.",
+   "f": "In a 2010 study of 94 working women, DRM ratings and momentary ratings of the same hours gave different affect profiles, with corrected correlations from 0.08 to 0.20.",
+   "x": "The 2010 comparison found good but imperfect agreement, ranging from 0.58 for stress on a working day to 0.90 for happiness on a leisure day. That supports the DRM as an approximation, not as a live reading.",
+   "concepts": [
+    "ct:day-reconstruction-method",
+    "ct:dockray-2010-drm-ema-comparison"
+   ],
+   "difficulty": 3,
+   "status": "active",
+   "source": "https://john1hsu.github.io/critical-thinking-graph/a/day-reconstruction-method.html",
+   "asOf": "2010"
+  },
+  {
+   "id": "ct-000840",
+   "area": "evidence-and-information-literacy",
+   "kind": "scenario",
+   "topic": "Peer review",
+   "t": "A manager waves away a study a colleague cites because one journal rejected it before another published it. Treating that rejection as strong evidence the study is flawed overrates peer review, since reviewers' verdicts can be inconsistent.",
+   "f": "A manager waves away a study a colleague cites because one journal rejected it before another published it. Treating that rejection as strong evidence the study is flawed is sound, since reviewers' verdicts on a paper are highly consistent.",
+   "x": "When Peters and Ceci resubmitted published papers under invented names, eight of the nine that went unrecognised were rejected, often for serious flaws. Acceptance or rejection is weak evidence on its own; the question to ask is what the study's methods actually show.",
+   "concepts": [
+    "ct:peer-review",
+    "ct:peters-ceci-1982-resubmission-study"
+   ],
+   "difficulty": 2,
+   "status": "active",
+   "source": "https://john1hsu.github.io/critical-thinking-graph/a/peer-review.html"
+  },
+  {
+   "id": "ct-000841",
+   "area": "evidence-and-information-literacy",
+   "kind": "counter",
+   "topic": "Peer review",
+   "t": "Before giving a study extra weight as peer reviewed, confirm it appeared in a recognised journal that reviews submissions, since preprints, conference abstracts and press releases usually have not been reviewed.",
+   "f": "Before giving a study extra weight as peer reviewed, it is enough that it appeared as a conference abstract or a university press release, since both usually pass the same refereeing as journal papers.",
+   "x": "The first check is whether review happened at all. Preprints, conference abstracts and press releases usually skip refereeing, so calling them peer reviewed borrows credibility they haven't earned.",
+   "concepts": [
+    "ct:peer-review",
+    "ct:source-evaluation"
+   ],
+   "difficulty": 2,
+   "status": "active",
+   "source": "https://john1hsu.github.io/critical-thinking-graph/a/peer-review.html"
+  },
+  {
+   "id": "ct-000842",
+   "area": "evidence-and-information-literacy",
+   "kind": "figure",
+   "topic": "Peer review",
+   "t": "In a 2008 BMJ trial, peer reviewers given papers seeded with nine major methodological errors found fewer than three of them on average.",
+   "f": "In a 2008 BMJ trial, peer reviewers given papers seeded with nine major methodological errors found about seven of them on average.",
+   "x": "Reviewers caught only a minority of the planted errors, and short training packages improved detection only slightly. Reviewers see a write-up rather than the raw data, so peer review is a weak error filter, not a guarantee.",
+   "concepts": [
+    "ct:peer-review",
+    "ct:schroter-2008-reviewer-error-detection-trial"
+   ],
+   "difficulty": 3,
+   "status": "active",
+   "source": "https://john1hsu.github.io/critical-thinking-graph/a/peer-review.html",
+   "asOf": "2008"
+  },
+  {
+   "id": "ct-000843",
+   "area": "informal-fallacies",
+   "kind": "scenario",
+   "topic": "Fallacy of division",
+   "t": "A school is ranked the best in its district, so a parent concludes that their child's new teacher there must be one of the district's best teachers. That is the fallacy of division.",
+   "f": "A school is ranked the best in its district, so a parent concludes that their child's new teacher there must be one of the district's best teachers. That is the fallacy of composition.",
+   "x": "The inference runs from the school as a whole down to one of its members, the direction of division; a top ranking can come from some staff and strengths while other teachers are average. Composition runs the other way, from the parts to the whole they form.",
+   "concepts": [
+    "ct:fallacy-of-division",
+    "ct:fallacy-of-composition"
+   ],
+   "difficulty": 2,
+   "status": "active",
+   "source": "https://john1hsu.github.io/critical-thinking-graph/a/fallacy-of-division.html"
+  },
+  {
+   "id": "ct-000844",
+   "area": "informal-fallacies",
+   "kind": "counter",
+   "topic": "Fallacy of division",
+   "t": "When a department is blamed for a failed project, say whether the blame is meant for the department as a unit or for each member, since collective responsibility doesn't automatically pass to every individual.",
+   "f": "When a department is blamed for a failed project, give each member an equal share of the blame, since collective responsibility automatically passes to every individual who belongs to it.",
+   "x": "Govier's remedy is to make the intended reading of a collective claim explicit, because a group can be responsible as a unit without every member sharing the fault. Splitting the blame equally assumes exactly the whole-to-part transfer that the fallacy of division warns against.",
+   "concepts": [
+    "ct:fallacy-of-division",
+    "ct:distributive-collective-distinction"
+   ],
+   "difficulty": 2,
+   "status": "active",
+   "source": "https://john1hsu.github.io/critical-thinking-graph/a/fallacy-of-division.html"
+  },
+  {
+   "id": "ct-000845",
+   "area": "informal-fallacies",
+   "kind": "figure",
+   "topic": "Fallacy of division",
+   "t": "Robinson's 1950 study found that across US states in 1930, the share of foreign-born residents correlated about 0.53 with literacy, while the individual-level correlation was about -0.11.",
+   "f": "Robinson's 1950 study found that across US states in 1930, the share of foreign-born residents correlated about -0.11 with literacy, while the individual-level correlation was about 0.53.",
+   "x": "The state-level correlation was clearly positive, yet among individuals it was slightly negative, so the group pattern did not hold for the people in the groups. This ecological fallacy is a statistical cousin of division: aggregate data support claims about individuals only weakly.",
+   "concepts": [
+    "ct:fallacy-of-division",
+    "ct:ecological-fallacy"
+   ],
+   "difficulty": 3,
+   "status": "active",
+   "source": "https://john1hsu.github.io/critical-thinking-graph/a/fallacy-of-division.html",
+   "asOf": "1930"
+  },
+  {
+   "id": "ct-000846",
+   "area": "philosophy-of-reasoning",
+   "kind": "scenario",
+   "topic": "Conversational implicature",
+   "t": "A reference letter calls a candidate \"new to the field but eager to learn\". The contrast signalled by \"but\" is a conventional implicature, since it rides on the word's meaning whatever the context.",
+   "f": "A reference letter calls a candidate \"new to the field but eager to learn\". The contrast signalled by \"but\" is a conversational implicature, since the reader works it out by assuming the writer is cooperating.",
+   "x": "Grice separated contrasts carried by words like \"but\" from conversational implicatures: \"but\" signals contrast in any setting, so no reasoning about the maxims is needed. Conversational implicatures, such as \"some\" suggesting \"not all\", come from assuming cooperation in context.",
+   "concepts": [
+    "ct:conversational-implicature",
+    "ct:implicature"
+   ],
+   "difficulty": 2,
+   "status": "active",
+   "source": "https://john1hsu.github.io/critical-thinking-graph/a/conversational-implicature.html"
   }
  ]
 }

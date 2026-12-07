@@ -1,0 +1,19 @@
+id: ct-000785
+area: foundations
+kind: evidence
+topic: Conductive argument
+topic_type: ReasoningMode
+true_statement: 'Whether conduction is a genuine third type of argument is disputed: Kevin Possin argues some supposed examples are really inductive, while J. Anthony Blair has defended the category.'
+false_statement: 'Whether conduction is a genuine third type of argument is disputed: J. Anthony Blair argues some supposed examples are really inductive, while Kevin Possin has defended the category.'
+explanation: Possin's 2016 critique doubts conduction is a useful separate category, reading some cases as induction and others as parts of an ordinary position paper; Blair has defended the category against objections like his and Adler's. The false version reverses who attacks and who defends.
+source:
+  repo: john1hsu/critical-thinking-graph
+  path: articles/foundations/conductive-argument.md
+  commit: 141d4bf7ee29748fafe9913ee19f1e29b1c5ca36
+  blob: 7c79e9b4824c0906944e92c372df68a87449a902
+concepts:
+- ct:conductive-argument
+- ct:possin-2016-conductive-arguments-critique
+difficulty: 3
+created: '2026-12-07'
+status: active

@@ -1,0 +1,18 @@
+id: ct-000827
+area: formal-fallacies
+kind: mechanism
+topic: Argument from fallacy
+topic_type: FormalFallacy
+true_statement: Aberdein separates an undercutting fallacy charge, which says only that an inference fails, from a rebutting one, which also declares the conclusion false and so needs evidence beyond the flaw itself.
+false_statement: Aberdein separates a rebutting fallacy charge, which says only that an inference fails, from an undercutting one, which also declares the conclusion false and so needs evidence beyond the flaw itself.
+explanation: Undercutting attacks the link between reasons and conclusion, a legitimate part of evaluating arguments; rebutting goes further and denies the conclusion, and that extra step is where the fallacy fallacy happens unless independent evidence backs it. The false version swaps the two labels.
+source:
+  repo: john1hsu/critical-thinking-graph
+  path: articles/formal-fallacies/argument-from-fallacy.md
+  commit: 141d4bf7ee29748fafe9913ee19f1e29b1c5ca36
+  blob: 51e57a68370c1ad4b4cd0d5e579e571f6570254c
+concepts:
+- ct:argument-from-fallacy
+difficulty: 3
+created: '2026-12-07'
+status: active

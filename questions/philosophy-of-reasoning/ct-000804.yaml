@@ -1,0 +1,19 @@
+id: ct-000804
+area: philosophy-of-reasoning
+kind: scenario
+topic: Conditional perfection
+topic_type: Phenomenon
+true_statement: Asked what a supplier must do to join the approved list, a buyer replies, "If you pass the safety audit, you're on it." A supplier that fails the audit assumes it's off the list. Hearing the condition as the only route is reasonable here.
+false_statement: Asked what a supplier must do to join the approved list, a buyer replies, "If you pass the safety audit, you're on it." A supplier that fails the audit assumes it's off the list. Hearing the condition as the only route is unwarranted here, since an "if" states only a sufficient condition.
+explanation: The buyer was answering a question about what membership depends on, so a cooperative speaker would have named any other route; that context licenses the perfected reading. It is true that the logic gives only a sufficient condition, but perfection is a pragmatic inference, and here the conversation supports it.
+source:
+  repo: john1hsu/critical-thinking-graph
+  path: articles/philosophy-of-reasoning/conditional-perfection.md
+  commit: 141d4bf7ee29748fafe9913ee19f1e29b1c5ca36
+  blob: c01ae0ab678da167bc430406c39805c5f9ca293d
+concepts:
+- ct:conditional-perfection
+- ct:conversational-implicature
+difficulty: 2
+created: '2026-12-07'
+status: active

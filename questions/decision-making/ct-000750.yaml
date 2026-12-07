@@ -1,0 +1,18 @@
+id: ct-000750
+area: decision-making
+kind: scenario
+topic: Decision theory
+topic_type: Field
+true_statement: A procurement lead ranks supplier A above B and B above C, yet also prefers C to A. Her preferences break transitivity, and the money-pump argument says she could be led through trades that lose money for certain.
+false_statement: A procurement lead ranks supplier A above B and B above C, yet also prefers C to A. Her preferences break the independence axiom, and the money-pump argument says she could be led through trades that lose money for certain.
+explanation: A preference cycle across three options is the mark of intransitivity, and the money pump exploits exactly that cycle. Independence is the axiom Allais-style choices between gambles violate; nothing here involves gambles or shared outcomes.
+source:
+  repo: john1hsu/critical-thinking-graph
+  path: articles/decision-making/decision-theory.md
+  commit: 141d4bf7ee29748fafe9913ee19f1e29b1c5ca36
+  blob: c0b949c820322df718b15ea8b6fef5ec0e1b0a8e
+concepts:
+- ct:decision-theory
+difficulty: 2
+created: '2026-12-07'
+status: active

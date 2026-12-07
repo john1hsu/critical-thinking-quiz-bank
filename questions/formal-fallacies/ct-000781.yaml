@@ -1,0 +1,19 @@
+id: ct-000781
+area: formal-fallacies
+kind: counter
+topic: Commutation of conditionals
+topic_type: FormalFallacy
+true_statement: If the only supported rule is "if an order ships express, it arrives within two days", the reversed conclusion you can validly offer is that an order taking longer than two days didn't ship express.
+false_statement: If the only supported rule is "if an order ships express, it arrives within two days", the reversed conclusion you can validly offer is that an order not shipped express takes longer than two days.
+explanation: The contrapositive swaps the two clauses and negates both, and it is equivalent to the original rule. The false version negates both clauses without swapping them, the inverse, which the rule doesn't support because standard orders can also arrive fast.
+source:
+  repo: john1hsu/critical-thinking-graph
+  path: articles/formal-fallacies/commutation-of-conditionals.md
+  commit: 141d4bf7ee29748fafe9913ee19f1e29b1c5ca36
+  blob: 3ce3ca968aae6b7056cf0db459916b691ec90db1
+concepts:
+- ct:commutation-of-conditionals
+- ct:contraposition
+difficulty: 2
+created: '2026-12-07'
+status: active

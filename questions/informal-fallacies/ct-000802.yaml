@@ -1,0 +1,19 @@
+id: ct-000802
+area: informal-fallacies
+kind: counter
+topic: Fallacy of composition
+topic_type: InformalFallacy
+true_statement: To test whether a property of the parts carries over to the whole, look for interaction effects such as crowding, competition or offsetting flows of money, which can make what holds for each part fail for the whole.
+false_statement: To test whether a property of the parts carries over to the whole, check whether enough of the parts were examined, since too small a sample is what makes what holds for each part fail for the whole.
+explanation: 'Composition goes wrong because parts interact once combined: crowding, competition and offsetting flows are what turn micro-level truths false at the macro level. Sample size is the check for hasty generalization; even with every part examined, an interaction effect can still block the transfer.'
+source:
+  repo: john1hsu/critical-thinking-graph
+  path: articles/informal-fallacies/fallacy-of-composition.md
+  commit: 141d4bf7ee29748fafe9913ee19f1e29b1c5ca36
+  blob: 799ccb26332f3ea328d4e1709a7fb7a3b9980184
+concepts:
+- ct:fallacy-of-composition
+- ct:hasty-generalization
+difficulty: 2
+created: '2026-12-07'
+status: active

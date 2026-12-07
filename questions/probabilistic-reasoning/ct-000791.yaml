@@ -1,0 +1,18 @@
+id: ct-000791
+area: probabilistic-reasoning
+kind: evidence
+topic: Contingency table
+topic_type: Technique
+true_statement: Lipe's 1982 cross-study analysis concluded that people judging covariation weight the four cells of a 2 × 2 table unequally, leaning on cells a and b rather than using all four.
+false_statement: Lipe's 1982 cross-study analysis concluded that people judging covariation weight the four cells of a 2 × 2 table unequally, leaning on cells c and d rather than using all four.
+explanation: Lipe found reliance on cells a and b, while the statistical model needs all four cells, which is one reason a table is an aid rather than a cure. The false version names the cells people tend to neglect, not the ones they lean on.
+source:
+  repo: john1hsu/critical-thinking-graph
+  path: articles/probabilistic-reasoning/contingency-table.md
+  commit: 141d4bf7ee29748fafe9913ee19f1e29b1c5ca36
+  blob: 4d3dc37d59ff031b42316a7f6b97e2fcd9acb6c2
+concepts:
+- ct:contingency-table
+difficulty: 3
+created: '2026-12-07'
+status: active

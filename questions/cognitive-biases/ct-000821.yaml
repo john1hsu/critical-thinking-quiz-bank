@@ -1,0 +1,19 @@
+id: ct-000821
+area: cognitive-biases
+kind: evidence
+topic: Dunning-Kruger effect
+topic_type: CognitiveBias
+true_statement: Burson, Larrick and Klayman found that on hard tasks the best performers misjudged their standing more than the worst, and a simple noise-plus-bias model accounted for their results.
+false_statement: Burson, Larrick and Klayman found that on hard tasks the worst performers misjudged their standing by an even wider margin, and only a skill-specific blindness model accounted for their results.
+explanation: 'Their 12 tasks showed miscalibration tracking task difficulty, not just skill, which a noise-plus-bias model explained. This is one reason the effect is rated contested: low scorers'' overestimates are reliable, but a special metacognitive deficit is disputed.'
+source:
+  repo: john1hsu/critical-thinking-graph
+  path: articles/cognitive-biases/dunning-kruger-effect.md
+  commit: 141d4bf7ee29748fafe9913ee19f1e29b1c5ca36
+  blob: a6b36a43686d118e9fa062c2fe62029b58843c51
+concepts:
+- ct:dunning-kruger-effect
+- ct:burson-larrick-klayman-2006-noise-plus-bias-study
+difficulty: 3
+created: '2026-12-07'
+status: active

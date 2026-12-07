@@ -1,0 +1,19 @@
+id: ct-000819
+area: cognitive-biases
+kind: scenario
+topic: Dunning-Kruger effect
+topic_type: CognitiveBias
+true_statement: The top scorer on a team's modelling test guesses she placed only around the 60th percentile, assuming colleagues found it as easy as she did. In Kruger and Dunning's account, that underestimate is a false-consensus error.
+false_statement: The top scorer on a team's modelling test guesses she placed only around the 60th percentile, assuming colleagues found it as easy as she did. In Kruger and Dunning's account, that underestimate is the dual burden of incompetence.
+explanation: 'Kruger and Dunning traced top performers'' underestimates to assuming others did as well as they did, which seeing peers'' work corrected. The dual burden explains low performers'' overestimates: lacking the skill hides one''s own errors.'
+source:
+  repo: john1hsu/critical-thinking-graph
+  path: articles/cognitive-biases/dunning-kruger-effect.md
+  commit: 141d4bf7ee29748fafe9913ee19f1e29b1c5ca36
+  blob: a6b36a43686d118e9fa062c2fe62029b58843c51
+concepts:
+- ct:dunning-kruger-effect
+- ct:kruger-dunning-1999-unskilled-and-unaware-studies
+difficulty: 2
+created: '2026-12-07'
+status: active

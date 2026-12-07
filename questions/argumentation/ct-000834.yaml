@@ -1,0 +1,19 @@
+id: ct-000834
+area: argumentation
+kind: scenario
+topic: Distributive-collective distinction
+topic_type: Technique
+true_statement: An analyst argues, "Containers cost more to ship than pallets, so our container shipments cost us more than our pallet shipments." The premise is about each container and the conclusion about the totals, a distributive-to-collective slide.
+false_statement: An analyst argues, "Containers cost more to ship than pallets, so our container shipments cost us more than our pallet shipments." The premise is about each container and the conclusion about the totals, a collective-to-distributive slide.
+explanation: The premise compares one container with one pallet (distributive), while the conclusion compares the two groups' total cost (collective); if pallets far outnumber containers, the premise can be true and the conclusion false. A collective-to-distributive slide runs the other way, the pattern behind division.
+source:
+  repo: john1hsu/critical-thinking-graph
+  path: articles/argumentation/distributive-collective-distinction.md
+  commit: 141d4bf7ee29748fafe9913ee19f1e29b1c5ca36
+  blob: 1e74d75b4b7d6a2238276b1b5178b322f1972bec
+concepts:
+- ct:distributive-collective-distinction
+- ct:fallacy-of-composition
+difficulty: 2
+created: '2026-12-07'
+status: active

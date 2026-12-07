@@ -1,0 +1,18 @@
+id: ct-000829
+area: foundations
+kind: counter
+topic: Assumption
+topic_type: Concept
+true_statement: When analysing a colleague's case, supply the assumptions the argument needs yourself, but treat claims about what the colleague actually relied on as hypotheses to check, for instance by asking.
+false_statement: When analysing a colleague's case, treat the assumptions the argument needs as hypotheses about the colleague's beliefs, and confirm each one by asking them before you supply it.
+explanation: Needed assumptions are fixed by what the argument requires, so an analyst can supply them; used assumptions are facts about the arguer's thinking and can only be inferred, like a hypothesis, from what they said and did. The false version mixes up these two senses.
+source:
+  repo: john1hsu/critical-thinking-graph
+  path: articles/foundations/assumption.md
+  commit: 141d4bf7ee29748fafe9913ee19f1e29b1c5ca36
+  blob: 906eccb1d6b0badef540f826f1249634411b57c5
+concepts:
+- ct:assumption
+difficulty: 2
+created: '2026-12-07'
+status: active

@@ -1,0 +1,19 @@
+id: ct-000758
+area: evidence-and-information-literacy
+kind: evidence
+topic: GRADE approach
+topic_type: Framework
+true_statement: The 2013 study finding that raters using GRADE agree far more than raters judging by intuition used trained raters on prepared materials, so agreement in everyday guideline panels may be lower.
+false_statement: The 2013 study finding that raters using GRADE agree far more than raters judging by intuition used ordinary guideline panels on live questions, so its agreement levels carry over directly to everyday practice.
+explanation: The reproducibility evidence for GRADE comes from trained raters working on prepared materials. That setting is kinder than a typical panel's, so it supports GRADE's reliability without showing that real panels agree as well.
+source:
+  repo: john1hsu/critical-thinking-graph
+  path: articles/evidence-and-information-literacy/grade-approach.md
+  commit: 141d4bf7ee29748fafe9913ee19f1e29b1c5ca36
+  blob: c29ee6252c4a6d24f03310bd7973ff73ed2d5a67
+concepts:
+- ct:grade-approach
+- ct:mustafa-2013-grade-reliability-study
+difficulty: 3
+created: '2026-12-07'
+status: active

@@ -1,0 +1,19 @@
+id: ct-000776
+area: scientific-reasoning
+kind: evidence
+topic: Ad hoc hypothesis
+topic_type: Concept
+true_statement: Smid (2023) argues testability is the wrong test of ad hocness, since the Lorentz-FitzGerald contraction had testable consequences; he locates its flaw in removing a problem without explaining it.
+false_statement: Smid (2023) argues testability is the right test of ad hocness, since the Lorentz-FitzGerald contraction had no testable consequences; he locates its flaw in that lack of testable content.
+explanation: 'Smid challenges Popper''s criterion: the contraction, a standard ad hoc example, did yield testable consequences. On his account, an ad hoc fix makes a problem go away where an explanation could reasonably be demanded.'
+source:
+  repo: john1hsu/critical-thinking-graph
+  path: articles/scientific-reasoning/ad-hoc-hypothesis.md
+  commit: 141d4bf7ee29748fafe9913ee19f1e29b1c5ca36
+  blob: 1d6460573fd9675a09d807f84149795671b13409
+concepts:
+- ct:ad-hoc-hypothesis
+- ct:falsifiability
+difficulty: 3
+created: '2026-12-07'
+status: active

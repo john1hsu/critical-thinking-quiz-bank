@@ -1,0 +1,20 @@
+id: ct-000764
+area: philosophy-of-reasoning
+kind: origin
+topic: Testimony
+topic_type: Concept
+true_statement: Against Hume, Thomas Reid argued that trust in what others say is a natural endowment rather than a lesson from experience, which is why young children rightly believe caregivers before checking anyone's record.
+false_statement: Against Reid, David Hume argued that trust in what others say is a natural endowment rather than a lesson from experience, which is why young children rightly believe caregivers before checking anyone's record.
+explanation: 'Reid (1764) is the source of the anti-reductionist view. Hume held the opposite: we may rely on testimony only because experience shows reports tend to match the facts, so testimonial justification reduces to perception, memory and induction.'
+source:
+  repo: john1hsu/critical-thinking-graph
+  path: articles/philosophy-of-reasoning/testimony.md
+  commit: 141d4bf7ee29748fafe9913ee19f1e29b1c5ca36
+  blob: 201e610311608b315a9298a97008dfaf7eb97974
+concepts:
+- ct:testimony
+- ct:thomas-reid
+- ct:david-hume
+difficulty: 2
+created: '2026-12-07'
+status: active

@@ -1,0 +1,19 @@
+id: ct-000751
+area: decision-making
+kind: counter
+topic: Decision theory
+topic_type: Field
+true_statement: If your beliefs about a supplier's reliability are too vague for one probability, imprecise probabilism lets you hold a set of probability functions and pick the option whose worst expected utility is highest.
+false_statement: If your beliefs about a supplier's reliability are too vague for one probability, imprecise probabilism lets you hold a set of probability functions and pick the option whose best expected utility is highest.
+explanation: Maximin expected utility, one response to ambiguity, judges each option by its worst-case expected utility across the set of probability functions. Choosing by the best case would ignore the very uncertainty the set is meant to capture.
+source:
+  repo: john1hsu/critical-thinking-graph
+  path: articles/decision-making/decision-theory.md
+  commit: 141d4bf7ee29748fafe9913ee19f1e29b1c5ca36
+  blob: c0b949c820322df718b15ea8b6fef5ec0e1b0a8e
+concepts:
+- ct:decision-theory
+- ct:expected-utility-theory
+difficulty: 3
+created: '2026-12-07'
+status: active

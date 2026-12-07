@@ -1,0 +1,20 @@
+id: ct-000824
+area: probabilistic-reasoning
+kind: evidence
+topic: Confusion of the inverse
+topic_type: ProbabilisticFallacy
+true_statement: Villejoubert and Mandel found that departures from Bayes' theorem tracked how far people's inverse probabilities strayed from the right answer, and argued the inverse fallacy should be kept apart from base-rate neglect.
+false_statement: Villejoubert and Mandel found that departures from Bayes' theorem tracked how far people's inverse probabilities strayed from the right answer, and argued the inverse fallacy is best treated as one form of base-rate neglect.
+explanation: Because the errors were predicted by the inverse probabilities themselves, not just by ignored base rates, they argued for treating the two as distinct, even though they often occur together. Folding the inverse fallacy into base-rate neglect is the view their 2002 study pushed against.
+source:
+  repo: john1hsu/critical-thinking-graph
+  path: articles/probabilistic-reasoning/inverse-fallacy.md
+  commit: 141d4bf7ee29748fafe9913ee19f1e29b1c5ca36
+  blob: e6403a25e66e676ed1a4a6a147a9f552426b7ca8
+concepts:
+- ct:inverse-fallacy
+- ct:villejoubert-mandel-2002-inverse-fallacy-study
+- ct:base-rate-neglect
+difficulty: 3
+created: '2026-12-07'
+status: active

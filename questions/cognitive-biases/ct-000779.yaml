@@ -1,0 +1,19 @@
+id: ct-000779
+area: cognitive-biases
+kind: evidence
+topic: Myside bias
+topic_type: CognitiveBias
+true_statement: On informal reasoning tasks, myside bias shows correlations with intelligence near zero, while belief bias on formal syllogism tasks declines as ability rises.
+false_statement: On informal reasoning tasks, myside bias declines as intelligence rises, while belief bias on formal syllogism tasks shows correlations with ability near zero.
+explanation: Stanovich, West and Toplak suggest formal tasks tell people to set beliefs aside, which abler people can do, while everyday tasks give no such cue. That is why the remedies for myside bias are procedural rather than simply thinking harder.
+source:
+  repo: john1hsu/critical-thinking-graph
+  path: articles/cognitive-biases/myside-bias.md
+  commit: 141d4bf7ee29748fafe9913ee19f1e29b1c5ca36
+  blob: 698d3de3c6f800d9fd1cd972691cd1180a245db5
+concepts:
+- ct:myside-bias
+- ct:belief-bias
+difficulty: 3
+created: '2026-12-07'
+status: active

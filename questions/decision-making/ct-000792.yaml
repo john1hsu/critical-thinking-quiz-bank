@@ -1,0 +1,19 @@
+id: ct-000792
+area: decision-making
+kind: scenario
+topic: Weighted additive rule
+topic_type: Technique
+true_statement: Choosing a warehouse site, a team weights cost, transport links, labour supply and expansion room, scores both sites on each, and sums. Site Y wins on the total though Site X is cheaper, the top-weighted criterion. That is the weighted additive rule.
+false_statement: Choosing a warehouse site, a team weights cost, transport links, labour supply and expansion room, scores both sites on each, and sums. Site Y wins on the total though Site X is cheaper, the top-weighted criterion. That is a one-reason rule like take-the-best.
+explanation: Scoring every option on every weighted attribute and adding the products is WADD, and letting strengths elsewhere outweigh the top criterion is what makes it compensatory. Take-the-best would stop at the first criterion that separates the sites and pick the cheaper one.
+source:
+  repo: john1hsu/critical-thinking-graph
+  path: articles/decision-making/weighted-additive-rule.md
+  commit: 141d4bf7ee29748fafe9913ee19f1e29b1c5ca36
+  blob: 26d75beb40c291a71ba9d5feadd505b540510b68
+concepts:
+- ct:weighted-additive-rule
+- ct:take-the-best
+difficulty: 2
+created: '2026-12-07'
+status: active

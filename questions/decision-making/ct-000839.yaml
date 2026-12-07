@@ -1,0 +1,20 @@
+id: ct-000839
+area: decision-making
+kind: figure
+topic: Day reconstruction method
+topic_type: Method
+true_statement: In a 2010 study of 94 working women, DRM ratings and momentary ratings of the same hours gave similar affect profiles, with corrected correlations from 0.58 to 0.90.
+false_statement: In a 2010 study of 94 working women, DRM ratings and momentary ratings of the same hours gave different affect profiles, with corrected correlations from 0.08 to 0.20.
+explanation: The 2010 comparison found good but imperfect agreement, ranging from 0.58 for stress on a working day to 0.90 for happiness on a leisure day. That supports the DRM as an approximation, not as a live reading.
+as_of: '2010'
+source:
+  repo: john1hsu/critical-thinking-graph
+  path: articles/decision-making/day-reconstruction-method.md
+  commit: 141d4bf7ee29748fafe9913ee19f1e29b1c5ca36
+  blob: 645f2b654247ce8d428273b7044edef207b224ea
+concepts:
+- ct:day-reconstruction-method
+- ct:dockray-2010-drm-ema-comparison
+difficulty: 3
+created: '2026-12-07'
+status: active

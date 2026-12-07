@@ -1,0 +1,19 @@
+id: ct-000835
+area: argumentation
+kind: counter
+topic: Distributive-collective distinction
+topic_type: Technique
+true_statement: When the distributive-collective check finds a term sliding from each member to the group, treat it as a warning sign rather than proof, and ask whether the property transfers anyway, as being made of steel does from every part to a box.
+false_statement: When the distributive-collective check finds a term sliding from each member to the group, treat it as proof the argument fails, since a property true of every part never transfers to the whole, not even being made of steel.
+explanation: 'Some properties do carry over: a box whose every part is steel is a steel box, so a sense shift only flags where to look. The follow-up is whether this particular property transfers; van Eemeren and Grootendorst proposed it must be absolute and the whole unstructured, conditions Finocchiaro treats as necessary only.'
+source:
+  repo: john1hsu/critical-thinking-graph
+  path: articles/argumentation/distributive-collective-distinction.md
+  commit: 141d4bf7ee29748fafe9913ee19f1e29b1c5ca36
+  blob: 1e74d75b4b7d6a2238276b1b5178b322f1972bec
+concepts:
+- ct:distributive-collective-distinction
+- ct:fallacy-of-composition
+difficulty: 3
+created: '2026-12-07'
+status: active

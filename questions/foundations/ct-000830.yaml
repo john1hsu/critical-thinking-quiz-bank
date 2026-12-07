@@ -1,0 +1,19 @@
+id: ct-000830
+area: foundations
+kind: definition
+topic: Assumption
+topic_type: Concept
+true_statement: Saying "you're just assuming that" suggests a claim is doubtful, but that pejorative flavour isn't part of what makes something an assumption; a well-founded claim taken for granted is still an assumption.
+false_statement: Saying "you're just assuming that" marks a claim as doubtful, and that doubt is part of what makes something an assumption; a well-founded claim taken for granted counts as a premise instead.
+explanation: An assumption is simply a claim the reasoning takes for granted rather than supports; Ennis notes the pejorative sense often rides along but doesn't define it. Whether an assumption is well founded is a separate question to ask once it has been identified.
+source:
+  repo: john1hsu/critical-thinking-graph
+  path: articles/foundations/assumption.md
+  commit: 141d4bf7ee29748fafe9913ee19f1e29b1c5ca36
+  blob: 906eccb1d6b0badef540f826f1249634411b57c5
+concepts:
+- ct:assumption
+- ct:robert-ennis
+difficulty: 1
+created: '2026-12-07'
+status: active

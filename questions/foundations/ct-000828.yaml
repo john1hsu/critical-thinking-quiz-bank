@@ -1,0 +1,19 @@
+id: ct-000828
+area: foundations
+kind: scenario
+topic: Assumption
+topic_type: Concept
+true_statement: A director says, "Since the courier has raised its rates yet again, we should look for a new one." That the courier had raised its rates before is a presupposition of the premise, not a needed assumption of the argument.
+false_statement: A director says, "Since the courier has raised its rates yet again, we should look for a new one." That the courier had raised its rates before is a needed assumption of the argument, not a presupposition of the premise.
+explanation: '"Yet again" only makes sense if there were earlier rises, so that claim is a condition for the premise to be true at all, a presupposition. A needed assumption is what the reasoning requires to be strong, such as that a new courier would serve the team about as well for less.'
+source:
+  repo: john1hsu/critical-thinking-graph
+  path: articles/foundations/assumption.md
+  commit: 141d4bf7ee29748fafe9913ee19f1e29b1c5ca36
+  blob: 906eccb1d6b0badef540f826f1249634411b57c5
+concepts:
+- ct:assumption
+- ct:presupposition
+difficulty: 2
+created: '2026-12-07'
+status: active

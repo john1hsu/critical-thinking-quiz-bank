@@ -1,0 +1,19 @@
+id: ct-000807
+area: debiasing-and-metacognition
+kind: scenario
+topic: Calibration training
+topic_type: Technique
+true_statement: After months of feedback charts, a claims adjuster's "80% sure" calls go from right 60% of the time to right 78% of the time, but she flags fraudulent claims no more accurately than before. Her calibration training has worked as expected.
+false_statement: After months of feedback charts, a claims adjuster's "80% sure" calls go from right 60% of the time to right 78% of the time, but she flags fraudulent claims no more accurately than before. Her calibration training has failed.
+explanation: Calibration training aims to match confidence to hit rate, which is what improved. Telling fraudulent from genuine claims is discrimination, a separate skill that confidence feedback was found not to improve, so no gain there is no failure.
+source:
+  repo: john1hsu/critical-thinking-graph
+  path: articles/debiasing-and-metacognition/calibration-training.md
+  commit: 141d4bf7ee29748fafe9913ee19f1e29b1c5ca36
+  blob: 6f20b6cb2a0a5cff2bf5ceb4a7c4cf9946027902
+concepts:
+- ct:calibration-training
+- ct:calibration
+difficulty: 2
+created: '2026-12-07'
+status: active

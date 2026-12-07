@@ -1,0 +1,19 @@
+id: ct-000811
+area: history-and-thinkers
+kind: origin
+topic: Peter Wason
+topic_type: Person
+true_statement: Peter Wason and Jonathan Evans coined the labels 'type 1' and 'type 2' processes in 1975, an early statement of dual-process theory.
+false_statement: Peter Wason and Philip Johnson-Laird coined the labels 'type 1' and 'type 2' processes in 1975, an early statement of dual-process theory.
+explanation: The type 1 and type 2 labels came from Wason's work with Evans, which is why Evans places Wason at the origin of dual-process accounts. Johnson-Laird co-wrote Wason's obituary, but the labels are credited to Wason and Evans.
+source:
+  repo: john1hsu/critical-thinking-graph
+  path: articles/history-and-thinkers/peter-wason.md
+  commit: 141d4bf7ee29748fafe9913ee19f1e29b1c5ca36
+  blob: bae8ea0338f174f9a17e6edfe7142d4d65225f0a
+concepts:
+- ct:peter-wason
+- ct:dual-process-theory
+difficulty: 2
+created: '2026-12-07'
+status: active

@@ -1,0 +1,18 @@
+id: ct-000784
+area: foundations
+kind: counter
+topic: Conductive argument
+topic_type: ReasoningMode
+true_statement: When diagramming a pros-and-cons argument, make the "on balance" premise explicit, since the judgment that the pros outweigh the cons carries the real weight and is usually where people disagree.
+false_statement: When diagramming a pros-and-cons argument, make the single strongest pro reason explicit, since the best reason for the conclusion carries the real weight and is usually where people disagree.
+explanation: Yu and Zenker point out that the outweighing judgment, not any one reason, decides a conductive argument, and two people can accept every stated reason yet weigh them differently. Highlighting only the strongest pro hides the balancing step that is actually in dispute.
+source:
+  repo: john1hsu/critical-thinking-graph
+  path: articles/foundations/conductive-argument.md
+  commit: 141d4bf7ee29748fafe9913ee19f1e29b1c5ca36
+  blob: 7c79e9b4824c0906944e92c372df68a87449a902
+concepts:
+- ct:conductive-argument
+difficulty: 2
+created: '2026-12-07'
+status: active

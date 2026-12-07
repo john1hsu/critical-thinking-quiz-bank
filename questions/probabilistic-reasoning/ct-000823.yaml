@@ -1,0 +1,19 @@
+id: ct-000823
+area: probabilistic-reasoning
+kind: counter
+topic: Confusion of the inverse
+topic_type: ProbabilisticFallacy
+true_statement: Told that a detector catches 90% of bad items, ask how often good items set it off too; the 10% it misses is just the other side of the 90% and says nothing about false alarms.
+false_statement: Told that a detector catches 90% of bad items, ask how often bad items slip past it; that 10% miss rate is what shows how many of its alerts are false alarms.
+explanation: Whether an alert means a bad item depends on how rare bad items are and how often good ones trip the same alert, the two numbers a hit rate hides. The miss rate adds nothing, because it is simply 100% minus the hit rate you were already given.
+source:
+  repo: john1hsu/critical-thinking-graph
+  path: articles/probabilistic-reasoning/inverse-fallacy.md
+  commit: 141d4bf7ee29748fafe9913ee19f1e29b1c5ca36
+  blob: e6403a25e66e676ed1a4a6a147a9f552426b7ca8
+concepts:
+- ct:inverse-fallacy
+- ct:bayesian-reasoning
+difficulty: 2
+created: '2026-12-07'
+status: active

@@ -1,0 +1,19 @@
+id: ct-000836
+area: argumentation
+kind: definition
+topic: Distributive-collective distinction
+topic_type: Technique
+true_statement: In the logic of plurals, a predicate is distributive when it holds of some things just in case it holds of each of them, as "is on the table" does, while "form a circle" fails that test.
+false_statement: In the logic of plurals, a predicate is distributive when it holds of some things just in case it holds of each of them, as "form a circle" does, while "is on the table" fails that test.
+explanation: Several cups are on the table exactly when each one is, so that predicate distributes; no single person can form a circle, so that predicate is collective and needs an extended plural logic to express. The false version swaps the two examples.
+source:
+  repo: john1hsu/critical-thinking-graph
+  path: articles/argumentation/distributive-collective-distinction.md
+  commit: 141d4bf7ee29748fafe9913ee19f1e29b1c5ca36
+  blob: 1e74d75b4b7d6a2238276b1b5178b322f1972bec
+concepts:
+- ct:distributive-collective-distinction
+- ct:plural-logic
+difficulty: 2
+created: '2026-12-07'
+status: active

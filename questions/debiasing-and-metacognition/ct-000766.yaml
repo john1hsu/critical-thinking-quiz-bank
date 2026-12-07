@@ -1,0 +1,20 @@
+id: ct-000766
+area: debiasing-and-metacognition
+kind: counter
+topic: Trading experience
+topic_type: Technique
+true_statement: Finding that frequent traders show no gap between buying and selling prices doesn't by itself show trading removed it, since frequent traders may differ; List later assigned market experience at random to test this.
+false_statement: Finding that frequent traders show no gap between buying and selling prices doesn't by itself show trading removed it, since frequent traders may differ; List later restricted his sample to professional dealers to test this.
+explanation: People who trade a lot may simply be people who never had much endowment effect, so the causal question needs experience assigned from outside. Studying only dealers would deepen the selection problem rather than solve it.
+source:
+  repo: john1hsu/critical-thinking-graph
+  path: articles/debiasing-and-metacognition/trading-experience.md
+  commit: 141d4bf7ee29748fafe9913ee19f1e29b1c5ca36
+  blob: ddcaa16e1c8e975ac4c72e7bef655516b3801ae1
+concepts:
+- ct:trading-experience
+- ct:list-2011-exogenous-market-experience
+- ct:john-a-list
+difficulty: 3
+created: '2026-12-07'
+status: active
